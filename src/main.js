@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initVideoOnScroll();
 });
 
-// 0. Hero Background Slideshow (3 Slides 1 Frekuensi - Smooth Sliding)
+// 0. Hero Background Slideshow (Smooth Sliding with Per-Slide Duration)
 function initHeroSlider() {
   const slider = document.getElementById('hero-slider');
   if (!slider) return;
@@ -27,8 +27,14 @@ function initHeroSlider() {
 
   let currentIndex = 0;
   const total = slides.length;
-  const interval = 5500; // 5.5 detik: seimbang, tidak terlalu cepat & tidak terlalu lambat
+  const defaultDuration = 5000; // 5 detik untuk slide standar
   let timer = null;
+
+  function getSlideDuration(index) {
+    const raw = slides[index]?.dataset.duration;
+    const parsed = raw ? Number(raw) : NaN;
+    return Number.isFinite(parsed) && parsed > 0 ? parsed : defaultDuration;
+  }
 
   function setSlide(index) {
     slides.forEach((slide, i) => {
@@ -62,11 +68,17 @@ function initHeroSlider() {
 
   function startTimer() {
     stopTimer();
-    timer = setInterval(nextSlide, interval);
+    timer = setTimeout(() => {
+      nextSlide();
+      startTimer();
+    }, getSlideDuration(currentIndex));
   }
 
   function stopTimer() {
-    if (timer) clearInterval(timer);
+    if (timer) {
+      clearTimeout(timer);
+      timer = null;
+    }
   }
 
   // Interactive dots click

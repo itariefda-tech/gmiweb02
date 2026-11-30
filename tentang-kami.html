@@ -207,70 +207,67 @@
     <!-- ============================================================== -->
     <!-- 2. HERO SECTION: LEBIH DEKAT DENGAN GMI                        -->
     <!-- ============================================================== -->
-    <section class="relative min-h-[580px] sm:min-h-[640px] lg:min-h-[680px] flex items-center justify-start overflow-hidden pt-28 sm:pt-32 pb-16 sm:pb-20">
-      
-      <!-- Hero Background Slideshow (3 Slides 1 Frekuensi) -->
-      <div class="absolute inset-0 z-0 overflow-hidden" id="hero-slider" aria-hidden="true">
-        
-        <!-- Slide 1 -->
-        <div class="hero-slide absolute inset-0 is-active" data-hero-slide="0">
-          <picture class="w-full h-full block">
-            <source srcset="/assets/images/about/about-hero-1.webp" type="image/webp">
-            <img src="/assets/images/about/about-hero-1.jpg" alt="Tentang PT Grup Mitra Indonesia - Slide 1" class="w-full h-full object-cover object-center" fetchpriority="high" loading="eager" width="1280" height="720">
-          </picture>
-          <div class="absolute inset-0 hero-gradient"></div>
-        </div>
+    <section class="relative bg-[#061e43] text-white overflow-hidden pt-32 sm:pt-36 pb-16 sm:pb-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Left Column: Headline & Description -->
+          <div class="lg:col-span-6 text-left">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-[1.15] mb-5 sm:mb-6">
+              Lebih Dekat<br>Dengan Kami
+            </h1>
+            <p class="text-base sm:text-lg text-slate-200 font-normal leading-relaxed max-w-xl">
+              Bagi GMI, setiap layanan merupakan awal dari sebuah kemitraan. Kami bekerja dengan memahami kebutuhan, menjaga standar profesional, dan memberikan dukungan yang konsisten untuk membangun kepercayaan dalam setiap kolaborasi.
+            </p>
+          </div>
 
-        <!-- Slide 2 -->
-        <div class="hero-slide absolute inset-0 is-next" data-hero-slide="1">
-          <picture class="w-full h-full block">
-            <source srcset="/assets/images/about/about-hero-2.webp" type="image/webp">
-            <img src="/assets/images/about/about-hero-2.jpg" alt="Tentang PT Grup Mitra Indonesia - Slide 2" class="w-full h-full object-cover object-center" loading="lazy" width="1280" height="720">
-          </picture>
-          <div class="absolute inset-0 hero-gradient"></div>
-        </div>
+          <!-- Right Column: Rounded Image Slideshow + CTA Button -->
+          <div class="lg:col-span-6 flex flex-col items-center">
+            <div class="relative w-full aspect-[4/3] sm:aspect-[16/11] rounded-3xl overflow-hidden shadow-2xl border border-white/10" id="hero-slider">
+              <!-- Slide 1 (Default) -->
+              <div class="hero-slide absolute inset-0 is-active" data-hero-slide="0" data-duration="9000">
+                <img src="/assets/images/hero/tentang-kami-slide-0.jpg" alt="Tentang PT Grup Mitra Indonesia - Kolaborasi Tim" class="w-full h-full object-cover object-center" fetchpriority="high" loading="eager" width="420" height="342">
+              </div>
 
-        <!-- Slide 3 -->
-        <div class="hero-slide absolute inset-0 is-next" data-hero-slide="2">
-          <picture class="w-full h-full block">
-            <source srcset="/assets/images/about/about-hero-3.webp" type="image/webp">
-            <img src="/assets/images/about/about-hero-3.jpg" alt="Tentang PT Grup Mitra Indonesia - Slide 3" class="w-full h-full object-cover object-center" loading="lazy" width="1280" height="720">
-          </picture>
-          <div class="absolute inset-0 hero-gradient"></div>
-        </div>
+              <!-- Slide 2 -->
+              <div class="hero-slide absolute inset-0 is-next" data-hero-slide="1">
+                <picture class="w-full h-full block">
+                  <source srcset="/assets/images/about/about-hero-1.webp" type="image/webp">
+                  <img src="/assets/images/about/about-hero-1.jpg" alt="Tentang PT Grup Mitra Indonesia - Slide 2" class="w-full h-full object-cover object-center" loading="lazy" width="1280" height="720">
+                </picture>
+              </div>
 
-      </div>
+              <!-- Slide 3 -->
+              <div class="hero-slide absolute inset-0 is-next" data-hero-slide="2">
+                <picture class="w-full h-full block">
+                  <source srcset="/assets/images/about/about-hero-2.webp" type="image/webp">
+                  <img src="/assets/images/about/about-hero-2.jpg" alt="Tentang PT Grup Mitra Indonesia - Slide 3" class="w-full h-full object-cover object-center" loading="lazy" width="1280" height="720">
+                </picture>
+              </div>
 
-      <!-- Slider Pagination Indicators -->
-      <div class="absolute bottom-5 sm:bottom-6 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
-        <button type="button" class="hero-slide-indicator w-8 h-1.5 rounded-full bg-white transition-all duration-300" data-hero-dot="0" aria-label="Slide 1"></button>
-        <button type="button" class="hero-slide-indicator w-2.5 h-1.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300" data-hero-dot="1" aria-label="Slide 2"></button>
-        <button type="button" class="hero-slide-indicator w-2.5 h-1.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300" data-hero-dot="2" aria-label="Slide 3"></button>
-      </div>
+              <!-- Slide 4 -->
+              <div class="hero-slide absolute inset-0 is-next" data-hero-slide="3">
+                <picture class="w-full h-full block">
+                  <source srcset="/assets/images/about/about-hero-3.webp" type="image/webp">
+                  <img src="/assets/images/about/about-hero-3.jpg" alt="Tentang PT Grup Mitra Indonesia - Slide 4" class="w-full h-full object-cover object-center" loading="lazy" width="1280" height="720">
+                </picture>
+              </div>
 
+              <!-- Slider Pagination Indicators -->
+              <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
+                <button type="button" class="hero-slide-indicator w-8 h-1.5 rounded-full bg-white transition-all duration-300" data-hero-dot="0" aria-label="Slide 1"></button>
+                <button type="button" class="hero-slide-indicator w-2.5 h-1.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300" data-hero-dot="1" aria-label="Slide 2"></button>
+                <button type="button" class="hero-slide-indicator w-2.5 h-1.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300" data-hero-dot="2" aria-label="Slide 3"></button>
+                <button type="button" class="hero-slide-indicator w-2.5 h-1.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300" data-hero-dot="3" aria-label="Slide 4"></button>
+              </div>
+            </div>
 
-      <!-- Hero Content -->
-      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-white">
-        <div class="max-w-2xl text-left">
-
-          <!-- Main Headline -->
-          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.12] mb-6">
-            Lebih Dekat<br>Dengan GMI
-          </h1>
-
-          <!-- Description from Concept Web -->
-          <p class="text-base sm:text-lg md:text-xl text-slate-200 font-normal leading-relaxed mb-8 sm:mb-10 max-w-xl">
-            Bagi GMI, setiap layanan merupakan awal dari sebuah kemitraan. Kami bekerja dengan memahami kebutuhan, menjaga standar profesional, dan memberikan dukungan yang konsisten untuk membangun kepercayaan dalam setiap kolaborasi.
-          </p>
-
-          <!-- Action Button: Unduh Company Profile -->
-          <div class="flex flex-wrap items-center gap-4">
-            <button type="button" data-open-consultation class="btn-wiggle-hover inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#c52227] hover:bg-[#a7181d] text-white font-bold text-sm sm:text-base shadow-xl shadow-red-950/30 transition-all duration-200">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-              <span>Unduh Company Profile Kami</span>
-            </button>
+            <!-- Action Button: Unduh Company Profile -->
+            <div class="mt-6 sm:mt-7">
+              <button type="button" data-open-consultation class="btn-wiggle-hover inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#c52227] hover:bg-[#a7181d] text-white font-bold text-sm sm:text-base shadow-xl shadow-red-950/30 transition-all duration-200">
+                <span>Unduh Company Profile Kami</span>
+              </button>
+            </div>
           </div>
 
         </div>
@@ -280,7 +277,7 @@
     <!-- ============================================================== -->
     <!-- 3. PERJALANAN KAMI (Bertumbuh Bersama Sejak 2009)               -->
     <!-- ============================================================== -->
-    <section id="perjalanan" class="py-16 sm:py-24 bg-white relative overflow-hidden">
+    <section id="perjalanan" class="py-16 sm:py-24 bg-[#e6effe] relative overflow-hidden">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
@@ -384,57 +381,51 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
           
           <!-- Card G: Growth -->
-          <div class="card-hover bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm flex flex-col justify-between relative overflow-hidden group">
-            <div class="relative z-10">
-              <div class="w-14 h-14 rounded-2xl bg-[#061e43] text-white flex items-center justify-center font-extrabold text-2xl shadow-md mb-6 group-hover:bg-[#c52227] transition-colors">
-                G
-              </div>
-              <h3 class="text-xl font-extrabold text-slate-900 mb-3">
-                Growth
-              </h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Kami sangat menghargai perjalanan yang membentuk kami melalui pengalaman dan pembelajaran untuk meningkatkan kualitas kami.
-              </p>
+          <div class="card-hover bg-[#0d339c] text-white rounded-3xl p-8 sm:p-10 shadow-xl flex flex-col items-center text-center relative overflow-hidden">
+            <div class="w-16 h-16 text-[#cfe0ff] flex items-center justify-center mb-6">
+              <!-- Growth Bar Chart Icon -->
+              <svg class="w-14 h-14" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M5 9.2h3V19H5V9.2zM10.6 5h2.8v14h-2.8V5zm5.6 8H19v6h-2.8v-6z"/>
+              </svg>
             </div>
-            <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-[#c52227]">
-              <span>Inovasi Berkelanjutan</span> &rarr;
-            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-4">
+              Growth
+            </h3>
+            <p class="text-sm text-blue-100/90 leading-relaxed">
+              Kami sangat menghargai perjalanan yang membentuk kami melalui pengalaman dan pembelajaran untuk meningkatkan kualitas kami.
+            </p>
           </div>
 
           <!-- Card M: Meaningful Partnership -->
-          <div class="card-hover bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm flex flex-col justify-between relative overflow-hidden group">
-            <div class="relative z-10">
-              <div class="w-14 h-14 rounded-2xl bg-[#061e43] text-white flex items-center justify-center font-extrabold text-2xl shadow-md mb-6 group-hover:bg-[#c52227] transition-colors">
-                M
-              </div>
-              <h3 class="text-xl font-extrabold text-slate-900 mb-3">
-                Meaningful Partnership
-              </h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Kami sangat menghargai para mitra, kepuasan setiap mitra adalah tujuan utama kami untuk menciptakan hubungan baik dan kemitraan jangka panjang.
-              </p>
+          <div class="card-hover bg-[#0d339c] text-white rounded-3xl p-8 sm:p-10 shadow-xl flex flex-col items-center text-center relative overflow-hidden">
+            <div class="w-16 h-16 text-[#cfe0ff] flex items-center justify-center mb-6">
+              <!-- Meaningful Partnership Icon -->
+              <svg class="w-14 h-14" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+              </svg>
             </div>
-            <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-[#c52227]">
-              <span>Kemitraan Jangka Panjang</span> &rarr;
-            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-4">
+              Meaningful Partnership
+            </h3>
+            <p class="text-sm text-blue-100/90 leading-relaxed">
+              Kami sangat menghargai para mitra, kepuasan setiap mitra adalah tujuan utama kami untuk menciptakan hubungan baik dan kemitraan jangka panjang.
+            </p>
           </div>
 
           <!-- Card I: Integrity -->
-          <div class="card-hover bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm flex flex-col justify-between relative overflow-hidden group">
-            <div class="relative z-10">
-              <div class="w-14 h-14 rounded-2xl bg-[#061e43] text-white flex items-center justify-center font-extrabold text-2xl shadow-md mb-6 group-hover:bg-[#c52227] transition-colors">
-                I
-              </div>
-              <h3 class="text-xl font-extrabold text-slate-900 mb-3">
-                Integrity
-              </h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Kami menjalankan setiap layanan dengan kejujuran, transparansi, dan tanggung jawab untuk menjaga kepercayaan mitra kami.
-              </p>
+          <div class="card-hover bg-[#0d339c] text-white rounded-3xl p-8 sm:p-10 shadow-xl flex flex-col items-center text-center relative overflow-hidden">
+            <div class="w-16 h-16 text-[#cfe0ff] flex items-center justify-center mb-6">
+              <!-- Integrity Scale Icon -->
+              <svg class="w-14 h-14" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0012 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 01-2.031.352 5.988 5.988 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 01-2.031.352 5.989 5.989 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971z" />
+              </svg>
             </div>
-            <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-[#c52227]">
-              <span>Kejujuran &amp; Transparansi</span> &rarr;
-            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-4">
+              Integrity
+            </h3>
+            <p class="text-sm text-blue-100/90 leading-relaxed">
+              Kami menjalankan setiap layanan dengan kejujuran, transparansi, dan tanggung jawab untuk menjaga kepercayaan mitra kami.
+            </p>
           </div>
 
         </div>
@@ -445,11 +436,11 @@
     <!-- ============================================================== -->
     <!-- 5. CARA KAMI BEKERJA (Proses Terstruktur 01 - 04)               -->
     <!-- ============================================================== -->
-    <section class="py-16 sm:py-24 bg-white relative overflow-hidden">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section class="py-16 sm:py-24 bg-[#e6effe] relative overflow-hidden">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Header -->
-        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
           <p class="text-xs sm:text-sm font-bold tracking-widest text-[#c52227] uppercase mb-3">
             CARA KAMI BEKERJA
           </p>
@@ -461,66 +452,83 @@
           </p>
         </div>
 
-        <!-- 4 Steps Grid (01 Analyze, 02 Strategize, 03 Execute, 04 Optimize) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <!-- Step 01: Analyze -->
-          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:border-slate-300 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <span class="text-3xl font-extrabold text-[#c52227] font-mono block mb-3">01</span>
-              <h3 class="text-lg font-bold text-slate-900 mb-2">Analyze</h3>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+        <!-- 4-Step Interactive Tab Bar (01 | 02 | 03 | 04) -->
+        <div class="bg-white rounded-2xl shadow-lg p-1.5 grid grid-cols-4 mb-10 sm:mb-12" id="cara-kerja-tabs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" data-work-tab="0" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl bg-[#061e43] text-white transition-all cursor-pointer">
+            01
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-work-tab="1" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl text-[#061e43] hover:bg-slate-50 transition-all cursor-pointer border-l border-slate-200/80">
+            02
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-work-tab="2" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl text-[#061e43] hover:bg-slate-50 transition-all cursor-pointer border-l border-slate-200/80">
+            03
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-work-tab="3" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl text-[#061e43] hover:bg-slate-50 transition-all cursor-pointer border-l border-slate-200/80">
+            04
+          </button>
+        </div>
+
+        <!-- Step Content Panels -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Left: Photo Asset -->
+          <div class="lg:col-span-6">
+            <div class="overflow-hidden rounded-3xl shadow-xl">
+              <img src="/assets/images/about/cara-kerja-analyze.jpg" alt="Proses Terstruktur GMI" class="w-full h-auto object-cover" loading="lazy" width="395" height="227">
+            </div>
+          </div>
+
+          <!-- Right: Active Step Title & Description -->
+          <div class="lg:col-span-6">
+            <div data-work-panel="0" class="work-tab-panel">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Analyze</h3>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Kami memulai dengan memahami kebutuhan, tujuan, dan kondisi operasional mitra. Tim GMI melakukan diskusi serta peninjauan lapangan untuk mengenali ruang lingkup pekerjaan dan potensi risiko. Hasil analisis ini menjadi dasar dalam menentukan layanan yang diperlukan.
               </p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-200/60 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
-              Tahap Peninjauan Lapangan
-            </div>
-          </div>
-
-          <!-- Step 02: Strategize -->
-          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:border-slate-300 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <span class="text-3xl font-extrabold text-[#061e43] font-mono block mb-3">02</span>
-              <h3 class="text-lg font-bold text-slate-900 mb-2">Strategize</h3>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <div data-work-panel="1" class="work-tab-panel hidden">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Strategize</h3>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Berdasarkan hasil analisis, kami menyusun rencana pelaksanaan yang sesuai. Tahap ini mencakup penentuan metode kerja, kebutuhan personel, prosedur, jadwal, serta standar kinerja. Seluruh rencana dibahas bersama mitra sebelum layanan dijalankan.
               </p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-200/60 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
-              Perencanaan Prosedur &amp; Tim
-            </div>
-          </div>
-
-          <!-- Step 03: Execute -->
-          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:border-slate-300 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <span class="text-3xl font-extrabold text-[#c52227] font-mono block mb-3">03</span>
-              <h3 class="text-lg font-bold text-slate-900 mb-2">Execute</h3>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <div data-work-panel="2" class="work-tab-panel hidden">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Execute</h3>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Layanan dijalankan berdasarkan rencana dan prosedur yang telah disepakati. GMI menyiapkan personel, memberikan pembekalan, dan memastikan setiap pihak memahami tanggung jawabnya. Pelaksanaan didukung oleh koordinasi dan pengawasan yang terarah.
               </p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-200/60 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
-              Pelaksanaan Lapangan Disiplin
-            </div>
-          </div>
-
-          <!-- Step 04: Optimize -->
-          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:border-slate-300 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <span class="text-3xl font-extrabold text-[#061e43] font-mono block mb-3">04</span>
-              <h3 class="text-lg font-bold text-slate-900 mb-2">Optimize</h3>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <div data-work-panel="3" class="work-tab-panel hidden">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Optimize</h3>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Kami melakukan pemantauan untuk memastikan kualitas layanan tetap terjaga. Hasil pelaksanaan ditinjau melalui evaluasi kinerja dan masukan dari mitra. Temuan dari proses tersebut digunakan untuk melakukan perbaikan serta meningkatkan efektivitas layanan secara berkelanjutan.
               </p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-200/60 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
-              Evaluasi &amp; Peningkatan Mutu
-            </div>
           </div>
-
         </div>
+
+        <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.work-tab-btn');
+            const panels = document.querySelectorAll('.work-tab-panel');
+            if (!tabs.length) return;
+            tabs.forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const idx = btn.getAttribute('data-work-tab');
+                tabs.forEach((t) => {
+                  const active = t.getAttribute('data-work-tab') === idx;
+                  t.setAttribute('aria-selected', active ? 'true' : 'false');
+                  t.classList.toggle('bg-[#061e43]', active);
+                  t.classList.toggle('text-white', active);
+                  t.classList.toggle('text-[#061e43]', !active);
+                  t.classList.toggle('hover:bg-slate-50', !active);
+                });
+                panels.forEach((p) => {
+                  p.classList.toggle('hidden', p.getAttribute('data-work-panel') !== idx);
+                });
+              });
+            });
+          });
+        </script>
 
       </div>
     </section>
