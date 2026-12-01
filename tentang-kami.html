@@ -407,7 +407,7 @@
     <!-- ============================================================== -->
     <!-- 5. CARA KAMI BEKERJA (Proses Terstruktur 01 - 04)               -->
     <!-- ============================================================== -->
-    <section class="py-16 sm:py-24 bg-[#e6effe] relative overflow-hidden">
+    <section class="min-h-[100dvh] flex flex-col justify-center py-16 sm:py-24 bg-[#e6effe] relative overflow-hidden">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Header -->
@@ -482,20 +482,27 @@
             const tabs = document.querySelectorAll('.work-tab-btn');
             const panels = document.querySelectorAll('.work-tab-panel');
             if (!tabs.length) return;
+            let current = 0;
+            const activate = (idx) => {
+              current = Number(idx);
+              tabs.forEach((t) => {
+                const active = Number(t.getAttribute('data-work-tab')) === current;
+                t.setAttribute('aria-selected', active ? 'true' : 'false');
+                t.classList.toggle('bg-[#061e43]', active);
+                t.classList.toggle('text-white', active);
+                t.classList.toggle('text-[#061e43]', !active);
+                t.classList.toggle('hover:bg-slate-50', !active);
+              });
+              panels.forEach((p) => {
+                p.classList.toggle('hidden', Number(p.getAttribute('data-work-panel')) !== current);
+              });
+            };
+            let timer = setInterval(() => activate((current + 1) % tabs.length), 2000);
             tabs.forEach((btn) => {
               btn.addEventListener('click', () => {
-                const idx = btn.getAttribute('data-work-tab');
-                tabs.forEach((t) => {
-                  const active = t.getAttribute('data-work-tab') === idx;
-                  t.setAttribute('aria-selected', active ? 'true' : 'false');
-                  t.classList.toggle('bg-[#061e43]', active);
-                  t.classList.toggle('text-white', active);
-                  t.classList.toggle('text-[#061e43]', !active);
-                  t.classList.toggle('hover:bg-slate-50', !active);
-                });
-                panels.forEach((p) => {
-                  p.classList.toggle('hidden', p.getAttribute('data-work-panel') !== idx);
-                });
+                clearInterval(timer);
+                activate(btn.getAttribute('data-work-tab'));
+                timer = setInterval(() => activate((current + 1) % tabs.length), 2000);
               });
             });
           });
