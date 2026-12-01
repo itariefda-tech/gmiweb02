@@ -206,7 +206,7 @@
     <!-- ============================================================== -->
     <!-- 2. HERO SECTION                                                -->
     <!-- ============================================================== -->
-    <section id="beranda" class="relative min-h-[580px] sm:min-h-[640px] lg:min-h-[680px] flex items-end justify-center overflow-hidden pt-40 sm:pt-48 pb-12 sm:pb-14">
+    <section id="beranda" class="relative min-h-[853px] sm:min-h-[941px] lg:min-h-[1000px] flex items-end justify-center overflow-hidden pt-40 sm:pt-48 pb-12 sm:pb-16">
       
       <!-- Background Image Slideshow (4 Slides - Slide Default Durasi Lebih Lama) -->
       <div class="absolute inset-0 z-0 overflow-hidden" id="hero-slider" aria-hidden="true">
@@ -239,9 +239,6 @@
           </picture>
         </div>
 
-        <!-- Blue Gradient Overlay matching design -->
-        <div class="absolute inset-0 hero-gradient z-[1]"></div>
-
         <!-- Slide Indicators (Subtle Minimalist Bar Dots) -->
         <div class="absolute bottom-4 inset-x-0 z-[2] flex items-center justify-center gap-2">
           <button type="button" class="hero-slide-indicator w-8 h-1.5 rounded-full bg-white transition-all duration-300" data-hero-dot="0" aria-label="Slide 1"></button>
@@ -254,17 +251,17 @@
 
       <!-- Hero Content -->
       <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div class="max-w-2xl mx-auto text-center bg-white/50 backdrop-blur-md rounded-3xl sm:rounded-[28px] shadow-2xl border border-white/60 px-6 py-6 sm:px-10 sm:py-8">
-          <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#061e43] tracking-tight leading-tight mb-3 sm:mb-4">
+        <div class="max-w-3xl lg:max-w-4xl mx-auto text-center bg-white/75 backdrop-blur-sm rounded-3xl sm:rounded-[30px] shadow-2xl border border-white/60 px-6 py-7 sm:px-10 sm:py-9 lg:px-12 lg:py-10">
+          <h1 class="text-[29px] sm:text-[35px] md:text-[41px] lg:text-[47px] sm:whitespace-nowrap font-extrabold text-[#061e43] tracking-tight leading-tight mb-4 sm:mb-5">
             Your Professional Services Partner
           </h1>
-          <p class="text-xs sm:text-sm md:text-[15px] text-slate-600 font-normal leading-relaxed mb-5 sm:mb-6 max-w-xl mx-auto">
+          <p class="text-[13px] sm:text-[15px] md:text-[17px] lg:text-[19px] text-slate-800 font-normal leading-relaxed mb-6 sm:mb-7 max-w-2xl mx-auto">
             Solusi profesional dan terintegrasi untuk mendukung kebutuhan operasional, keamanan, konsultasi, dan investigasi setiap mitra.
           </p>
-          <div class="flex flex-wrap items-center justify-center gap-3">
-            <a href="tentang-kami.html" class="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 group">
+          <div class="flex flex-wrap items-center justify-center gap-4">
+            <a href="tentang-kami.html" class="inline-flex items-center gap-2.5 px-6 sm:px-8 py-3 sm:py-3.5 text-sm sm:text-base lg:text-lg font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 group">
               <span>Kenal Kami Lebih Jauh</span>
-              <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
             </a>
@@ -282,7 +279,7 @@
           
           <!-- Left Column: Heading, Photo, CTA Button -->
           <div class="lg:col-span-6 space-y-6 sm:space-y-8">
-            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight leading-tight">
               Kelola Bisnis Anda Lebih<br class="hidden sm:inline"> Mudah Bersama Kami
             </h2>
 
@@ -338,7 +335,7 @@
     <!-- ============================================================== -->
     <!-- 4. LAYANAN KAMI (4 Service Cards in 2x2 Grid)                  -->
     <!-- ============================================================== -->
-    <section id="layanan-kami" class="services-gradient py-16 sm:py-24 relative">
+    <section id="layanan-kami" class="bg-white py-16 sm:py-24 relative">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Header Section -->
@@ -465,7 +462,7 @@
     <!-- ============================================================== -->
     <!-- 5. SERTIFIKASI & ASOSIASI (Deep Royal Blue Section with Tabs)  -->
     <!-- ============================================================== -->
-    <section class="cert-gradient py-16 sm:py-24 text-white relative">
+    <section class="cert-gradient min-h-[100dvh] flex flex-col justify-center py-16 sm:py-24 text-white relative">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Header -->
@@ -613,18 +610,21 @@
 
   <!-- 7. KLIEN KAMI (Client Logos Showcase - Dual Row Marquee)       -->
     <!-- ============================================================== -->
-    <section id="klien-kami" class="py-16 sm:py-24 bg-slate-50/70 relative overflow-hidden border-t border-slate-100">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-10 sm:mb-14">
+    <section id="klien-kami" class="min-h-[100dvh] flex flex-col justify-center py-16 sm:py-24 bg-white relative overflow-hidden border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 sm:mb-16 w-full">
         
         <!-- Header -->
-        <div class="text-center max-w-4xl mx-auto">
-          <p class="text-xs sm:text-sm font-bold tracking-widest text-[#c52227] uppercase mb-3">
+        <div class="text-center max-w-6xl mx-auto">
+          <p class="text-xs sm:text-sm font-bold tracking-widest text-[#c52227] uppercase mb-4">
             KLIEN KAMI
           </p>
-          <h2 class="text-lg sm:text-xl md:text-2xl lg:text-[28px] font-extrabold text-[#061e43] tracking-tight leading-snug">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#061e43] tracking-tight leading-tight">
             <span class="block sm:whitespace-nowrap">Sejak 2009, GMI telah di percaya oleh berbagai</span>
             <span class="block sm:whitespace-nowrap">perusahaan dari beragam sektor industri.</span>
           </h2>
+          <p class="mt-5 sm:mt-6 text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl mx-auto">
+            Bagi GMI, kemitraan bukan sekadar hubungan kerja, melainkan fondasi untuk tumbuh dan mencapai keberhasilan bersama. Karena itu, kami berupaya hadir di setiap langkah, mendengarkan kebutuhan klien, dan menyesuaikan dukungan seiring perkembangan mereka.
+          </p>
         </div>
 
       </div>
@@ -633,57 +633,57 @@
       <div class="relative w-full overflow-hidden space-y-4 sm:space-y-6">
         
         <!-- Left & Right Gradient Fade Masks for smooth entrance & exit -->
-        <div class="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-44 bg-gradient-to-r from-slate-50 via-slate-50/80 to-transparent z-10"></div>
-        <div class="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-44 bg-gradient-to-l from-slate-50 via-slate-50/80 to-transparent z-10"></div>
+        <div class="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-44 bg-gradient-to-r from-white via-white/80 to-transparent z-10"></div>
+        <div class="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-44 bg-gradient-to-l from-white via-white/80 to-transparent z-10"></div>
 
         <!-- ROW 1: Marquee moving to the LEFT -->
         <div class="relative w-full overflow-hidden py-1">
           <div class="animate-marquee-left flex items-center gap-4 sm:gap-6">
             
             <!-- Set 1 (Row 1: 7 Logos) -->
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/indosat-ooredoo.webp" type="image/webp">
-                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison Tbk" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
+                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison Tbk" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/mrt-jakarta.webp" type="image/webp">
-                <img src="/assets/images/clients/mrt-jakarta.png" alt="PT MRT Jakarta" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="100" height="44">
+                <img src="/assets/images/clients/mrt-jakarta.png" alt="PT MRT Jakarta" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="100" height="44">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/bumimulia.webp" type="image/webp">
-                <img src="/assets/images/clients/bumimulia.jpg" alt="PT Bumimulia Indah Utama" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
+                <img src="/assets/images/clients/bumimulia.jpg" alt="PT Bumimulia Indah Utama" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/jakpro.webp" type="image/webp">
                 <img src="/assets/images/clients/jakpro.jpg" alt="PT Jakarta Propertindo (Jakpro)" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="42">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/argo-pantes.webp" type="image/webp">
-                <img src="/assets/images/clients/argo-pantes.png" alt="PT Argo Pantes Tbk" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/argo-pantes.png" alt="PT Argo Pantes Tbk" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/abm.webp" type="image/webp">
-                <img src="/assets/images/clients/abm.jpg" alt="PT ABM Investama Tbk" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="100" height="46">
+                <img src="/assets/images/clients/abm.jpg" alt="PT ABM Investama Tbk" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="100" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/kuehne-nagel.webp" type="image/webp">
                 <img src="/assets/images/clients/kuehne-nagel.jpg" alt="Kuehne + Nagel Logistics" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="42">
@@ -691,49 +691,49 @@
             </div>
 
             <!-- Set 2 (Duplicated for seamless loop) -->
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/indosat-ooredoo.webp" type="image/webp">
-                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison Tbk" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
+                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison Tbk" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/mrt-jakarta.webp" type="image/webp">
-                <img src="/assets/images/clients/mrt-jakarta.png" alt="PT MRT Jakarta" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="100" height="44">
+                <img src="/assets/images/clients/mrt-jakarta.png" alt="PT MRT Jakarta" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="100" height="44">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/bumimulia.webp" type="image/webp">
-                <img src="/assets/images/clients/bumimulia.jpg" alt="PT Bumimulia Indah Utama" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
+                <img src="/assets/images/clients/bumimulia.jpg" alt="PT Bumimulia Indah Utama" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="48">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/jakpro.webp" type="image/webp">
                 <img src="/assets/images/clients/jakpro.jpg" alt="PT Jakarta Propertindo (Jakpro)" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="42">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/argo-pantes.webp" type="image/webp">
-                <img src="/assets/images/clients/argo-pantes.png" alt="PT Argo Pantes Tbk" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/argo-pantes.png" alt="PT Argo Pantes Tbk" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/abm.webp" type="image/webp">
-                <img src="/assets/images/clients/abm.jpg" alt="PT ABM Investama Tbk" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="100" height="46">
+                <img src="/assets/images/clients/abm.jpg" alt="PT ABM Investama Tbk" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="100" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/kuehne-nagel.webp" type="image/webp">
                 <img src="/assets/images/clients/kuehne-nagel.jpg" alt="Kuehne + Nagel Logistics" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="42">
@@ -748,102 +748,102 @@
           <div class="animate-marquee-right flex items-center gap-4 sm:gap-6">
             
             <!-- Set 1 (Row 2: 7 Logos) -->
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/cakra-steel.webp" type="image/webp">
-                <img src="/assets/images/clients/cakra-steel.png" alt="CS Cakra Steel" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="90" height="46">
+                <img src="/assets/images/clients/cakra-steel.png" alt="CS Cakra Steel" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="90" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/bottega-artisan.webp" type="image/webp">
-                <img src="/assets/images/clients/bottega-artisan.png" alt="Bottega Artisan" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/bottega-artisan.png" alt="Bottega Artisan" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/alam-lestari.webp" type="image/webp">
                 <img src="/assets/images/clients/alam-lestari.jpg" alt="PT Alam Lestari Indonesia" class="max-h-12 sm:max-h-13 w-auto object-contain" loading="lazy" decoding="async" width="90" height="50">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/bahana-mega-prestasi.webp" type="image/webp">
-                <img src="/assets/images/clients/bahana-mega-prestasi.jpg" alt="PT New Bahana Mega Prestasi" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/bahana-mega-prestasi.jpg" alt="PT New Bahana Mega Prestasi" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/izzara.webp" type="image/webp">
                 <img src="/assets/images/clients/izzara.png" alt="Izzara Executive Apartment" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="40">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/ktm.webp" type="image/webp">
                 <img src="/assets/images/clients/ktm.jpg" alt="KTM Indonesia" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="40">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/indosat-ooredoo.webp" type="image/webp">
-                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
             <!-- Set 2 (Duplicated for seamless loop) -->
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/cakra-steel.webp" type="image/webp">
-                <img src="/assets/images/clients/cakra-steel.png" alt="CS Cakra Steel" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="90" height="46">
+                <img src="/assets/images/clients/cakra-steel.png" alt="CS Cakra Steel" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="90" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/bottega-artisan.webp" type="image/webp">
-                <img src="/assets/images/clients/bottega-artisan.png" alt="Bottega Artisan" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/bottega-artisan.png" alt="Bottega Artisan" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/alam-lestari.webp" type="image/webp">
                 <img src="/assets/images/clients/alam-lestari.jpg" alt="PT Alam Lestari Indonesia" class="max-h-12 sm:max-h-13 w-auto object-contain" loading="lazy" decoding="async" width="90" height="50">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/bahana-mega-prestasi.webp" type="image/webp">
-                <img src="/assets/images/clients/bahana-mega-prestasi.jpg" alt="PT New Bahana Mega Prestasi" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/bahana-mega-prestasi.jpg" alt="PT New Bahana Mega Prestasi" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/izzara.webp" type="image/webp">
                 <img src="/assets/images/clients/izzara.png" alt="Izzara Executive Apartment" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="40">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/ktm.webp" type="image/webp">
                 <img src="/assets/images/clients/ktm.jpg" alt="KTM Indonesia" class="max-h-10 sm:max-h-11 w-auto object-contain" loading="lazy" decoding="async" width="100" height="40">
               </picture>
             </div>
 
-            <div class="client-logo-card bg-white rounded-2xl px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-200/90 shadow-2xs flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
+            <div class="px-6 sm:px-8 py-3.5 sm:py-4 flex items-center justify-center shrink-0 min-w-[170px] sm:min-w-[210px] h-20 sm:h-24">
               <picture class="flex items-center justify-center">
                 <source srcset="/assets/images/clients/indosat-ooredoo.webp" type="image/webp">
-                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison" class="max-h-11 sm:max-h-12 w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
+                <img src="/assets/images/clients/indosat-ooredoo.png" alt="PT Indosat Ooredoo Hutchison" class="max-h-[47px] sm:max-h-[51px] w-auto object-contain" loading="lazy" decoding="async" width="110" height="46">
               </picture>
             </div>
 
@@ -853,10 +853,13 @@
       </div>
     </section>
 
+  </main>
+
+  <div class="min-h-[100dvh] flex flex-col">
     <!-- ============================================================== -->
     <!-- 8. CTA SECTION (Skyline Banner with Dual Action & Career Card) -->
     <!-- ============================================================== -->
-    <section class="relative min-h-[420px] sm:min-h-[460px] lg:min-h-[500px] flex items-center justify-center overflow-hidden">
+    <section class="relative flex-1 min-h-[420px] sm:min-h-[460px] lg:min-h-[500px] flex items-center justify-center overflow-hidden">
       <!-- Background Image with WebP -->
       <div class="absolute inset-0 z-0">
         <picture class="w-full h-full block">
@@ -886,88 +889,9 @@
             </div>
           </div>
 
-          <!-- Right Column: Decorated Career & Recruitment Card -->
-          <div class="lg:col-span-5 w-full">
-            <div class="relative group card-fade-in-right">
-              <!-- Ambient Backlight Aura (Clean Deep Blue, No Red) -->
-              <div class="absolute -inset-0.5 bg-gradient-to-r from-blue-600/25 via-indigo-600/25 to-sky-500/20 rounded-3xl blur-xl opacity-75 group-hover:opacity-100 transition duration-500 pointer-events-none"></div>
-
-              <!-- Main Card Container -->
-              <div class="relative bg-[#041634]/95 sm:bg-[#061e43]/90 backdrop-blur-xl rounded-3xl p-6 sm:p-8 border border-white/15 hover:border-white/30 shadow-2xl transition-all duration-300 transform group-hover:-translate-y-1 overflow-hidden">
-                
-                <!-- Ambient Decorative Radial Highlights (Clean Blue Only) -->
-                <div class="absolute -top-12 -right-12 w-44 h-44 bg-blue-500/15 rounded-full blur-2xl pointer-events-none"></div>
-                <div class="absolute -bottom-10 -left-10 w-36 h-36 bg-blue-600/10 rounded-full blur-xl pointer-events-none"></div>
-
-                <!-- Card Header: Badges & Live Status -->
-                <div class="relative z-10 flex flex-wrap items-center justify-between gap-2.5 mb-4 sm:mb-5">
-                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c52227] text-white text-xs font-extrabold uppercase tracking-wider shadow-sm">
-                    <span class="relative flex h-2 w-2">
-                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
-                    </span>
-                    <span>Peluang Karir</span>
-                  </div>
-                </div>
-
-                <!-- Card Title -->
-                <h3 class="relative z-10 text-xl sm:text-2xl font-extrabold text-white leading-snug mb-3">
-                  Bergabung Bersama <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-red-500">5.000+</span> Tenaga Profesional GMI
-                </h3>
-
-                <!-- Card Description -->
-                <p class="relative z-10 text-xs sm:text-sm text-slate-200/90 leading-relaxed font-normal mb-5">
-                  Kami membuka kesempatan karir di berbagai bidang operasional, keamanan terpadu, staf administrasi, teknisi, dan manajemen lapangan di seluruh Indonesia.
-                </p>
-
-                <!-- Feature Perks / Decorative Mini Badges -->
-                <div class="relative z-10 flex flex-wrap gap-2 mb-6">
-                  <span class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs text-slate-200 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg">
-                    <svg class="w-3.5 h-3.5 text-red-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                    </svg>
-                    BPJS &amp; Jaminan Resmi
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs text-slate-200 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg">
-                    <svg class="w-3.5 h-3.5 text-red-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                    </svg>
-                    Pelatihan &amp; Sertifikasi
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs text-slate-200 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg">
-                    <svg class="w-3.5 h-3.5 text-red-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-                    </svg>
-                    Penempatan Seluruh RI
-                  </span>
-                </div>
-
-                <!-- Card Action & Security / Trust Assurance -->
-                <div class="relative z-10 pt-3 border-t border-white/10 flex items-center">
-                  <a href="karir.html" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-[#061e43] bg-white hover:bg-slate-100 shadow-md hover:shadow-xl transition-all duration-300 group transform hover:-translate-y-0.5 whitespace-nowrap">
-                    <span class="whitespace-nowrap">Lihat Lowongan &amp; Lamar</span>
-                    <svg class="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                    </svg>
-                  </a>
-                </div>
-
-              </div>
-            </div>
-          </div>
-
         </div>
       </div>
     </section>
-
-
-
-  
-
-  
-
-</main>
 
   <!-- ============================================================== -->
   <!-- 9. FOOTER (Deep Navy Theme)                                    -->
@@ -1097,6 +1021,7 @@
 
     </div>
   </footer>
+  </div>
 
   <!-- ============================================================== -->
   <!-- FLOATING WHATSAPP CTA WIDGET                                   -->

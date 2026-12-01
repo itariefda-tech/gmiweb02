@@ -523,35 +523,39 @@
     <!-- ============================================================== -->
     <!-- 3. SECTION: PORTAL CLIENT                                       -->
     <!-- ============================================================== -->
-    <section class="relative min-h-[380px] sm:min-h-[440px] flex items-center justify-start overflow-hidden">
-      <!-- Background Skyline Asset Image -->
+    <!-- ============================================================== -->
+    <!-- 8. CTA SECTION (Skyline Banner with Dual Action & Career Card) -->
+    <!-- ============================================================== -->
+    <section class="relative min-h-[420px] sm:min-h-[460px] lg:min-h-[500px] flex items-center justify-center overflow-hidden">
+      <!-- Background Image with WebP -->
       <div class="absolute inset-0 z-0">
         <picture class="w-full h-full block">
           <source srcset="/assets/images/cta/cta-skyline.webp" type="image/webp">
-          <img src="/assets/images/cta/cta-skyline.jpg" alt="Portal Client Layanan Terintegrasi PT Grup Mitra Indonesia" class="w-full h-full object-cover object-center" width="1920" height="800" loading="lazy">
+          <img src="/assets/images/cta/cta-skyline.jpg" alt="Modern Jakarta Skyline at Sunset GMI" class="w-full h-full object-cover object-center" loading="lazy" decoding="async" width="1200" height="675">
         </picture>
         <div class="absolute inset-0 cta-gradient"></div>
       </div>
 
-      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-white w-full py-16 sm:py-20">
-        <div class="max-w-2xl lg:max-w-3xl text-left">
-          <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-4">
-            Portal Client Terintegrasi GMI
-          </h2>
+      <!-- CTA Content -->
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16 sm:py-20 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
-          <p class="text-sm sm:text-base md:text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl font-normal">
-            Platform pemantauan operasional 24/7 bagi seluruh mitra resmi. Akses laporan presensi personel, patroli keamanan digital, pengajuan tiket operasional, serta transparansi penagihan dalam satu dasbor terpadu.
-          </p>
+          <!-- Left Column: Business & Operational Solutions Consultation -->
+          <div class="lg:col-span-7 text-left">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-8">
+              Mari diskusikan solusi yang tepat untuk kebutuhan Anda
+            </h2>
 
-          <div>
-            <!-- Button menuju section form login pada halaman contact us -->
-            <a href="contact-us.html#portal-auth" class="btn-wiggle-hover inline-flex items-center gap-3 px-8 py-3.5 sm:py-4 text-sm sm:text-base font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-xl hover:shadow-2xl transition-all duration-200 cursor-pointer group">
-              <span>Masuk ke Portal Client</span>
-              <svg class="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-              </svg>
-            </a>
+            <div class="flex flex-wrap items-center gap-4">
+              <button type="button" data-open-consultation class="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 group">
+                <span>Konsultasi Kebutuhan</span>
+                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+            </div>
           </div>
+
         </div>
       </div>
     </section>

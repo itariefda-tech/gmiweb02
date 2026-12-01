@@ -658,41 +658,39 @@
       </div>
     </section>
 
-    <!-- ============================================================ -->
-    <!-- 6. SECTION: CTA BANNER                                       -->
-    <!-- ============================================================ -->
-    <section class="relative py-20 sm:py-28 lg:py-32 overflow-hidden flex items-center min-h-[380px] sm:min-h-[440px]">
-      <!-- Background Image with WebP & JPG -->
+    <!-- ============================================================== -->
+    <!-- 8. CTA SECTION (Skyline Banner with Dual Action & Career Card) -->
+    <!-- ============================================================== -->
+    <section class="relative min-h-[420px] sm:min-h-[460px] lg:min-h-[500px] flex items-center justify-center overflow-hidden">
+      <!-- Background Image with WebP -->
       <div class="absolute inset-0 z-0">
         <picture class="w-full h-full block">
-          <source srcset="/assets/images/services/security-cta-banner.webp" type="image/webp">
-          <img src="/assets/images/services/security-cta-banner.jpg" alt="Konsultasi Sistem Keamanan PT Grup Mitra Indonesia" class="w-full h-full object-cover object-center" width="2400" height="669" loading="lazy">
+          <source srcset="/assets/images/cta/cta-skyline.webp" type="image/webp">
+          <img src="/assets/images/cta/cta-skyline.jpg" alt="Modern Jakarta Skyline at Sunset GMI" class="w-full h-full object-cover object-center" loading="lazy" decoding="async" width="1200" height="675">
         </picture>
-        <div class="absolute inset-0 bg-gradient-to-t from-[#022f66]/95 via-[#022f66]/85 to-[#022f66]/65 md:bg-gradient-to-r md:from-[#022f66]/95 md:via-[#022f66]/85 md:to-[#022f66]/40"></div>
+        <div class="absolute inset-0 cta-gradient"></div>
       </div>
 
-      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-white w-full">
-        <div class="max-w-2xl lg:max-w-3xl text-left">
-          <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
-            Bangun Sistem Keamanan yang<br class="hidden sm:inline"> Tepat untuk Kebutuhan Anda
-          </h2>
+      <!-- CTA Content -->
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16 sm:py-20 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Left Column: Business & Operational Solutions Consultation -->
+          <div class="lg:col-span-7 text-left">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-8">
+              Mari diskusikan solusi yang tepat untuk kebutuhan Anda
+            </h2>
 
-          <p class="text-blue-100 text-sm sm:text-base md:text-lg leading-relaxed mb-8 max-w-xl font-normal">
-            Konsultasikan kebutuhan keamanan di lingkungan operasional perusahaan Anda bersama tim GMI.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-4">
-            <button type="button" data-open-consultation class="inline-flex items-center gap-3 px-8 py-4 text-base font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-xl hover:shadow-2xl transition-all duration-200 group">
-              <span>Hubungi Kami</span>
-              <svg class="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-              </svg>
-            </button>
-
-            <button type="button" data-open-consultation class="inline-flex items-center gap-2.5 px-7 py-4 text-base font-semibold text-white bg-white/10 hover:bg-white/20 rounded-full border border-white/20 transition-all">
-              <span>Konsultasikan Kebutuhan</span>
-            </button>
+            <div class="flex flex-wrap items-center gap-4">
+              <button type="button" data-open-consultation class="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 group">
+                <span>Konsultasi Kebutuhan</span>
+                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
