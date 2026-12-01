@@ -85,7 +85,7 @@
                 <a href="karir.html" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:text-[#c52227] hover:bg-slate-50 transition-colors">
                   Portal Pelamar
                 </a>
-                <a href="#" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-400 hover:text-slate-600 hover:bg-slate-50 transition-colors flex items-center justify-between" title="Portal Pelatihan (Segera Hadir)">
+                <a href="#" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-400 hover:text-slate-900 hover:bg-slate-50 transition-colors flex items-center justify-between" title="Portal Pelatihan (Segera Hadir)">
                   <span>Portal Pelatihan</span>
                   <span class="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 border border-slate-200">Demo</span>
                 </a>
@@ -124,7 +124,7 @@
           <source srcset="/assets/images/logo/Logo-GMI01.webp" type="image/webp">
             <img src="/assets/images/logo/Logo-GMI01.png" alt="Grup Mitra Indonesia Logo" class="h-8 w-auto object-contain" width="120" height="34">
         </picture>
-        <button id="drawer-close-btn" type="button" aria-label="Tutup Menu" class="p-2 rounded-full text-slate-400 hover:text-slate-600 hover:bg-slate-100">
+        <button id="drawer-close-btn" type="button" aria-label="Tutup Menu" class="p-2 rounded-full text-slate-400 hover:text-slate-900 hover:bg-slate-100">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
           </svg>
@@ -162,7 +162,7 @@
             <a href="karir.html" class="drawer-nav-link block px-2.5 py-2 rounded-lg hover:bg-slate-50 hover:text-red-600 text-slate-700 text-sm font-medium">
               Portal Pelamar
             </a>
-            <a href="#" class="drawer-nav-link block px-2.5 py-2 rounded-lg hover:bg-slate-50 text-slate-400 hover:text-slate-600 text-sm font-medium flex items-center justify-between" title="Portal Pelatihan (Segera Hadir)">
+            <a href="#" class="drawer-nav-link block px-2.5 py-2 rounded-lg hover:bg-slate-50 text-slate-400 hover:text-slate-900 text-sm font-medium flex items-center justify-between" title="Portal Pelatihan (Segera Hadir)">
               <span>Portal Pelatihan</span>
               <span class="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 border border-slate-200">Demo</span>
             </a>
@@ -234,10 +234,10 @@
 
           <!-- Right Column: Rounded Photo -->
           <div class="lg:col-span-6">
-            <div class="overflow-hidden rounded-3xl shadow-2xl border border-white/10">
+            <div class="relative w-full aspect-[4/3] sm:aspect-[16/11] rounded-3xl overflow-hidden shadow-2xl border border-white/10">
               <picture class="w-full h-full block">
                 <source srcset="/assets/images/services/manpower-hero-bg.webp" type="image/webp">
-                <img src="/assets/images/services/manpower-hero-bg.jpg" alt="Manpower Outsourcing GMI" class="w-full h-auto object-cover object-center" width="1280" height="720" loading="eager" fetchpriority="high">
+                <img src="/assets/images/services/manpower-hero-bg.jpg" alt="Manpower Outsourcing GMI" class="w-full h-full object-cover object-center" width="1280" height="720" loading="eager" fetchpriority="high">
               </picture>
             </div>
           </div>
@@ -248,82 +248,103 @@
 
 
     <!-- ============================================================ -->
-    <!-- 3. SECTION: SOLUSI TENAGA KERJA SESUAI KEBUTUHAN PERUSAHAAN -->
+    <!-- 8. SECTION: MENDUKUNG BERBAGAI LINGKUNGAN OPERASIONAL        -->
     <!-- ============================================================ -->
-    <section id="solusi" class="py-20 sm:py-28 bg-white border-b border-slate-200/80">
+    <section class="py-20 sm:py-28 bg-white border-b border-slate-200/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <p class="text-xs sm:text-sm font-bold tracking-widest text-[#c52227] uppercase mb-3">
+            SOLUSI KAMI
+          </p>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#061e43] tracking-tight mb-4">
+            Menciptakan lingkungan kerja yang<br class="hidden sm:inline"> lebih aman, dan nyaman
+          </h2>
+          <p class="text-sm sm:text-base text-slate-900 leading-relaxed">
+            Kami percaya bahwa lingkungan kerja yang baik dimulai dari orang-orang yang tepat. Melalui tenaga kerja yang kompeten dan berbagai layanan yang disesuaikan dengan kebutuhan Anda, kami membantu menjaga kelancaran operasional perusahaan, sehingga Anda dapat lebih fokus pada pengembangan bisnis Anda.
+          </p>
+        </div>
+
+        <!-- 6 Environments Grid (2 Rows x 3 Cols) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           
-          <!-- Left: Feature Image (Stretched to match narrative height) -->
-          <div class="lg:col-span-5 order-2 lg:order-1 flex flex-col">
-            <div class="relative group w-full h-full flex flex-col">
-              <div class="absolute -inset-2 bg-gradient-to-r from-red-600/20 to-blue-600/20 rounded-3xl blur-xl opacity-70 group-hover:opacity-100 transition duration-500"></div>
-              <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-white w-full h-full min-h-[380px] sm:min-h-[440px] lg:min-h-full">
-                <picture class="w-full h-full block">
-                  <source srcset="/assets/images/services/manpower-solution.webp" type="image/webp">
-                  <img src="/assets/images/services/manpower-solution.jpg" alt="Solusi Tenaga Kerja Sesuai Kebutuhan Perusahaan GMI" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105" width="800" height="533" loading="lazy">
-                </picture>
-              </div>
+          <!-- Env 1: Perkantoran -->
+          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
+              <picture class="w-full h-full block">
+                <source srcset="/assets/images/services/env-perkantoran.webp" type="image/webp">
+                <img src="/assets/images/services/env-perkantoran.webp" alt="Lingkungan Operasional Perkantoran" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
+              </picture>
+            </div>
+            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
+              Perkantoran
             </div>
           </div>
 
-          <!-- Right: Text Narrative & Value Props -->
-          <div class="lg:col-span-7 order-1 lg:order-2 space-y-6 flex flex-col justify-center">
-            <div>
-              <div class="w-12 h-1 bg-[#c52227] mb-3"></div>
-              <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#061e43] tracking-tight leading-tight">
-                Solusi Tenaga Kerja Sesuai Kebutuhan Perusahaan
-              </h2>
+          <!-- Env 2: Industri & Manufaktur -->
+          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
+              <picture class="w-full h-full block">
+                <source srcset="/assets/images/services/env-manufaktur.webp" type="image/webp">
+                <img src="/assets/images/services/env-manufaktur.webp" alt="Lingkungan Operasional Industri & Manufaktur" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
+              </picture>
             </div>
-
-            <p class="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              GMI membantu perusahaan memenuhi kebutuhan tenaga kerja melalui proses rekrutmen, seleksi, pelatihan, penempatan, dan pengelolaan yang terstruktur. Setiap personel dipersiapkan untuk mendukung aktivitas operasional secara profesional dan berkelanjutan.
-            </p>
-
-            <!-- Value Bullets -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-              <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-                <div class="w-8 h-8 rounded-full bg-red-100 text-[#c52227] flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-[#061e43]">Rekrutmen Terarah</h4>
-                  <p class="text-xs text-slate-500 mt-0.5">Seleksi berbasis uji kompetensi posisi &amp; latar belakang terverifikasi.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-                <div class="w-8 h-8 rounded-full bg-blue-100 text-[#022f66] flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-[#061e43]">Legal &amp; Compliance</h4>
-                  <p class="text-xs text-slate-500 mt-0.5">Kepatuhan UU Ketenagakerjaan, BPJS TK, BPJS Kesehatan &amp; payroll teratur.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-                <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-[#061e43]">Cepat &amp; Tanggap</h4>
-                  <p class="text-xs text-slate-500 mt-0.5">Penyiapan talent pool siap kerja untuk pemenuhan lonjakan kebutuhan.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-                <div class="w-8 h-8 rounded-full bg-purple-100 text-purple-600 flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-[#061e43]">Supervisi &amp; Evaluasi</h4>
-                  <p class="text-xs text-slate-500 mt-0.5">Monitoring performa berkala dan laporan presensi berbasis portal.</p>
-                </div>
-              </div>
+            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
+              Industri &amp; Manufaktur
             </div>
+          </div>
 
+          <!-- Env 3: Pergudangan & Logistik -->
+          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
+              <picture class="w-full h-full block">
+                <source srcset="/assets/images/services/env-pergudangan.webp" type="image/webp">
+                <img src="/assets/images/services/env-pergudangan.webp" alt="Lingkungan Operasional Pergudangan & Logistik" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
+              </picture>
+            </div>
+            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
+              Pergudangan &amp; Logistik
+            </div>
+          </div>
+
+          <!-- Env 4: Properti & Kawasan Komersial -->
+          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
+              <picture class="w-full h-full block">
+                <source srcset="/assets/images/services/env-komersial.webp" type="image/webp">
+                <img src="/assets/images/services/env-komersial.webp" alt="Lingkungan Operasional Properti & Kawasan Komersial" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
+              </picture>
+            </div>
+            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
+              Properti &amp; Kawasan Komersial
+            </div>
+          </div>
+
+          <!-- Env 5: Retail -->
+          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
+              <picture class="w-full h-full block">
+                <source srcset="/assets/images/services/env-retail.webp" type="image/webp">
+                <img src="/assets/images/services/env-retail.webp" alt="Lingkungan Operasional Retail" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
+              </picture>
+            </div>
+            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
+              Retail
+            </div>
+          </div>
+
+          <!-- Env 6: Hospitality -->
+          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
+              <picture class="w-full h-full block">
+                <source srcset="/assets/images/services/env-hospitality.webp" type="image/webp">
+                <img src="/assets/images/services/env-hospitality.webp" alt="Lingkungan Operasional Hospitality" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
+              </picture>
+            </div>
+            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
+              Hospitality
+            </div>
           </div>
 
         </div>
@@ -867,6 +888,106 @@
 
 
     <!-- ============================================================ -->
+    <!-- 3A. CARA KAMI BEKERJA (01-04 Interactive Tabs + Photo)       -->
+    <!-- ============================================================ -->
+    <section class="py-16 sm:py-24 bg-[#e6effe] relative overflow-hidden border-b border-slate-200/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+          <p class="text-xs sm:text-sm font-bold tracking-widest text-[#c52227] uppercase mb-3">
+            CARA KAMI BEKERJA
+          </p>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#061e43] tracking-tight mb-4">
+            Lebih dari sekadar penyedia tenaga kerja
+          </h2>
+          <p class="text-sm sm:text-base text-slate-900 leading-relaxed">
+            Kami memahami pentingnya memiliki mitra yang dapat diandalkan. Dengan pengalaman, tenaga kerja yang kompeten, dan pengelolaan yang profesional, kami berkomitmen memberikan layanan yang sesuai dengan kebutuhan dan standar operasional bisnis Anda.
+          </p>
+        </div>
+
+        <!-- 4-Step Interactive Tab Bar (01 | 02 | 03 | 04) -->
+        <div class="bg-white rounded-2xl shadow-lg p-1.5 grid grid-cols-4 mb-10 sm:mb-12" id="cara-kerja-tabs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" data-work-tab="0" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl bg-[#061e43] text-white transition-all cursor-pointer">
+            01
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-work-tab="1" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl text-[#061e43] hover:bg-slate-50 transition-all cursor-pointer border-l border-slate-200/80">
+            02
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-work-tab="2" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl text-[#061e43] hover:bg-slate-50 transition-all cursor-pointer border-l border-slate-200/80">
+            03
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-work-tab="3" class="work-tab-btn py-3.5 sm:py-4 text-xl sm:text-2xl md:text-3xl font-extrabold rounded-xl text-[#061e43] hover:bg-slate-50 transition-all cursor-pointer border-l border-slate-200/80">
+            04
+          </button>
+        </div>
+
+        <!-- Step Content Panels -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Left: Photo Asset -->
+          <div class="lg:col-span-6">
+            <div class="overflow-hidden rounded-3xl shadow-xl">
+              <img src="/assets/images/about/cara-kerja-analyze.jpg" alt="Proses Terstruktur GMI" class="w-full h-auto object-cover" loading="lazy" width="395" height="227">
+            </div>
+          </div>
+
+          <!-- Right: Active Step Title & Description -->
+          <div class="lg:col-span-6">
+            <div data-work-panel="0" class="work-tab-panel">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Analyze</h3>
+              <p class="text-sm sm:text-base text-slate-900 leading-relaxed">
+                Menganalisis posisi, jumlah personel, kompetensi, dan lingkungan kerja untuk merumuskan kebutuhan tenaga kerja.
+              </p>
+            </div>
+            <div data-work-panel="1" class="work-tab-panel hidden">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Prepare</h3>
+              <p class="text-sm sm:text-base text-slate-900 leading-relaxed">
+                Merekrut, menyeleksi, dan membekali personel sesuai kriteria serta standar kerja yang disepakati.
+              </p>
+            </div>
+            <div data-work-panel="2" class="work-tab-panel hidden">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Deploy</h3>
+              <p class="text-sm sm:text-base text-slate-900 leading-relaxed">
+                Menempatkan personel pada peran dan lokasi yang sesuai agar siap mendukung operasional perusahaan.
+              </p>
+            </div>
+            <div data-work-panel="3" class="work-tab-panel hidden">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#061e43] mb-4">Evaluate</h3>
+              <p class="text-sm sm:text-base text-slate-900 leading-relaxed">
+                Memantau kinerja secara berkala dan mengevaluasi kesesuaian layanan dengan kebutuhan perusahaan.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.work-tab-btn');
+            const panels = document.querySelectorAll('.work-tab-panel');
+            if (!tabs.length) return;
+            tabs.forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const idx = btn.getAttribute('data-work-tab');
+                tabs.forEach((t) => {
+                  const active = t.getAttribute('data-work-tab') === idx;
+                  t.setAttribute('aria-selected', active ? 'true' : 'false');
+                  t.classList.toggle('bg-[#061e43]', active);
+                  t.classList.toggle('text-white', active);
+                  t.classList.toggle('text-[#061e43]', !active);
+                  t.classList.toggle('hover:bg-slate-50', !active);
+                });
+                panels.forEach((p) => {
+                  p.classList.toggle('hidden', p.getAttribute('data-work-panel') !== idx);
+                });
+              });
+            });
+          });
+        </script>
+
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
     <!-- 3B. MENGAPA MEMILIH KAMI (4 Blue Cards - Manpower)           -->
     <!-- ============================================================ -->
     <section id="mengapa-kami" class="py-16 sm:py-24 bg-white border-b border-slate-200/80">
@@ -879,7 +1000,7 @@
           <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#061e43] tracking-tight mb-4">
             Lebih dari sekadar penyedia tenaga kerja
           </h2>
-          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+          <p class="text-sm sm:text-base text-slate-900 leading-relaxed">
             Kami memahami pentingnya memiliki mitra yang dapat diandalkan. Dengan pengalaman, tenaga kerja yang kompeten, dan pengelolaan yang profesional, kami berkomitmen memberikan layanan yang sesuai dengan kebutuhan dan standar operasional bisnis Anda.
           </p>
         </div>
@@ -946,618 +1067,6 @@
             </p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- 4. SECTION: TENAGA KERJA UNTUK BERBAGAI KEBUTUHAN OPERASIONAL-->
-    <!-- ============================================================ -->
-    <section class="py-20 sm:py-28 bg-[#f4f6f9] border-b border-slate-200/80">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <!-- Section Header -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-          <div class="w-12 h-1 bg-[#c52227] mx-auto mb-3"></div>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#061e43] tracking-tight leading-tight">
-            Tenaga Kerja untuk Berbagai Kebutuhan Operasional
-          </h2>
-          <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Penyediaan tenaga alih daya terspesialisasi yang telah melalui pembekalan SOP, keselamatan kerja (K3), dan etos pelayanan prima.
-          </p>
-        </div>
-
-        <!-- 6 Operational Roles Cards Grid (2x3 or 3x2) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          
-          <!-- Card 1: Operator Produksi & Pabrik -->
-          <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col group hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-2xl bg-red-50 text-[#c52227] flex items-center justify-center mb-6 group-hover:bg-[#c52227] group-hover:text-white transition-colors">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold text-[#061e43] mb-2.5">
-              Operator Produksi &amp; Pabrik
-            </h3>
-            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
-              Personel terampil untuk lini perakitan, pengoperasian mesin pabrik, penanganan material, dan kontrol mutu (QC) dengan disiplin K3 tinggi.
-            </p>
-            <ul class="space-y-2 text-xs font-semibold text-slate-700 pt-4 border-t border-slate-100">
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-red-600"></span> Disiplin Shift &amp; Ketahanan Fisik
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-red-600"></span> Kepatuhan Standar SOP Manufaktur
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-red-600"></span> Pembekalan K3 Dasar &amp; 5R
-              </li>
-            </ul>
-          </div>
-
-          <!-- Card 2: Mekanik & Teknisi Pemeliharaan -->
-          <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col group hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-2xl bg-blue-50 text-[#022f66] flex items-center justify-center mb-6 group-hover:bg-[#022f66] group-hover:text-white transition-colors">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold text-[#061e43] mb-2.5">
-              Mekanik &amp; Teknisi Maintenance
-            </h3>
-            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
-              Teknisi berpengalaman untuk perawatan mesin berkala, instalasi kelistrikan (ME), utilitas gedung, dan perbaikan sarana industri.
-            </p>
-            <ul class="space-y-2 text-xs font-semibold text-slate-700 pt-4 border-t border-slate-100">
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span> Maintenance Preventif &amp; Korektif
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span> Pemahaman Sistem Mekanikal &amp; Elektrikal
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span> Respon Cepat Troubleshooting Mesin
-              </li>
-            </ul>
-          </div>
-
-          <!-- Card 3: Cleaning Service & Housekeeping -->
-          <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col group hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold text-[#061e43] mb-2.5">
-              Cleaning Service &amp; Sanitasi
-            </h3>
-            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
-              Penyediaan tenaga kebersihan terlatih untuk perkantoran, kawasan komersial, rumah sakit, dan area publik dengan chemical ramah lingkungan.
-            </p>
-            <ul class="space-y-2 text-xs font-semibold text-slate-700 pt-4 border-t border-slate-100">
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Standar Sanitasi &amp; Higienitas Tinggi
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Pengoperasian Mesin Floor Polisher &amp; Vakum
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Pengelolaan Sampah &amp; Daur Ulang
-              </li>
-            </ul>
-          </div>
-
-          <!-- Card 4: Staff Administrasi & Back Office -->
-          <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col group hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center mb-6 group-hover:bg-purple-600 group-hover:text-white transition-colors">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold text-[#061e43] mb-2.5">
-              Staff Admin &amp; Back Office
-            </h3>
-            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
-              Tenaga administratif untuk entri data, pengarsipan dokumen, resepsionis, staf operasional cabang, dan pendukung layanan pelanggan.
-            </p>
-            <ul class="space-y-2 text-xs font-semibold text-slate-700 pt-4 border-t border-slate-100">
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-purple-600"></span> Kemahiran Komputer, Spreadsheet &amp; ERP
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-purple-600"></span> Akurasi Data &amp; Tata Kelola Berkas Rapi
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-purple-600"></span> Komunikasi Profesional &amp; Etos Kerja Baik
-              </li>
-            </ul>
-          </div>
-
-          <!-- Card 5: Warehouse & Logistik -->
-          <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col group hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mb-6 group-hover:bg-amber-600 group-hover:text-white transition-colors">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold text-[#061e43] mb-2.5">
-              Warehouse &amp; Logistik
-            </h3>
-            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
-              Petugas gudang untuk receiving barang, picker, packer, inventory control, serta operator forklift bersertifikat SIO resmi Kemnaker.
-            </p>
-            <ul class="space-y-2 text-xs font-semibold text-slate-700 pt-4 border-t border-slate-100">
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span> Operator Forklift Bersertifikat SIO
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span> Pemahaman Sistem WMS &amp; Barcode Scan
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span> Akurasi Stock Opname &amp; Safety Racking
-              </li>
-            </ul>
-          </div>
-
-          <!-- Card 6: Driver & Kurir Operasional -->
-          <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col group hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center mb-6 group-hover:bg-rose-600 group-hover:text-white transition-colors">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"/>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold text-[#061e43] mb-2.5">
-              Driver &amp; Kurir Eksekutif
-            </h3>
-            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
-              Pengemudi profesional untuk armada logistik, driver pimpinan/direksi, dan kurir operasional dokumen dengan pemahaman rute &amp; safety driving.
-            </p>
-            <ul class="space-y-2 text-xs font-semibold text-slate-700 pt-4 border-t border-slate-100">
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span> SIM Aktif &amp; Teruji Bebas Narkoba
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span> Penerapan Prinsip Defensive Driving
-              </li>
-              <li class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span> Etika Pelayanan, Disiplin &amp; Kerahasiaan
-              </li>
-            </ul>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ============================================================ -->
-    <!-- 5. SECTION: MENGAPA MEMILIH MANPOWER OUTSOURCING GMI?        -->
-    <!-- ============================================================ -->
-    <section class="py-20 sm:py-28 bg-[#022f66] text-white relative overflow-hidden">
-      <!-- Subtle Background Pattern Accent -->
-      <div class="absolute inset-0 opacity-5 pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
-
-      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <!-- Section Header -->
-        <div class="mb-14 sm:mb-16">
-          <div class="w-12 h-1 bg-[#c52227] mb-3"></div>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
-            Mengapa Memilih Manpower Outsourcing GMI?
-          </h2>
-        </div>
-
-        <!-- 6 Value Pillars Grid (Matches PDF Concept Page 3) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-10 gap-x-8 lg:gap-x-12">
-          
-          <!-- Pillar 1: Rekrutmen dan Seleksi Terstruktur -->
-          <div class="flex items-start gap-4">
-            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-              <!-- Group/Team Icon in Red -->
-              <svg class="w-6 h-6 text-[#c52227]" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="text-base sm:text-lg font-bold text-white leading-snug">
-                Rekrutmen dan Seleksi Terstruktur
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed font-normal">
-                Asesmen kompetensi mendalam, pengecekan riwayat kerja, dan verifikasi dokumen legal kandidat secara transparan.
-              </p>
-            </div>
-          </div>
-
-          <!-- Pillar 2: Personel Sesuai Kebutuhan Posisi -->
-          <div class="flex items-start gap-4">
-            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-              <!-- User Profile Icon in Red -->
-              <svg class="w-6 h-6 text-[#c52227]" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="text-base sm:text-lg font-bold text-white leading-snug">
-                Personel Sesuai Kebutuhan Posisi
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed font-normal">
-                Pencocokan kualifikasi spesifik sesuai lingkungan kerja industri klien demi produktivitas maksimal sejak hari pertama.
-              </p>
-            </div>
-          </div>
-
-          <!-- Pillar 3: Pembekalan Sebelum Penempatan -->
-          <div class="flex items-start gap-4">
-            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-              <!-- Graduation Cap Icon in Red -->
-              <svg class="w-6 h-6 text-[#c52227]" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="text-base sm:text-lg font-bold text-white leading-snug">
-                Pembekalan Sebelum Penempatan
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed font-normal">
-                Induksi intensif mencakup etika kerja, SOP keselamatan K3, kesiapan mental, dan orientasi budaya perusahaan mitra.
-              </p>
-            </div>
-          </div>
-
-          <!-- Pillar 4: Pengelolaan Administrasi Tenaga Kerja -->
-          <div class="flex items-start gap-4">
-            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-              <!-- Document Icon in Red -->
-              <svg class="w-6 h-6 text-[#c52227]" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="text-base sm:text-lg font-bold text-white leading-snug">
-                Pengelolaan Administrasi Tenaga Kerja
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed font-normal">
-                Manajemen penggajian (payroll), iuran BPJS TK &amp; Kesehatan, PKWT patuh hukum, dan administrasi HR terintegrasi.
-              </p>
-            </div>
-          </div>
-
-          <!-- Pillar 5: Monitoring dan Evaluasi Berkala -->
-          <div class="flex items-start gap-4">
-            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-              <!-- Bar Chart Icon in Red -->
-              <svg class="w-6 h-6 text-[#c52227]" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="text-base sm:text-lg font-bold text-white leading-snug">
-                Monitoring dan Evaluasi Berkala
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed font-normal">
-                Inspeksi lapangan berkala oleh field coordinator, audit kedisiplinan, dan evaluasi capaian Key Performance Indicator (KPI).
-              </p>
-            </div>
-          </div>
-
-          <!-- Pillar 6: Penyesuaian Kebutuhan Personel -->
-          <div class="flex items-start gap-4">
-            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-              <!-- Cog/Gear Icon in Red -->
-              <svg class="w-6 h-6 text-[#c52227]" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="text-base sm:text-lg font-bold text-white leading-snug">
-                Penyesuaian Kebutuhan Personel
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed font-normal">
-                Skalabilitas fleksibel: kemudahan penambahan atau pergeseran alokasi kuantitas personel sesuai dinamika proyek perusahaan.
-              </p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ============================================================ -->
-    <!-- 6. SECTION: DARI KEBUTUHAN HINGGA PENEMPATAN (4 Steps)       -->
-    <!-- ============================================================ -->
-    <section class="py-20 sm:py-28 bg-white border-b border-slate-200/80">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <!-- Header -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-          <div class="w-12 h-1 bg-[#c52227] mx-auto mb-3"></div>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#061e43] tracking-tight">
-            Dari Kebutuhan hingga Penempatan
-          </h2>
-          <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Metodologi alih daya terstandarisasi untuk memastikan transisi operasional berjalan mulus, cepat, dan terukur.
-          </p>
-        </div>
-
-        <!-- 4 Step Process Cards with Connectors -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 relative">
-          
-          <!-- Step 1 -->
-          <div class="relative bg-slate-50 rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-all flex flex-col group">
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-10 h-10 rounded-full bg-[#c52227] text-white font-black text-sm flex items-center justify-center shadow-md">
-                01
-              </span>
-              <!-- Search Icon -->
-              <div class="w-10 h-10 rounded-2xl bg-white text-[#061e43] border border-slate-200/60 flex items-center justify-center">
-                <svg class="w-5 h-5 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                </svg>
-              </div>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold text-[#061e43] mb-2 uppercase tracking-wide">
-              Analisis Kebutuhan
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Menentukan posisi, jumlah, kompetensi, dan kebutuhan kerja secara detail bersama manajemen klien.
-            </p>
-          </div>
-
-          <!-- Step 2 -->
-          <div class="relative bg-slate-50 rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-all flex flex-col group">
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-10 h-10 rounded-full bg-[#c52227] text-white font-black text-sm flex items-center justify-center shadow-md">
-                02
-              </span>
-              <!-- Document Icon -->
-              <div class="w-10 h-10 rounded-2xl bg-white text-[#061e43] border border-slate-200/60 flex items-center justify-center">
-                <svg class="w-5 h-5 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                </svg>
-              </div>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold text-[#061e43] mb-2 uppercase tracking-wide">
-              Rekrutmen &amp; Seleksi
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Menyeleksi kandidat berdasarkan kriteria, latar belakang, tes fisik &amp; psikotes yang disepakati.
-            </p>
-          </div>
-
-          <!-- Step 3 -->
-          <div class="relative bg-slate-50 rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-all flex flex-col group">
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-10 h-10 rounded-full bg-[#c52227] text-white font-black text-sm flex items-center justify-center shadow-md">
-                03
-              </span>
-              <!-- Team Icon -->
-              <div class="w-10 h-10 rounded-2xl bg-white text-[#061e43] border border-slate-200/60 flex items-center justify-center">
-                <svg class="w-5 h-5 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                </svg>
-              </div>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold text-[#061e43] mb-2 uppercase tracking-wide">
-              Pembekalan &amp; Penempatan
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Mempersiapkan personel melalui training intensif sebelum mulai resmi bekerja di lokasi klien.
-            </p>
-          </div>
-
-          <!-- Step 4 -->
-          <div class="relative bg-slate-50 rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-all flex flex-col group">
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-10 h-10 rounded-full bg-[#c52227] text-white font-black text-sm flex items-center justify-center shadow-md">
-                04
-              </span>
-              <!-- Chart Icon -->
-              <div class="w-10 h-10 rounded-2xl bg-white text-[#061e43] border border-slate-200/60 flex items-center justify-center">
-                <svg class="w-5 h-5 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                </svg>
-              </div>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold text-[#061e43] mb-2 uppercase tracking-wide">
-              Monitoring &amp; Evaluasi
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Memantau kedisiplinan, performa harian, dan kualitas kerja lewat portal supervisi terintegrasi.
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ============================================================ -->
-    <!-- 7. SECTION: PERSONEL YANG DIPERSIAPKAN BEKERJA SECARA PROFESIONAL -->
-    <!-- ============================================================ -->
-    <section class="py-20 sm:py-28 bg-[#f4f6f9]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="bg-[#022f66] rounded-3xl overflow-hidden shadow-2xl border border-blue-900/60 grid grid-cols-1 lg:grid-cols-12 text-white">
-          
-          <!-- Left: Training Classroom Image -->
-          <div class="lg:col-span-6 relative min-h-[300px] sm:min-h-[380px] lg:min-h-[440px]">
-            <picture class="w-full h-full block">
-              <source srcset="/assets/images/services/manpower-training.webp" type="image/webp">
-              <img src="/assets/images/services/manpower-training.jpg" alt="Pelatihan Personel Profesional GMI" class="w-full h-full object-cover object-center" width="776" height="400" loading="lazy">
-            </picture>
-            <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-transparent via-transparent to-[#022f66]/60"></div>
-          </div>
-
-          <!-- Right: Text & Badges -->
-          <div class="lg:col-span-6 p-8 sm:p-12 lg:p-14 flex flex-col justify-center">
-            <div class="w-12 h-1 bg-[#c52227] mb-4"></div>
-            
-            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight mb-4">
-              Personel yang Dipersiapkan untuk Bekerja secara Profesional
-            </h2>
-
-            <p class="text-sm sm:text-base text-slate-200 leading-relaxed font-normal mb-8">
-              Setiap personel mendapatkan pembekalan mengenai tanggung jawab pekerjaan, kedisiplinan, komunikasi keselamatan kerja, serta standar pelayanan yang sesuai dengan kebutuhan perusahaan.
-            </p>
-
-            <!-- 3 Badges with Red Icons (Disiplin, Kompeten, Siap Ditempatkan) -->
-            <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-4 border-t border-white/10">
-              
-              <!-- Badge 1: Disiplin -->
-              <div class="flex flex-col sm:flex-row items-center sm:items-start gap-2 sm:gap-3 text-center sm:text-left p-3 rounded-2xl bg-white/5 border border-white/10">
-                <div class="w-9 h-9 rounded-xl bg-red-600/20 text-[#c52227] flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5 text-red-400" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-white">Disiplin</h4>
-                  <p class="text-[11px] text-slate-400 hidden sm:block">Integritas tinggi &amp; tepat waktu</p>
-                </div>
-              </div>
-
-              <!-- Badge 2: Kompeten -->
-              <div class="flex flex-col sm:flex-row items-center sm:items-start gap-2 sm:gap-3 text-center sm:text-left p-3 rounded-2xl bg-white/5 border border-white/10">
-                <div class="w-9 h-9 rounded-xl bg-red-600/20 text-[#c52227] flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5 text-red-400" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-white">Kompeten</h4>
-                  <p class="text-[11px] text-slate-400 hidden sm:block">Tersertifikasi &amp; terlatih</p>
-                </div>
-              </div>
-
-              <!-- Badge 3: Siap Ditempatkan -->
-              <div class="flex flex-col sm:flex-row items-center sm:items-start gap-2 sm:gap-3 text-center sm:text-left p-3 rounded-2xl bg-white/5 border border-white/10">
-                <div class="w-9 h-9 rounded-xl bg-red-600/20 text-[#c52227] flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5 text-red-400" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-white">Siap Kerja</h4>
-                  <p class="text-[11px] text-slate-400 hidden sm:block">Penempatan fleksibel</p>
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ============================================================ -->
-    <!-- 8. SECTION: MENDUKUNG BERBAGAI LINGKUNGAN OPERASIONAL        -->
-    <!-- ============================================================ -->
-    <section class="py-20 sm:py-28 bg-white border-b border-slate-200/80">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <!-- Section Header -->
-        <div class="mb-14">
-          <div class="w-12 h-1 bg-[#c52227] mb-3"></div>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#061e43] tracking-tight">
-            Mendukung Berbagai Lingkungan Operasional
-          </h2>
-          <p class="mt-2 text-slate-600 text-sm sm:text-base">
-            Personel GMI beradaptasi cepat dengan protokol, budaya, dan karakteristik keselamatan di beragam sektor industri.
-          </p>
-        </div>
-
-        <!-- 6 Environments Grid (2 Rows x 3 Cols) -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          
-          <!-- Env 1: Perkantoran -->
-          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
-            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
-              <picture class="w-full h-full block">
-                <source srcset="/assets/images/services/env-perkantoran.webp" type="image/webp">
-                <img src="/assets/images/services/env-perkantoran.webp" alt="Lingkungan Operasional Perkantoran" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
-              </picture>
-            </div>
-            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
-              Perkantoran
-            </div>
-          </div>
-
-          <!-- Env 2: Industri & Manufaktur -->
-          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
-            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
-              <picture class="w-full h-full block">
-                <source srcset="/assets/images/services/env-manufaktur.webp" type="image/webp">
-                <img src="/assets/images/services/env-manufaktur.webp" alt="Lingkungan Operasional Industri & Manufaktur" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
-              </picture>
-            </div>
-            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
-              Industri &amp; Manufaktur
-            </div>
-          </div>
-
-          <!-- Env 3: Pergudangan & Logistik -->
-          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
-            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
-              <picture class="w-full h-full block">
-                <source srcset="/assets/images/services/env-pergudangan.webp" type="image/webp">
-                <img src="/assets/images/services/env-pergudangan.webp" alt="Lingkungan Operasional Pergudangan & Logistik" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
-              </picture>
-            </div>
-            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
-              Pergudangan &amp; Logistik
-            </div>
-          </div>
-
-          <!-- Env 4: Properti & Kawasan Komersial -->
-          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
-            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
-              <picture class="w-full h-full block">
-                <source srcset="/assets/images/services/env-komersial.webp" type="image/webp">
-                <img src="/assets/images/services/env-komersial.webp" alt="Lingkungan Operasional Properti & Kawasan Komersial" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
-              </picture>
-            </div>
-            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
-              Properti &amp; Kawasan Komersial
-            </div>
-          </div>
-
-          <!-- Env 5: Retail -->
-          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
-            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
-              <picture class="w-full h-full block">
-                <source srcset="/assets/images/services/env-retail.webp" type="image/webp">
-                <img src="/assets/images/services/env-retail.webp" alt="Lingkungan Operasional Retail" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
-              </picture>
-            </div>
-            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
-              Retail
-            </div>
-          </div>
-
-          <!-- Env 6: Hospitality -->
-          <div class="group rounded-3xl overflow-hidden bg-[#022f66] border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
-            <div class="aspect-16/10 w-full overflow-hidden bg-slate-100">
-              <picture class="w-full h-full block">
-                <source srcset="/assets/images/services/env-hospitality.webp" type="image/webp">
-                <img src="/assets/images/services/env-hospitality.webp" alt="Lingkungan Operasional Hospitality" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" width="443" height="115">
-              </picture>
-            </div>
-            <div class="py-3.5 px-5 bg-[#022f66] text-white text-center font-bold text-sm tracking-wide">
-              Hospitality
-            </div>
-          </div>
-
-        </div>
-
       </div>
     </section>
 
@@ -1893,7 +1402,7 @@
 
           <div class="p-3 rounded-xl bg-slate-100 border border-slate-200 text-xs text-slate-700 space-y-1">
             <p class="font-bold text-slate-900">Otorisasi Manajemen HR:</p>
-            <p class="text-slate-600">Akses dibatasi untuk staf Human Capital dan Administrator resmi PT Grup Mitra Indonesia.</p>
+            <p class="text-slate-900">Akses dibatasi untuk staf Human Capital dan Administrator resmi PT Grup Mitra Indonesia.</p>
           </div>
 
           <form onsubmit="event.preventDefault(); window.location.href='/karir.html?mode=admin';" class="space-y-3.5">
@@ -1905,7 +1414,7 @@
       </div>
 
       <div class="p-4 bg-slate-50 border-t border-slate-100 flex justify-end shrink-0">
-        <button type="button" data-close-modal class="px-5 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors">
+        <button type="button" data-close-modal class="px-5 py-2 text-xs font-semibold text-slate-900 hover:text-slate-900 transition-colors">
           Tutup
         </button>
       </div>
@@ -1932,7 +1441,7 @@
       <div class="p-6 sm:p-8 overflow-y-auto space-y-6">
         <div>
           <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Ikhtisar Layanan</h4>
-          <p id="service-modal-desc" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+          <p id="service-modal-desc" class="text-sm sm:text-base text-slate-900 leading-relaxed"></p>
         </div>
         <div>
           <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Keunggulan &amp; Standar Operasional</h4>
@@ -1944,7 +1453,7 @@
         </div>
       </div>
       <div class="p-4 sm:p-6 bg-slate-50 border-t border-slate-100 flex items-center justify-between shrink-0">
-        <button type="button" data-close-modal class="px-5 py-2.5 text-sm font-semibold text-slate-600 hover:text-slate-900 transition-colors">
+        <button type="button" data-close-modal class="px-5 py-2.5 text-sm font-semibold text-slate-900 hover:text-slate-900 transition-colors">
           Tutup
         </button>
         <button id="service-modal-cta" type="button" class="px-6 py-2.5 text-sm font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-md transition-all">
