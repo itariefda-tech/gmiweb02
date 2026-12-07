@@ -233,16 +233,21 @@ function initApplicationForm() {
   nextBtn?.addEventListener('click', () => {
     const activePane = steps[currentStep];
     const inputs = activePane.querySelectorAll('input[required], select[required], textarea[required]');
-    let valid = true;
+    let firstInvalid = null;
 
     inputs.forEach(input => {
-      if (!input.checkValidity()) {
-        valid = false;
-        input.reportValidity();
+      if (!input.checkValidity() && !firstInvalid) {
+        firstInvalid = input;
       }
     });
 
-    if (valid && currentStep < totalSteps - 1) {
+    if (firstInvalid) {
+      firstInvalid.focus();
+      firstInvalid.reportValidity();
+      return;
+    }
+
+    if (currentStep < totalSteps - 1) {
       currentStep++;
       updateStepUI();
       formSection?.scrollIntoView({ behavior: 'smooth', block: 'start' });
