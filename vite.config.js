@@ -31,7 +31,7 @@ export default defineConfig({
         client: resolve(import.meta.dirname, 'client.html'),
         'contact-us': resolve(import.meta.dirname, 'contact-us.html'),
         kontak: resolve(import.meta.dirname, 'kontak.html'),
-        insight: resolve(import.meta.dirname, 'insight.html'),
+        // [HIDDEN] insight: resolve(import.meta.dirname, 'insight.html'),
       },
     },
   },
