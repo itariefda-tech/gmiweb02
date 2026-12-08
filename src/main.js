@@ -758,6 +758,33 @@ function initIndonesiaMap() {
     marker.addEventListener('click', () => updateTooltipPosition(marker));
   });
 
+  // Province polygon mouseover tooltip (for clean map without static markers)
+  const provinces = container.querySelectorAll('.province-polygon');
+  provinces.forEach(poly => {
+    const showProvinceTooltip = (e) => {
+      if (!tooltip || !mapWrapper) return;
+      const prov = poly.getAttribute('data-province') || 'Wilayah Indonesia';
+      if (provEl) provEl.textContent = 'Jangkauan Wilayah';
+      if (cityEl) cityEl.textContent = prov;
+      if (typeEl) typeEl.textContent = 'Layanan Operasional & Tenaga Kerja GMI';
+
+      tooltip.style.opacity = '1';
+      const parentRect = mapWrapper.getBoundingClientRect();
+      const clientX = e.clientX ?? poly.getBoundingClientRect().left;
+      const clientY = e.clientY ?? poly.getBoundingClientRect().top;
+      const top = Math.max(10, clientY - parentRect.top - 95);
+      const left = Math.min(Math.max(10, clientX - parentRect.left - 100), Math.max(10, parentRect.width - 250));
+      tooltip.style.top = top + 'px';
+      tooltip.style.left = left + 'px';
+    };
+
+    poly.addEventListener('mouseenter', showProvinceTooltip);
+    poly.addEventListener('mousemove', showProvinceTooltip);
+    poly.addEventListener('mouseleave', () => {
+      if (tooltip) tooltip.style.opacity = '0';
+    });
+  });
+
   const isDark = container.hasAttribute('data-theme-dark') || container.classList.contains('theme-dark') || container.classList.contains('bg-[#050c18]') || container.classList.contains('bg-[#060d1a]');
 
   filterBtns.forEach(btn => {
