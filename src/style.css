@@ -162,7 +162,7 @@
 
 /* CTA Gradient Overlay */
 .cta-gradient {
-  background-color: rgba(6, 30, 67, 0.7);
+  background-color: rgba(8, 28, 86, 0.65);
 }
 
 /* Certifications Blue Section Gradient */
@@ -467,4 +467,18 @@ dialog::backdrop {
   box-shadow:
     0 0 0 3px rgba(197, 34, 39, 0.22),
     0 6px 14px -3px rgba(6, 30, 67, 0.35);
+}
+
+/* ============================================================== */
+/* TOUCH / TAP SUPPORT FOR TOP NAVBAR DROPDOWNS (iPad / Tablet)   */
+/* ============================================================== */
+
+.nav-pill .group.is-open > div {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  pointer-events: auto !important;
+}
+
+.nav-pill .group.is-open > button svg {
+  transform: rotate(180deg);
 }

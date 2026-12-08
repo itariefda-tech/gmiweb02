@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initBlogFeatures();
   initVideoOnScroll();
   initHomeSectionNav();
+  initDesktopDropdowns();
 });
 
 // 0. Hero Background Slideshow (Smooth Sliding with Per-Slide Duration)
@@ -1035,4 +1036,47 @@ function initHomeSectionNav() {
   }, { passive: true });
 
   updateNavState();
+}
+
+// 16. Touch / Click Dropdown Support for Top Navbar (iPad / Tablet / iOS Safari)
+function initDesktopDropdowns() {
+  const dropdownGroups = Array.from(document.querySelectorAll('.nav-pill .group')).filter(
+    group => group.querySelector('button[aria-haspopup="true"]')
+  );
+  if (!dropdownGroups.length) return;
+
+  function closeAll(exceptGroup = null) {
+    dropdownGroups.forEach(group => {
+      if (group === exceptGroup) return;
+      group.classList.remove('is-open');
+      const btn = group.querySelector('button[aria-haspopup="true"]');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  dropdownGroups.forEach(group => {
+    const btn = group.querySelector('button[aria-haspopup="true"]');
+    if (!btn) return;
+
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const willOpen = !group.classList.contains('is-open');
+      closeAll(willOpen ? group : null);
+      group.classList.toggle('is-open', willOpen);
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    });
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-pill .group')) {
+      closeAll();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeAll();
+    }
+  });
 }
