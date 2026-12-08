@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initIndonesiaMap();
   initBlogFeatures();
   initVideoOnScroll();
+  initHomeSectionNav();
 });
 
 // 0. Hero Background Slideshow (Smooth Sliding with Per-Slide Duration)
@@ -933,4 +934,78 @@ function initVideoOnScroll() {
   });
 
   observer.observe(videoSection);
+}
+
+// 15. Floating Vertical Section Navigation (Homepage Only)
+function initHomeSectionNav() {
+  const nav = document.getElementById('home-section-nav');
+  if (!nav) return;
+
+  const prevBtn = document.getElementById('section-nav-prev');
+  const homeBtn = document.getElementById('section-nav-home');
+  const nextBtn = document.getElementById('section-nav-next');
+  const sections = Array.from(document.querySelectorAll('main > section, footer#kontak'));
+  if (sections.length === 0) return;
+
+  function getCurrentSectionIndex() {
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+    if (atBottom) return sections.length - 1;
+
+    const scrollRef = window.scrollY + 140;
+    let activeIdx = 0;
+    for (let i = 0; i < sections.length; i++) {
+      const top = sections[i].getBoundingClientRect().top + window.scrollY;
+      if (top <= scrollRef) {
+        activeIdx = i;
+      } else {
+        break;
+      }
+    }
+    return activeIdx;
+  }
+
+  function scrollToSection(index) {
+    const clamped = Math.max(0, Math.min(sections.length - 1, index));
+    if (clamped === 0) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    sections[clamped].scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function updateNavState() {
+    const atTop = window.scrollY < 40;
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+
+    if (prevBtn) prevBtn.disabled = atTop;
+    if (nextBtn) nextBtn.disabled = atBottom;
+    if (homeBtn) homeBtn.classList.toggle('is-at-home', window.scrollY < 160);
+  }
+
+  prevBtn?.addEventListener('click', () => {
+    const currentIdx = getCurrentSectionIndex();
+    scrollToSection(currentIdx - 1);
+  });
+
+  homeBtn?.addEventListener('click', () => {
+    scrollToSection(0);
+  });
+
+  nextBtn?.addEventListener('click', () => {
+    const currentIdx = getCurrentSectionIndex();
+    scrollToSection(currentIdx + 1);
+  });
+
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(() => {
+        updateNavState();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+
+  updateNavState();
 }

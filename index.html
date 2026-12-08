@@ -270,7 +270,7 @@
     <!-- ============================================================== -->
     <!-- 3. KELOLA BISNIS SECTION                                       -->
     <!-- ============================================================== -->
-    <section class="bg-[#061e43] py-16 sm:py-20 lg:py-24 relative z-20">
+    <section class="bg-[#061e43] min-h-[100dvh] flex flex-col justify-center py-16 sm:py-20 lg:py-24 relative z-20">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
@@ -330,13 +330,13 @@
     </section>
 
     <!-- ============================================================== -->
-    <!-- 4. LAYANAN KAMI (4 Service Cards in 2x2 Grid)                  -->
+    <!-- 4. LAYANAN KAMI (Part 1: Header + First 2 Service Cards)       -->
     <!-- ============================================================== -->
-    <section id="layanan-kami" class="bg-white py-16 sm:py-24 relative">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="layanan-kami" class="bg-white min-h-[100dvh] flex flex-col justify-center py-16 sm:py-20 relative">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         
         <!-- Header Section -->
-        <div class="text-center max-w-4xl lg:max-w-5xl mx-auto mb-12 sm:mb-16">
+        <div class="text-center max-w-4xl lg:max-w-5xl mx-auto mb-10 sm:mb-12">
           <p class="text-xs sm:text-sm font-bold tracking-widest text-[#c52227] uppercase mb-3">
             LAYANAN KAMI
           </p>
@@ -345,7 +345,7 @@
           </h2>
         </div>
 
-        <!-- 2x2 Grid of Cards -->
+        <!-- Part 1 Grid of Cards -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           
           <!-- Service Card 1: Manpower Outsourcing -->
@@ -397,6 +397,17 @@
               </div>
             </div>
           </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- 4B. LAYANAN KAMI (Part 2: Next 2 Service Cards)                -->
+    <!-- ============================================================== -->
+    <section id="layanan-kami-2" class="bg-white min-h-[100dvh] flex flex-col justify-center py-16 sm:py-20 relative">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
 
           <!-- Service Card 3: Corporate Investigation -->
           <article class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 card-hover flex flex-col">
@@ -1215,6 +1226,31 @@
 
     </div>
   </dialog>
+
+  <!-- Floating Vertical Section Navigation (Homepage Only, Icon-Only) -->
+  <nav id="home-section-nav" aria-label="Navigasi Section Beranda" class="home-section-nav">
+    <button id="section-nav-prev" type="button" aria-label="Section Sebelumnya" title="Section Sebelumnya" class="home-nav-btn home-nav-btn--up">
+      <svg class="w-4 h-4 home-nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M5 15l7-7 7 7" />
+      </svg>
+    </button>
+
+    <div class="w-5 h-px bg-slate-200/80 mx-auto" aria-hidden="true"></div>
+
+    <button id="section-nav-home" type="button" aria-label="Kembali ke Beranda" title="Beranda" class="home-nav-btn home-nav-btn--home">
+      <svg class="w-4 h-4 home-nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 10.5L12 3l9 7.5M5.25 9.5V20a1 1 0 001 1h4v-5.5a1.5 1.5 0 013 0V21h4a1 1 0 001-1V9.5" />
+      </svg>
+    </button>
+
+    <div class="w-5 h-px bg-slate-200/80 mx-auto" aria-hidden="true"></div>
+
+    <button id="section-nav-next" type="button" aria-label="Section Berikutnya" title="Section Berikutnya" class="home-nav-btn home-nav-btn--down">
+      <svg class="w-4 h-4 home-nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M19 9l-7 7-7-7" />
+      </svg>
+    </button>
+  </nav>
 
   <!-- Application Script -->
   <script type="module" src="/src/main.js"></script>
