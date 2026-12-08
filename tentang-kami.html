@@ -404,7 +404,7 @@
           <!-- Left: Photo Asset -->
           <div class="lg:col-span-6">
             <div class="overflow-hidden rounded-3xl shadow-xl">
-              <img src="/assets/images/about/cara-kerja-analyze.jpg" alt="Proses Terstruktur GMI" class="w-full h-auto object-cover" loading="lazy" width="395" height="227">
+              <img id="cara-kerja-img" src="/assets/images/about/cara-kerja-1-analyze.jpg" alt="Analyze - Proses Terstruktur GMI" class="w-full h-auto object-cover" loading="lazy" width="1024" height="683">
             </div>
           </div>
 
@@ -441,6 +441,13 @@
           document.addEventListener('DOMContentLoaded', () => {
             const tabs = document.querySelectorAll('.work-tab-btn');
             const panels = document.querySelectorAll('.work-tab-panel');
+            const stepImg = document.getElementById('cara-kerja-img');
+            const stepImages = [
+              { src: '/assets/images/about/cara-kerja-1-analyze.jpg', alt: 'Analyze - Proses Terstruktur GMI' },
+              { src: '/assets/images/about/cara-kerja-2-strategize.jpg', alt: 'Strategize - Proses Terstruktur GMI' },
+              { src: '/assets/images/about/cara-kerja-3-execute.jpg', alt: 'Execute - Proses Terstruktur GMI' },
+              { src: '/assets/images/about/cara-kerja-4-optimize.jpg', alt: 'Optimize - Proses Terstruktur GMI' }
+            ];
             if (!tabs.length) return;
             const activate = (idx) => {
               const current = Number(idx);
@@ -455,6 +462,10 @@
               panels.forEach((p) => {
                 p.classList.toggle('hidden', Number(p.getAttribute('data-work-panel')) !== current);
               });
+              if (stepImg && stepImages[current]) {
+                stepImg.src = stepImages[current].src;
+                stepImg.alt = stepImages[current].alt;
+              }
             };
             tabs.forEach((btn) => {
               btn.addEventListener('click', () => {
