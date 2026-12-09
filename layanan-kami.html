@@ -322,7 +322,7 @@
           <article class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 card-hover flex flex-col">
             <div class="aspect-16/9 sm:aspect-16/10 w-full overflow-hidden bg-slate-100">
               <picture class="w-full h-full block">
-                <img src="/assets/images/services/solusi-cleaning-services.jpg" alt="Cleaning Services GMI" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async" width="1344" height="756">
+                <img src="/assets/images/services/solusi-cleaning-services.jpg" alt="Cleaning Services GMI" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async" width="1024" height="576">
               </picture>
             </div>
             <div class="p-6 sm:p-8 flex flex-col flex-1">
@@ -480,8 +480,8 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <!-- Left: Photo Asset -->
           <div class="lg:col-span-6">
-            <div class="overflow-hidden rounded-3xl shadow-xl">
-              <img src="/assets/images/about/cara-kerja-analyze.jpg" alt="Proses Terstruktur GMI" class="w-full h-auto object-cover" loading="lazy" width="395" height="227">
+            <div class="overflow-hidden rounded-3xl shadow-xl aspect-16/9 bg-slate-100">
+              <img id="cara-kerja-img" src="/assets/images/services/cara-kerja-01-analyze.jpg" alt="Analyze - Merumuskan Kebutuhan Tenaga Kerja GMI" class="w-full h-full object-cover transition-opacity duration-300" loading="lazy" width="1024" height="576">
             </div>
           </div>
 
@@ -530,6 +530,25 @@
           document.addEventListener('DOMContentLoaded', () => {
             const tabs = document.querySelectorAll('.work-tab-btn');
             const panels = document.querySelectorAll('.work-tab-panel');
+            const stepImg = document.getElementById('cara-kerja-img');
+            const stepImages = [
+              {
+                src: '/assets/images/services/cara-kerja-01-analyze.jpg',
+                alt: 'Analyze - Merumuskan Kebutuhan Tenaga Kerja GMI',
+              },
+              {
+                src: '/assets/images/services/cara-kerja-02-prepare.jpg',
+                alt: 'Prepare - Seleksi dan Pelatihan Personel GMI',
+              },
+              {
+                src: '/assets/images/services/cara-kerja-03-deploy.jpg',
+                alt: 'Deploy - Penempatan dan Briefing Personel GMI',
+              },
+              {
+                src: '/assets/images/services/cara-kerja-04-evaluate.jpg',
+                alt: 'Evaluate - Pemantauan Kinerja dan Evaluasi KPI GMI',
+              },
+            ];
             if (!tabs.length) return;
             const activate = (idx) => {
               const current = Number(idx);
@@ -544,6 +563,10 @@
               panels.forEach((p) => {
                 p.classList.toggle('hidden', Number(p.getAttribute('data-work-panel')) !== current);
               });
+              if (stepImg && stepImages[current]) {
+                stepImg.src = stepImages[current].src;
+                stepImg.alt = stepImages[current].alt;
+              }
             };
             tabs.forEach((btn) => {
               btn.addEventListener('click', () => {
