@@ -245,8 +245,8 @@ const serviceDetails = {
   manpower: {
     title: 'Manpower Outsourcing',
     tag: 'Solusi Tenaga Kerja Terintegrasi',
-    image: '/assets/images/services/manpower-outsourcing.webp',
-    fallbackImage: '/assets/images/services/manpower-outsourcing.jpg',
+    image: '/assets/images/services/manpower-hero-utama.jpg',
+    fallbackImage: '/assets/images/services/manpower-hero-utama.jpg',
     description: 'Kami menyediakan tenaga kerja terlatih yang disesuaikan dengan kebutuhan, standar kerja, dan lingkungan operasional perusahaan. GMI membantu perusahaan memenuhi kebutuhan tenaga kerja melalui proses rekrutmen, seleksi, pelatihan, penempatan, dan pengelolaan yang terstruktur.',
     highlights: [
       'Proses rekrutmen dan asesmen kompetensi yang ketat',
@@ -290,8 +290,8 @@ const serviceDetails = {
   litigation: {
     title: 'Litigation Support',
     tag: 'Dukungan Teknis & Administratif Hukum',
-    image: '/assets/images/services/litigation-support.webp',
-    fallbackImage: '/assets/images/services/litigation-support.jpg',
+    image: '/assets/images/services/litigation-hero-utama.jpg',
+    fallbackImage: '/assets/images/services/litigation-hero-utama.jpg',
     description: 'Jasa dukungan litigasi untuk mendukung tim legal perusahaan dalam pengumpulan bukti faktual, dokumentasi berkas perkara, riset lapangan, serta koordinasi administratif guna memperkuat posisi hukum perusahaan.',
     highlights: [
       'Penyusunan berkas bukti dan kronologis fakta lapangan secara sistematis',

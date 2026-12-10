@@ -24,7 +24,6 @@ export default defineConfig({
         redirect_audit: resolve(import.meta.dirname, 'investigation-audit.html'),
         redirect_piutang: resolve(import.meta.dirname, 'optimalkan-keuangan-bisnis-anda.html'),
         karir: resolve(import.meta.dirname, 'karir.html'),
-        portal: resolve(import.meta.dirname, 'portal-klien.html'),
         galeri: resolve(import.meta.dirname, 'galeri.html'),
         gallery: resolve(import.meta.dirname, 'gallery.html'),
         klien: resolve(import.meta.dirname, 'klien.html'),

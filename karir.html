@@ -142,7 +142,7 @@
     </div>
   </dialog>
 
-  <main class="pt-32 sm:pt-36 lg:pt-40 pb-16">
+  <main class="pb-16">
     
         <!-- ============================================================== -->
     <!-- VIEW A: PUBLIC RECRUITMENT PORTAL                              -->
@@ -150,136 +150,97 @@
     <div id="recruitment-public-view">
       
       <!-- 1. Recruitment Hero -->
-      <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 sm:mb-16">
-        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#021838] via-[#061e43] to-[#0a2f6c] text-white p-8 sm:p-12 lg:p-16 shadow-2xl border border-slate-700/50">
-          <!-- Top Accent Light Line -->
-          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#c52227] via-red-500 to-amber-400"></div>
+      <section class="relative min-h-[718px] sm:min-h-[741px] flex items-center pt-36 sm:pt-40 pb-24 sm:pb-28 overflow-hidden bg-[#061e43] text-white">
+        <!-- Full-Bleed Background Photo + Navy Gradient Overlay -->
+        <div class="absolute inset-0 z-0">
+          <img src="/assets/images/hero/karir-hero-bg.jpg" alt="Karir PT Grup Mitra Indonesia" class="w-full h-full object-cover object-center" loading="eager" fetchpriority="high" width="1024" height="576">
+          <div class="absolute inset-0 bg-gradient-to-r from-[#061e43]/95 via-[#061e43]/80 to-[#061e43]/50"></div>
+        </div>
 
-          <!-- Ambient Glows -->
-          <div class="absolute -right-20 -top-20 w-96 h-96 rounded-full bg-blue-500/15 blur-3xl pointer-events-none"></div>
-          <div class="absolute -left-20 -bottom-20 w-96 h-96 rounded-full bg-red-600/15 blur-3xl pointer-events-none"></div>
-
-          <!-- Subtle SVG Grid Backdrop -->
-          <svg class="absolute inset-0 w-full h-full opacity-5 pointer-events-none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="hero-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="currentColor" stroke-width="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#hero-grid)" />
-          </svg>
-
-          <div class="relative z-10 max-w-3xl">
-            <!-- Pulsing Badge -->
-            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-white border border-white/20 backdrop-blur-md mb-6 shadow-xs">
-              <span class="flex h-2 w-2 relative">
-                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
-              </span>
-              <span>Penerimaan Gelombang 2026 Aktif &bull; Karir Resmi GMI</span>
-            </div>
-
-            <h1 class="text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-tight leading-snug mb-4 max-w-xl sm:max-w-2xl">
-              Bergabung Bersama <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-100 to-red-400">5.000+ Personel</span><br class="hidden sm:inline"> Tangguh &amp; Profesional GMI
+        <div class="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-5 leading-tight">
+              Mengapa Bergabung<br>dengan kami?
             </h1>
-            <p class="text-base sm:text-lg text-slate-200 font-normal leading-relaxed mb-8 max-w-2xl">
-              PT Grup Mitra Indonesia membuka kesempatan karir terhormat bagi putra-putri terbaik bangsa di bidang pengamanan (Satpam), kebersihan, operasional fasilitas, teknisi ME, dan manajemen operasional di seluruh Indonesia.
+
+            <p class="text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed font-normal mb-8 max-w-xl">
+              GMI membuka kesempatan bagi Anda untuk mengembangkan kemampuan dan memperoleh pengalaman kerja di berbagai bidang. Dengan persiapan yang sesuai dan dukungan selama penempatan, kami mengajak Anda membangun perjalanan profesional bersama GMI.
             </p>
 
-            <div class="flex flex-wrap items-center gap-4 mb-10">
-              <a href="#lowongan-tersedia" class="px-7 py-3.5 rounded-xl text-sm font-bold bg-[#c52227] hover:bg-[#a7181d] text-white shadow-lg shadow-red-600/30 transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+            <div>
+              <a href="#lowongan-tersedia" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#c52227] hover:bg-[#a7181d] text-white font-bold text-sm sm:text-base shadow-lg shadow-red-950/30 hover:shadow-red-700/40 transition-all transform hover:-translate-y-0.5 group">
                 <span>Lihat Lowongan Kerja</span>
-                <span>&darr;</span>
-              </a>
-              <a href="#apply-form-section" class="px-7 py-3.5 rounded-xl text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-sm transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
-                <span>Isi Formulir Lamaran Langsung</span>
-                <span>&rarr;</span>
+                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
               </a>
             </div>
-
-            <!-- 4 Quick Stat Highlights -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-white/15">
-              <div>
-                <div class="text-2xl sm:text-3xl font-extrabold text-white">5.000+</div>
-                <div class="text-xs text-slate-300 mt-1">Personel Aktif GMI</div>
-              </div>
-              <div>
-                <div class="text-2xl sm:text-3xl font-extrabold text-white">35+</div>
-                <div class="text-xs text-slate-300 mt-1">Kota &amp; Kawasan Industri</div>
-              </div>
-              <div>
-                <div class="text-2xl sm:text-3xl font-extrabold text-white">100%</div>
-                <div class="text-xs text-slate-300 mt-1">Bebas Pungutan Biaya</div>
-              </div>
-              <div>
-                <div class="text-2xl sm:text-3xl font-extrabold text-white">BPJS</div>
-                <div class="text-xs text-slate-300 mt-1">TK &amp; Kesehatan Lengkap</div>
-              </div>
-            </div>
-
           </div>
-
-          <!-- Decorative Large Circle -->
-          <div class="absolute -right-20 -bottom-20 w-88 h-88 rounded-full border-[48px] border-white/5 pointer-events-none"></div>
         </div>
       </section>
 
-      <!-- 2. Keunggulan Berkarir di GMI (Value Proposition) -->
-      <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
-        <div class="text-center max-w-2xl mx-auto mb-10">
-          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-widest text-[#c52227] bg-red-50 border border-red-200 mb-2">
-            NILAI &amp; KEUNGGULAN GMI
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#061e43]">Mengapa Memilih Berkarir Bersama Kami?</h2>
-          <p class="text-xs sm:text-sm text-slate-600 mt-2">Komitmen PT Grup Mitra Indonesia dalam mewujudkan lingkungan kerja yang profesional, adil, transparan, dan menyejahterakan setiap personel.</p>
+      <!-- 2. Kehidupan di GMI (1-Row Slow Image Marquee) -->
+      <section class="py-16 sm:py-24 bg-[#e6effe] border-b border-slate-200/80 mb-16 overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-12 sm:mb-14">
+          <h2 class="text-4xl sm:text-5xl md:text-6xl lg:text-[64px] font-extrabold text-[#061e43] tracking-tight leading-tight mb-4">
+            Kehidupan di GMI
+          </h2>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed max-w-2xl mx-auto">
+            Pekerjaan tidak hanya tentang menjalankan tugas, tetapi juga tentang belajar dan bekerja sama. Lihat berbagai kegiatan GMI melalui dokumentasi pelatihan, briefing, aktivitas lapangan, dan kebersamaan tim.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <!-- Benefit Card 1 -->
-          <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-xs hover:shadow-md transition-all group">
-            <div class="w-12 h-12 rounded-xl bg-blue-50 text-[#061e43] border border-blue-200/60 flex items-center justify-center mb-4 group-hover:bg-[#061e43] group-hover:text-white transition-colors">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        <div class="relative w-full overflow-hidden">
+          <div class="animate-marquee-left flex items-center gap-5 sm:gap-6 px-3" style="animation-duration: 60s;">
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-1.jpeg" alt="Kehidupan di GMI 1" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
             </div>
-            <h3 class="text-base font-bold text-[#061e43] mb-2">BUJP Resmi Mabes Polri</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Legalitas penuh dari Mabes Polri &amp; Kemnaker. Sertifikasi Gada Pratama, Madya, &amp; Utama diakui resmi di seluruh Indonesia.
-            </p>
-          </div>
-
-          <!-- Benefit Card 2 -->
-          <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-xs hover:shadow-md transition-all group">
-            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200/60 flex items-center justify-center mb-4 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-2.jpeg" alt="Kehidupan di GMI 2" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
             </div>
-            <h3 class="text-base font-bold text-[#061e43] mb-2">Kesejahteraan &amp; BPJS</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Penggajian tepat waktu sesuai UMR wilayah, perlindungan BPJS Ketenagakerjaan (JKK, JKM, JHT, JP), dan BPJS Kesehatan aktif.
-            </p>
-          </div>
-
-          <!-- Benefit Card 3 -->
-          <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-xs hover:shadow-md transition-all group">
-            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-900 border border-amber-200/60 flex items-center justify-center mb-4 group-hover:bg-amber-600 group-hover:text-white transition-colors">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-3.jpeg" alt="Kehidupan di GMI 3" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
             </div>
-            <h3 class="text-base font-bold text-[#061e43] mb-2">Jenjang Karir Transparan</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Jalur promosi terbuka dari Anggota Satpam, Komandan Regu (Danru), Chief Security, Koordinator Lapangan hingga Staf Manajemen.
-            </p>
-          </div>
-
-          <!-- Benefit Card 4 -->
-          <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-xs hover:shadow-md transition-all group">
-            <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-900 border border-purple-200/60 flex items-center justify-center mb-4 group-hover:bg-purple-600 group-hover:text-white transition-colors">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-4.jpeg" alt="Kehidupan di GMI 4" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
             </div>
-            <h3 class="text-base font-bold text-[#061e43] mb-2">Pelatihan Berkala</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Penyegaran drill berkala, etika pelayanan prima (service excellence), tanggap darurat bencana K3, dan pembinaan kedisiplinan fisik.
-            </p>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-5.jpeg" alt="Kehidupan di GMI 5" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-6.jpeg" alt="Kehidupan di GMI 6" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-7.jpeg" alt="Kehidupan di GMI 7" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-8.jpeg" alt="Kehidupan di GMI 8" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-1.jpeg" alt="Kehidupan di GMI 1" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-2.jpeg" alt="Kehidupan di GMI 2" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-3.jpeg" alt="Kehidupan di GMI 3" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-4.jpeg" alt="Kehidupan di GMI 4" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-5.jpeg" alt="Kehidupan di GMI 5" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-6.jpeg" alt="Kehidupan di GMI 6" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-7.jpeg" alt="Kehidupan di GMI 7" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
+            <div class="w-72 sm:w-80 md:w-96 aspect-16/10 rounded-2xl overflow-hidden shadow-md border border-slate-200/80 bg-white shrink-0">
+              <img src="/assets/images/about/kehidupan-gmi-8.jpeg" alt="Kehidupan di GMI 8" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+            </div>
           </div>
-
         </div>
       </section>
 
@@ -291,7 +252,8 @@
           <p class="text-sm text-slate-600 mt-2">Lamaran dibuka untuk penempatan area Jabodetabek, Jawa Barat, dan Jawa Timur.</p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="relative">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pointer-events-none select-none">
           
           <!-- Job Card 1 -->
           <div class="bg-white rounded-2xl p-6 border border-slate-200 border-t-4 border-t-[#061e43] shadow-xs hover:shadow-lg transition-all flex flex-col justify-between group">
@@ -491,6 +453,22 @@
             </button>
           </div>
 
+          </div>
+
+          <!-- Overlay: Belum Ada Lowongan Tersedia -->
+          <div class="absolute inset-0 z-10 bg-white/50 backdrop-blur-[2px] rounded-3xl flex items-center justify-center p-6">
+            <div class="bg-white/95 border border-slate-200 shadow-xl rounded-2xl px-8 py-6 max-w-md text-center">
+              <div class="w-12 h-12 rounded-full bg-slate-100 text-[#061e43] flex items-center justify-center mx-auto mb-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-extrabold text-[#061e43] mb-1.5">Belum Ada Lowongan Tersedia</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Saat ini belum ada posisi lowongan yang tersedia. Silakan periksa kembali secara berkala untuk informasi rekrutmen terbaru.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -2305,7 +2283,7 @@
           <div>
             <label for="auth-password" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Kata Sandi (Password)</label>
             <div class="relative">
-              <input id="auth-password" type="password" required placeholder="••••••••" class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+              <input id="auth-password" type="password" required placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
               <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
             </div>
           </div>
@@ -2430,7 +2408,6 @@
             <li><a href="index.html" class="hover:text-red-400 transition-colors">Beranda</a></li>
             <li><a href="tentang-kami.html" class="hover:text-red-400 transition-colors">Tentang Kami</a></li>
             <li><a href="karir.html" class="hover:text-red-400 transition-colors">Karir &amp; Rekrutmen</a></li>
-            <li><a href="portal-klien.html" class="hover:text-red-400 transition-colors">Portal Klien Mitra</a></li>
             <li><a href="contact-us.html" class="hover:text-red-400 transition-colors">Hubungi Kami</a></li>
           </ul>
         </div>
@@ -2522,7 +2499,6 @@
           <a href="index.html" class="hover:text-white transition-colors">Beranda</a>
           <a href="tentang-kami.html" class="hover:text-white transition-colors">Tentang Kami</a>
           <a href="karir.html" class="hover:text-white transition-colors">Karir</a>
-          <a href="portal-klien.html" class="hover:text-white transition-colors">Portal Klien</a>
           <a href="contact-us.html" class="text-white font-medium hover:underline transition-colors">Hubungi Kami</a>
         </div>
       </div>
@@ -2670,18 +2646,6 @@
         </button>
       </div>
 
-      <!-- Tab Switcher between Client Portal vs Admin Dashboard -->
-      <div class="p-3 bg-slate-100 border-b border-slate-200 shrink-0">
-        <div class="grid grid-cols-2 p-1 bg-slate-200/80 rounded-xl text-xs font-bold">
-          <button id="portal-tab-client-btn" type="button" onclick="switchPortalTab('client')" class="py-2 rounded-lg bg-white text-slate-900 shadow-xs transition-all cursor-pointer">
-            Portal Client
-          </button>
-          <button id="portal-tab-admin-btn" type="button" onclick="switchPortalTab('admin')" class="py-2 rounded-lg text-slate-500 hover:text-slate-900 transition-all cursor-pointer">
-            Dashboard Admin
-          </button>
-        </div>
-      </div>
-
       <!-- Tab Content Area -->
       <div class="p-6 overflow-y-auto">
         
@@ -2710,7 +2674,7 @@
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Password</label>
-              <input type="password" placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+              <input type="password" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
             </div>
             <div class="flex items-center justify-between text-xs text-slate-500 pt-1">
               <label class="flex items-center gap-1.5">
@@ -2731,7 +2695,7 @@
         </div>
 
         <!-- View 2: Dashboard Admin -->
-        <div id="portal-view-admin" class="hidden space-y-4">
+        <div id="portal-view-admin" class="space-y-4">
           <div class="bg-amber-50 border border-amber-200/80 rounded-2xl p-4 text-xs text-amber-950 leading-relaxed">
             <strong class="font-bold">Dashboard Admin HR &amp; Rekrutmen:</strong><br>
             Pusat kendali internal untuk manajemen database 5.000+ personel, penetapan shift &amp; penempatan di 100+ lokasi, seleksi kandidat rekrutmen, dan audit kredensial.

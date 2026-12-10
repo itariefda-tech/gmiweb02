@@ -76,7 +76,7 @@
 
         <!-- Right Side: Hubungi Kami Button & Mobile Hamburger -->
         <div class="flex items-center gap-3">
-          <a href="#form-kontak" class="btn-wiggle-hover hidden sm:inline-flex items-center justify-center px-6 sm:px-7 py-2.5 sm:py-3 text-sm sm:text-[15px] font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-md hover:shadow-lg transition-all duration-200 relative right-[5px]">
+          <a href="#form-kontak" id="secret-hubungi-btn" class="btn-wiggle-hover hidden sm:inline-flex items-center justify-center px-6 sm:px-7 py-2.5 sm:py-3 text-sm sm:text-[15px] font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-md hover:shadow-lg transition-all duration-200 relative right-[5px]">
             Hubungi kami
           </a>
 
@@ -130,113 +130,45 @@
   <!-- ============================================================== -->
   <!-- 2. HERO SECTION                                                -->
   <!-- ============================================================== -->
-  <section class="relative min-h-[718px] sm:min-h-[741px] flex items-center pt-36 sm:pt-40 pb-24 sm:pb-28 overflow-hidden bg-gradient-to-b from-[#061e43] via-[#09285c] to-[#041633] text-white">
-    <!-- Decorative background elements -->
-    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none"></div>
-    <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-red-600/20 blur-3xl pointer-events-none"></div>
-    <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-blue-500/20 blur-3xl pointer-events-none"></div>
+  <section class="relative min-h-[718px] sm:min-h-[741px] flex items-center pt-36 sm:pt-40 pb-24 sm:pb-28 overflow-hidden bg-[#061e43] text-white">
+    <!-- Full-Bleed Background Photo + Navy Gradient Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img src="/assets/images/hero/contact-hero-bg.jpg" alt="Tim Operasional PT Grup Mitra Indonesia" class="w-full h-full object-cover object-center" loading="eager" fetchpriority="high" width="1024" height="576">
+      <div class="absolute inset-0 bg-gradient-to-r from-[#061e43]/95 via-[#061e43]/80 to-[#061e43]/50"></div>
+    </div>
 
-    <div class="relative w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold tracking-wide text-red-300 mb-4 backdrop-blur-xs">
-          <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
-          <span>KONTAK RESMI PT GRUP MITRA INDONESIA</span>
-        </div>
-
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-          Hubungi Kami untuk Solusi Bisnis &amp; Operasional Terintegrasi
+    <div class="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-5 leading-tight">
+          Mari Diskusikan<br>Kebutuhan Bisnis Anda
         </h1>
 
-        <p class="text-base sm:text-lg text-slate-200 leading-relaxed font-normal mb-8 max-w-2xl">
-          Konsultasikan kebutuhan alih daya tenaga kerja, pengamanan berstandar Polri, investigasi korporasi, serta audit dan pemulihan piutang bersama tim ahli GMI. Kami siap mendukung kelancaran bisnis Anda di seluruh wilayah Indonesia.
+        <p class="text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed font-normal mb-8 max-w-xl">
+          Saat perkara membutuhkan perhatian lebih, banyak hal perlu berjalan beriringan. Kami membantu perusahaan menghadapi proses tersebut dengan dukungan yang cermat, agar klien dapat lebih fokus pada langkah yang perlu diambil.
         </p>
 
-        <!-- Quick CTAs -->
-        <div class="flex flex-wrap items-center gap-3 sm:gap-4">
-          <a href="#form-kontak" class="px-6 sm:px-7 py-3 rounded-full bg-[#c52227] hover:bg-[#a7181d] text-white font-bold text-sm shadow-lg shadow-red-950/30 hover:shadow-red-700/40 transition-all transform hover:-translate-y-0.5">
-            Kirim Pesan Konsultasi &darr;
-          </a>
-          <a href="https://wa.me/62811140059?text=Halo%20GMI,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20perusahaan." target="_blank" rel="noopener noreferrer" class="px-6 sm:px-7 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-sm backdrop-blur-xs transition-all flex items-center gap-2">
-            <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24">
-              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.28-2.42 5.84-1.56 1.56-3.64 2.42-5.83 2.42-1.44 0-2.85-.37-4.1-1.09l-.29-.17-3.12.82.83-3.04-.19-.31c-.8-1.28-1.22-2.77-1.22-4.47 0-4.54 3.7-8.24 8.25-8.24z"/>
+        <div>
+          <a href="#form-kontak" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#c52227] hover:bg-[#a7181d] text-white font-bold text-sm sm:text-base shadow-lg shadow-red-950/30 hover:shadow-red-700/40 transition-all transform hover:-translate-y-0.5 group">
+            <span>Konsultasi Langsung</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
             </svg>
-            <span>WhatsApp Fast Response</span>
           </a>
         </div>
       </div>
-
     </div>
   </section>
 
-  <!-- ============================================================== -->
-  <!-- 3. TRUST HIGHLIGHT METRICS                                     -->
-  <!-- ============================================================== -->
-  <section class="relative -mt-10 z-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-      
-      <div class="p-5 sm:p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-slate-900/5 flex flex-col justify-between">
-        <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#061e43] flex items-center justify-center font-bold mb-3">
-          <svg class="w-5 h-5 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
-        </div>
-        <div>
-          <span class="text-2xl sm:text-3xl font-extrabold text-[#061e43]">&lt; 2 Jam</span>
-          <p class="text-xs font-semibold text-slate-500 mt-1">Respon Cepat Permintaan Penawaran</p>
-        </div>
-      </div>
-
-      <div class="p-5 sm:p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-slate-900/5 flex flex-col justify-between">
-        <div class="w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center font-bold mb-3">
-          <svg class="w-5 h-5 text-[#c52227]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-          </svg>
-        </div>
-        <div>
-          <span class="text-2xl sm:text-3xl font-extrabold text-[#061e43]">100+</span>
-          <p class="text-xs font-semibold text-slate-500 mt-1">Titik Operasional Nasional</p>
-        </div>
-      </div>
-
-      <div class="p-5 sm:p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-slate-900/5 flex flex-col justify-between">
-        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold mb-3">
-          <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-          </svg>
-        </div>
-        <div>
-          <span class="text-2xl sm:text-3xl font-extrabold text-[#061e43]">100%</span>
-          <p class="text-xs font-semibold text-slate-500 mt-1">Kepatuhan Hukum &amp; BPJS</p>
-        </div>
-      </div>
-
-      <div class="p-5 sm:p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-slate-900/5 flex flex-col justify-between">
-        <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold mb-3">
-          <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z" />
-          </svg>
-        </div>
-        <div>
-          <span class="text-2xl sm:text-3xl font-extrabold text-[#061e43]">24 / 7</span>
-          <p class="text-xs font-semibold text-slate-500 mt-1">Command Center Siaga</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
 
   <!-- ============================================================== -->
   <!-- 4. OFFICIAL CONTACT CHANNELS (Cards Grid)                      -->
   <!-- ============================================================== -->
-  <section class="py-16 sm:py-24">
+  <section class="py-16 sm:py-24 bg-[#e6effe] border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#c52227] block mb-2">Informasi Kontak Resmi</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#061e43]">Saluran Komunikasi PT Grup Mitra Indonesia</h2>
-        <p class="text-sm text-slate-600 mt-2">
+      <div class="text-center max-w-none mx-auto mb-14">
+        <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[60px] whitespace-nowrap font-extrabold text-[#061e43] tracking-tight">Kontak Group Mitra Indonesia</h2>
+        <p class="text-sm text-slate-600 mt-3 max-w-2xl mx-auto">
           Hubungi kami melalui saluran resmi berikut untuk konsultasi kebutuhan perusahaan, kerja sama kemitraan, atau kunjungan ke kantor pusat kami.
         </p>
       </div>
@@ -246,7 +178,7 @@
         <!-- Card 1: Kantor Pusat -->
         <div class="p-6 bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="w-12 h-12 rounded-2xl bg-red-50 text-[#c52227] flex items-center justify-center mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-[#061e43] flex items-center justify-center mb-5">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
               </svg>
@@ -260,7 +192,7 @@
               <p><strong>Sabtu:</strong> 08.30 - 13.00 WIB</p>
             </div>
           </div>
-          <a href="#peta-lokasi" class="text-xs font-bold text-[#c52227] hover:text-[#a7181d] flex items-center gap-1 group">
+          <a href="#peta-lokasi" class="text-xs font-bold text-[#061e43] hover:text-[#c52227] flex items-center gap-1 group">
             <span>Lihat Peta Lokasi</span>
             <span class="transition-transform group-hover:translate-x-1">&rarr;</span>
           </a>
@@ -293,7 +225,7 @@
         <!-- Card 3: WhatsApp Resmi -->
         <div class="p-6 bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-[#25D366] flex items-center justify-center mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-[#061e43] flex items-center justify-center mb-5">
               <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
                 <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.28-2.42 5.84-1.56 1.56-3.64 2.42-5.83 2.42-1.44 0-2.85-.37-4.1-1.09l-.29-.17-3.12.82.83-3.04-.19-.31c-.8-1.28-1.22-2.77-1.22-4.47 0-4.54 3.7-8.24 8.25-8.24z"/>
               </svg>
@@ -307,7 +239,7 @@
               <p class="text-[11px] text-slate-500 font-normal">Respon cepat hari kerja 08.30 - 17.30</p>
             </div>
           </div>
-          <a href="https://wa.me/62811140059" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-emerald-700 hover:text-emerald-900 flex items-center gap-1 group">
+          <a href="https://wa.me/62811140059" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#061e43] hover:text-[#c52227] flex items-center gap-1 group">
             <span>Buka Chat WhatsApp</span>
             <span class="transition-transform group-hover:translate-x-1">&rarr;</span>
           </a>
@@ -316,7 +248,7 @@
         <!-- Card 4: Email Korespondensi -->
         <div class="p-6 bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-[#061e43] flex items-center justify-center mb-5">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
@@ -522,7 +454,7 @@
             <span class="ml-4 transition-transform group-open:rotate-180 text-slate-400">&darr;</span>
           </summary>
           <p class="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Tim Business Development kami menindaklanjuti setiap formulir kontak atau email yang masuk dalam waktu 1-2 jam kerja pada hari Senin – Jumat (08.30 – 17.30 WIB). Untuk kebutuhan darurat atau pengamanan mendesak, Anda dapat langsung menghubungi Hotline Darurat di 0811140059.
+            Tim Business Development kami menindaklanjuti setiap formulir kontak atau email yang masuk dalam waktu 1-2 jam kerja pada hari Senin â€“ Jumat (08.30 â€“ 17.30 WIB). Untuk kebutuhan darurat atau pengamanan mendesak, Anda dapat langsung menghubungi Hotline Darurat di 0811140059.
           </p>
         </details>
 
@@ -562,9 +494,42 @@
   </section>
 
   <!-- ============================================================== -->
-  <!-- 7. SECTION DI ATAS FOOTER: FORM LOGIN AUTENTIKASI (TERPISAH)   -->
+  <!-- 7. SECTION: CTA BANNER (SHARED UI DI ATAS FOOTER)              -->
   <!-- ============================================================== -->
-  <section id="portal-auth" class="py-16 sm:py-24 bg-gradient-to-b from-slate-900 via-[#061e43] to-[#041633] text-white border-t border-slate-800">
+  <section class="relative min-h-[336px] sm:min-h-[368px] lg:min-h-[400px] flex items-center justify-center overflow-hidden">
+    <!-- Background Image -->
+    <div class="absolute inset-0 z-0">
+      <picture class="w-full h-full block">
+        <img src="/assets/images/cta/cta-skyline.jpg" alt="Modern Jakarta Skyline at Sunset GMI" class="w-full h-full object-cover object-center" loading="lazy" decoding="async" width="1200" height="675">
+      </picture>
+      <div class="absolute inset-0 cta-gradient"></div>
+    </div>
+
+    <!-- CTA Content -->
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 sm:py-14 lg:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-12 text-left">
+          <h2 class="text-[29px] sm:text-[36px] md:text-[42px] lg:text-[49px] font-extrabold text-white tracking-tight leading-tight mb-6">
+            Mari diskusikan solusi yang tepat<br class="hidden sm:inline"> untuk kebutuhan Anda
+          </h2>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#form-kontak" class="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-bold text-white bg-[#c52227] hover:bg-[#a7181d] rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 group">
+              <span>Konsultasi Kebutuhan</span>
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- 7B. HIDDEN SECTION: SECURE SINGLE SIGN-ON GATEWAY (3x CLICK)   -->
+  <!-- ============================================================== -->
+  <section id="portal-auth" class="hidden py-16 sm:py-24 bg-gradient-to-b from-slate-900 via-[#061e43] to-[#041633] text-white border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
@@ -577,116 +542,12 @@
         </div>
         <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white">Gerbang Akses Portal Terpadu</h2>
         <p class="text-xs sm:text-sm text-slate-300 mt-2.5 leading-relaxed">
-          Pusat otorisasi terintegrasi untuk Mitra Klien Perusahaan dan Manajemen Internal Human Capital PT Grup Mitra Indonesia. Silakan pilih portal login di bawah ini:
+          Pusat otorisasi terintegrasi untuk Manajemen Internal Human Capital PT Grup Mitra Indonesia.
         </p>
-
-        <!-- Segmented Tab Switcher (Client vs HR) -->
-        <div class="mt-8 inline-flex p-1.5 bg-slate-800/90 rounded-2xl border border-slate-700/80 shadow-lg">
-          <button id="auth-tab-client-btn" type="button" class="px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-[#061e43] shadow-sm transition-all cursor-pointer">
-            Portal Klien Mitra
-          </button>
-          <button id="auth-tab-hr-btn" type="button" class="px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-400 hover:text-white transition-all cursor-pointer">
-            Portal Manajemen HR
-          </button>
-        </div>
       </div>
 
-      <!-- Tab View 1: Portal Klien Mitra -->
-      <div id="auth-view-client" class="max-w-xl mx-auto">
-        <div class="p-6 sm:p-8 rounded-3xl bg-white text-slate-900 shadow-2xl border border-slate-200">
-          
-          <div class="flex items-center justify-between pb-5 border-b border-slate-100 mb-6">
-            <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#061e43] flex items-center justify-center font-bold">
-                <svg class="w-5 h-5 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                </svg>
-              </div>
-              <div>
-                <h3 class="text-lg font-bold text-slate-900">Login Portal Klien Mitra</h3>
-                <p class="text-xs text-slate-500">Live Dashboard Presensi, Patroli &amp; E-Billing</p>
-              </div>
-            </div>
-            <span class="hidden sm:inline-flex px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
-              Verifikasi 2FA Aktif
-            </span>
-          </div>
-
-          <!-- Alert Error Box -->
-          <div id="gateway-client-error" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-xs text-red-700 font-semibold mb-4">
-            Kredensial tidak sesuai. Pastikan email atau akun klien terdaftar dan kata sandi benar.
-          </div>
-
-          <!-- Alert Success Box -->
-          <div id="gateway-client-success" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-800 font-bold mb-4">
-            Autentikasi Klien Berhasil! Mengalihkan ke Portal Klien Mitra...
-          </div>
-
-          <form id="gateway-client-form" class="space-y-4">
-            <div>
-              <label for="gateway-client-username" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">ID Klien / Email Perusahaan *</label>
-              <div class="relative">
-                <input id="gateway-client-username" type="text" required placeholder="arief@indosat.com" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none transition-all">
-                <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207" />
-                </svg>
-              </div>
-            </div>
-
-            <div>
-              <div class="flex items-center justify-between mb-1.5">
-                <label for="gateway-client-password" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Kata Sandi (Password) *</label>
-                <button type="button" data-mock-auth="forgot" class="text-xs font-semibold text-blue-700 hover:text-blue-900 hover:underline cursor-pointer">
-                  Lupa Kata Sandi?
-                </button>
-              </div>
-              <div class="relative">
-                <input id="gateway-client-password" type="password" required placeholder="••••••••" class="w-full pl-10 pr-10 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none transition-all">
-                <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-                </svg>
-                <button type="button" data-toggle-password="gateway-client-password" class="absolute right-3.5 top-3 text-slate-400 hover:text-slate-700 cursor-pointer" aria-label="Toggle Password Visibility">
-                  <svg class="w-5 h-5 eye-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                  </svg>
-                  <svg class="w-5 h-5 eye-slash-icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l18 18" />
-                  </svg>
-                </button>
-              </div>
-            </div>
-
-            <div class="flex items-center justify-between text-xs text-slate-600 pt-1">
-              <label class="flex items-center gap-2 cursor-pointer">
-                <input type="checkbox" checked class="rounded text-[#061e43] focus:ring-[#061e43]">
-                <span>Ingat sesi di perangkat ini</span>
-              </label>
-              <span class="text-slate-400">Verifikasi 2FA Aktif</span>
-            </div>
-
-            <div class="pt-2">
-              <button type="submit" class="w-full py-3.5 px-4 rounded-xl font-bold text-white bg-[#061e43] hover:bg-[#092b60] shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer">
-                <svg class="w-4 h-4 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1" />
-                </svg>
-                <span>Masuk ke Portal Klien</span>
-              </button>
-            </div>
-
-            <div class="pt-4 border-t border-slate-100 text-center">
-              <p class="text-xs text-slate-500 mb-2">Belum memiliki akun akses portal mitra?</p>
-              <button type="button" data-mock-auth="register" class="w-full py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 font-bold text-xs transition-all cursor-pointer">
-                Daftar Akun Mitra Baru
-              </button>
-            </div>
-
-          </form>
-        </div>
-      </div>
-
-      <!-- Tab View 2: Portal Manajemen HR & Rekrutmen -->
-      <div id="auth-view-hr" class="hidden max-w-xl mx-auto">
+      <!-- Portal Manajemen HR & Rekrutmen -->
+      <div id="auth-view-hr" class="max-w-xl mx-auto">
         <div class="p-6 sm:p-8 rounded-3xl bg-white text-slate-900 shadow-2xl border border-slate-200">
           
           <div class="flex items-center justify-between pb-5 border-b border-slate-100 mb-6">
@@ -735,7 +596,7 @@
                 </button>
               </div>
               <div class="relative">
-                <input id="gateway-hr-password" type="password" required placeholder="••••••••" class="w-full pl-10 pr-10 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#c52227] focus:outline-none transition-all">
+                <input id="gateway-hr-password" type="password" required placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" class="w-full pl-10 pr-10 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#c52227] focus:outline-none transition-all">
                 <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                 </svg>
@@ -811,7 +672,6 @@
             <li><a href="index.html" class="hover:text-red-400 transition-colors">Beranda</a></li>
             <li><a href="tentang-kami.html" class="hover:text-red-400 transition-colors">Tentang Kami</a></li>
             <li><a href="karir.html" class="hover:text-red-400 transition-colors">Karir &amp; Rekrutmen</a></li>
-            <li><a href="portal-klien.html" class="hover:text-red-400 transition-colors">Portal Klien Mitra</a></li>
             <li><a href="contact-us.html" class="hover:text-red-400 transition-colors">Hubungi Kami</a></li>
           </ul>
         </div>
@@ -903,7 +763,6 @@
           <a href="index.html" class="hover:text-white transition-colors">Beranda</a>
           <a href="tentang-kami.html" class="hover:text-white transition-colors">Tentang Kami</a>
           <a href="karir.html" class="hover:text-white transition-colors">Karir</a>
-          <a href="portal-klien.html" class="hover:text-white transition-colors">Portal Klien</a>
           <a href="contact-us.html" class="text-white font-medium hover:underline transition-colors">Hubungi Kami</a>
         </div>
       </div>
@@ -978,5 +837,25 @@
 
   <!-- Interactive Scripts -->
   <script type="module" src="/src/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const secretBtn = document.getElementById('secret-hubungi-btn');
+      const portalAuth = document.getElementById('portal-auth');
+      if (!secretBtn || !portalAuth) return;
+      let clickCount = 0;
+      let resetTimer = null;
+      secretBtn.addEventListener('click', (e) => {
+        clickCount += 1;
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(() => { clickCount = 0; }, 1800);
+        if (clickCount >= 3) {
+          e.preventDefault();
+          clickCount = 0;
+          portalAuth.classList.remove('hidden');
+          portalAuth.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
 </body>
 </html>
