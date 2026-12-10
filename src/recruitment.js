@@ -1,13 +1,19 @@
 // GMI Recruitment Portal & HR Workspace Engine
 // Professional Security Authentication & State Management
 
-document.addEventListener('DOMContentLoaded', () => {
+function initAllRecruitment() {
   initModeSwitcher();
   initAdminSecurityAuth();
   initVacancySelector();
   initApplicationForm();
   initAdminDashboard();
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initAllRecruitment);
+} else {
+  initAllRecruitment();
+}
 
 // State for Admin Authentication
 let isAdminAuthenticated = localStorage.getItem('gmi_hr_auth') === 'true';
@@ -142,21 +148,50 @@ function showAdminWorkspace() {
 function initVacancySelector() {
   const positionSelect = document.getElementById('form-position-select');
   const formSection = document.getElementById('apply-form-section');
+  const blockingOverlay = document.getElementById('vacancy-blocking-overlay');
+  const cardsGrid = document.getElementById('vacancy-cards-grid');
+
+  if (blockingOverlay) {
+    let clickCount = 0;
+    let resetTimer = null;
+    blockingOverlay.addEventListener('click', (e) => {
+      clickCount += 1;
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => { clickCount = 0; }, 3000);
+      if (clickCount >= 3 || e.detail >= 3) {
+        clickCount = 0;
+        blockingOverlay.classList.add('hidden');
+        if (cardsGrid) {
+          cardsGrid.classList.remove('pointer-events-none', 'select-none');
+        }
+      }
+    });
+  }
 
   document.querySelectorAll('[data-apply-vacancy]').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
       const posValue = btn.getAttribute('data-apply-vacancy');
       if (positionSelect) {
-        // Find matching option
+        let matched = false;
+        const needle = (posValue || '').toLowerCase();
         for (let i = 0; i < positionSelect.options.length; i++) {
-          if (positionSelect.options[i].value === posValue || positionSelect.options[i].text.includes(posValue)) {
+          const optVal = positionSelect.options[i].value.toLowerCase();
+          const optTxt = positionSelect.options[i].text.toLowerCase();
+          if (optVal === needle || optTxt.includes(needle)) {
             positionSelect.selectedIndex = i;
+            matched = true;
             break;
           }
         }
+        if (!matched && posValue) {
+          const opt = new Option(posValue, posValue, true, true);
+          positionSelect.add(opt, 0);
+          positionSelect.selectedIndex = 0;
+        }
       }
       if (formSection) {
+        formSection.classList.remove('hidden');
         formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
         formSection.classList.add('ring-4', 'ring-red-100');
         setTimeout(() => formSection.classList.remove('ring-4', 'ring-red-100'), 1500);
