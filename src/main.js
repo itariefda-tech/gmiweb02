@@ -786,6 +786,113 @@ function initIndonesiaMap() {
     });
   });
 
+  // Glowing animated points on the SVG map (Sumatra: 3 random, Sulawesi: 2 random, Java: 45 points)
+  const svg = container.querySelector('#indonesia-interactive-map');
+  if (svg && provinces.length > 0 && !svg.querySelector('#map-glowing-points')) {
+    const ns = 'http://www.w3.org/2000/svg';
+    const pointsGroup = document.createElementNS(ns, 'g');
+    pointsGroup.setAttribute('id', 'map-glowing-points');
+    pointsGroup.setAttribute('class', 'pointer-events-none');
+    svg.appendChild(pointsGroup);
+
+    const provinceMap = new Map();
+    provinces.forEach(poly => {
+      const name = poly.getAttribute('data-province');
+      if (name) provinceMap.set(name, poly);
+    });
+
+    const sampleRegionPoints = (regionNames, count, minDist) => {
+      const paths = regionNames.map(n => provinceMap.get(n)).filter(Boolean);
+      if (!paths.length || typeof svg.createSVGPoint !== 'function') return [];
+
+      const boxes = paths.map(p => {
+        const b = p.getBBox();
+        return { path: p, box: b, area: Math.max(1, b.width * b.height) };
+      });
+      const totalArea = boxes.reduce((sum, item) => sum + item.area, 0);
+      const picked = [];
+      const svgPt = svg.createSVGPoint();
+
+      let attempts = 0;
+      const maxAttempts = count * 120;
+      while (picked.length < count && attempts < maxAttempts) {
+        attempts++;
+        let r = Math.random() * totalArea;
+        let chosen = boxes[boxes.length - 1];
+        for (const item of boxes) {
+          r -= item.area;
+          if (r <= 0) {
+            chosen = item;
+            break;
+          }
+        }
+        const x = chosen.box.x + Math.random() * chosen.box.width;
+        const y = chosen.box.y + Math.random() * chosen.box.height;
+        svgPt.x = x;
+        svgPt.y = y;
+        if (!chosen.path.isPointInFill(svgPt)) continue;
+
+        const effectiveMinDist = attempts > maxAttempts * 0.75 ? minDist * 0.55 : minDist;
+        const tooClose = picked.some(pt => {
+          const dx = pt.x - x;
+          const dy = pt.y - y;
+          return dx * dx + dy * dy < effectiveMinDist * effectiveMinDist;
+        });
+        if (!tooClose) {
+          picked.push({ x, y });
+        }
+      }
+      return picked;
+    };
+
+    const appendPoints = (pts, outerR, coreR) => {
+      pts.forEach((pt, idx) => {
+        const delay = ((idx * 0.37 + Math.random() * 0.6) % 2.8).toFixed(2);
+        const duration = (2.2 + Math.random() * 1.4).toFixed(2);
+
+        const outer = document.createElementNS(ns, 'circle');
+        outer.setAttribute('cx', pt.x.toFixed(1));
+        outer.setAttribute('cy', pt.y.toFixed(1));
+        outer.setAttribute('r', String(outerR));
+        outer.setAttribute('class', 'map-blinking-dot');
+        outer.style.animationDelay = `${delay}s`;
+        outer.style.animationDuration = `${duration}s`;
+
+        const core = document.createElementNS(ns, 'circle');
+        core.setAttribute('cx', pt.x.toFixed(1));
+        core.setAttribute('cy', pt.y.toFixed(1));
+        core.setAttribute('r', String(coreR));
+        core.setAttribute('fill', '#ffffff');
+        core.setAttribute('class', 'map-blinking-core');
+        core.style.animationDelay = `${delay}s`;
+        core.style.animationDuration = `${duration}s`;
+
+        pointsGroup.appendChild(outer);
+        pointsGroup.appendChild(core);
+      });
+    };
+
+    const sumatraPts = sampleRegionPoints(
+      ['Aceh', 'Sumatera Utara', 'Sumatera Barat', 'Riau', 'Jambi', 'Sumatera Selatan', 'Bengkulu', 'Lampung'],
+      3,
+      16
+    );
+    const sulawesiPts = sampleRegionPoints(
+      ['Sulawesi Utara', 'Gorontalo', 'Sulawesi Tengah', 'Sulawesi Barat', 'Sulawesi Selatan', 'Sulawesi Tenggara'],
+      2,
+      14
+    );
+    const javaPts = sampleRegionPoints(
+      ['Banten', 'Jakarta Raya', 'Jawa Barat', 'Jawa Tengah', 'Yogyakarta', 'Jawa Timur'],
+      45,
+      4.2
+    );
+
+    appendPoints(sumatraPts, 3.6, 1.45);
+    appendPoints(sulawesiPts, 3.6, 1.45);
+    appendPoints(javaPts, 2.5, 1.05);
+  }
+
   const isDark = container.hasAttribute('data-theme-dark') || container.classList.contains('theme-dark') || container.classList.contains('bg-[#050c18]') || container.classList.contains('bg-[#060d1a]');
 
   filterBtns.forEach(btn => {
