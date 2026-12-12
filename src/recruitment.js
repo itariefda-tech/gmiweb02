@@ -1,6 +1,9 @@
 // GMI Recruitment Portal & HR Workspace Engine
 // Professional Security Authentication & State Management
 
+// State for Admin Authentication
+let isAdminAuthenticated = localStorage.getItem('gmi_hr_auth') === 'true';
+
 function initAllRecruitment() {
   initModeSwitcher();
   initAdminSecurityAuth();
@@ -8,15 +11,6 @@ function initAllRecruitment() {
   initApplicationForm();
   initAdminDashboard();
 }
-
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initAllRecruitment);
-} else {
-  initAllRecruitment();
-}
-
-// State for Admin Authentication
-let isAdminAuthenticated = localStorage.getItem('gmi_hr_auth') === 'true';
 
 // 1. Switcher between Public Portal & Administrator HR
 function initModeSwitcher() {
@@ -102,8 +96,7 @@ function initAdminSecurityAuth() {
     const validPassword = import.meta.env?.VITE_AUTH_HR_PASSWORD || 'trial1234';
 
     const inputUser = (username || '').toLowerCase();
-    const isMatch = (inputUser === validUsername || inputUser === 'kahfi@gmi.com' || inputUser === 'admingmi') &&
-                    (password === validPassword || password === 'trial1234');
+    const isMatch = inputUser === validUsername && password === validPassword;
 
     if (isMatch) {
       authError?.classList.add('hidden');
@@ -575,4 +568,10 @@ function initAdminDashboard() {
   });
 
   renderTable(mockCandidates);
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initAllRecruitment);
+} else {
+  initAllRecruitment();
 }

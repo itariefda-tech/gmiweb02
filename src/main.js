@@ -634,8 +634,7 @@ function initAuthGateway() {
     const expectedPass = import.meta.env?.VITE_AUTH_HR_PASSWORD || 'trial1234';
 
     const normalizedUser = (userInput || '').toLowerCase();
-    const isMatch = (normalizedUser === expectedUser || normalizedUser === 'kahfi@gmi.com' || normalizedUser === 'admingmi') &&
-                    (passInput === expectedPass || passInput === 'trial1234');
+    const isMatch = normalizedUser === expectedUser && passInput === expectedPass;
 
     if (submitBtn) {
       submitBtn.disabled = true;

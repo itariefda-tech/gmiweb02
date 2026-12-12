@@ -457,6 +457,8 @@
             </div>
           </div>
 
+          </div><!-- End #vacancy-cards-grid -->
+
           <!-- Overlay: Belum Ada Lowongan Tersedia -->
           <div id="vacancy-blocking-overlay" class="absolute inset-0 z-20 bg-white/50 backdrop-blur-[2px] rounded-3xl flex items-center justify-center p-6 select-none cursor-pointer pointer-events-auto">
             <div class="bg-white/95 border border-slate-200 shadow-xl rounded-2xl px-8 py-6 max-w-md text-center">
@@ -2119,7 +2121,7 @@
     <!-- ============================================================== -->
     <!-- VIEW B: HR RECRUITMENT WORKSPACE (Authenticated Area)          -->
     <!-- ============================================================== -->
-    <div id="recruitment-admin-view" class="hidden max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div id="recruitment-admin-view" class="hidden max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 sm:pt-36 pb-16">
       
       <!-- Top Title Bar -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
@@ -2275,17 +2277,17 @@
 
         <form id="admin-auth-form" class="space-y-4">
           <div>
-            <label for="auth-username" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Administrator HR</label>
+            <label for="auth-username" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email</label>
             <div class="relative">
-              <input id="auth-username" type="text" required placeholder="kahfi@gmi.com" class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+              <input id="auth-username" type="email" required autocomplete="email" placeholder="Email" class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
               <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
             </div>
           </div>
 
           <div>
-            <label for="auth-password" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Kata Sandi (Password)</label>
+            <label for="auth-password" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Password</label>
             <div class="relative">
-              <input id="auth-password" type="password" required placeholder="ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢" class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+              <input id="auth-password" type="password" required autocomplete="current-password" placeholder="********" class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
               <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
             </div>
           </div>
