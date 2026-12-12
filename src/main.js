@@ -1,4 +1,6 @@
 // GMI Landing Page - Interactive Logic & Modern Web Standards
+import { initI18n, t } from './i18n.js';
+
 document.addEventListener('DOMContentLoaded', () => {
   initHeroSlider();
   initMobileNavigation();
@@ -14,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initVideoOnScroll();
   initHomeSectionNav();
   initDesktopDropdowns();
+  initI18n();
 });
 
 // 0. Hero Background Slideshow (Smooth Sliding with Per-Slide Duration)
@@ -319,9 +322,9 @@ function initModals() {
 
       document.getElementById('service-modal-img').src = data.image;
       document.getElementById('service-modal-img').alt = data.title;
-      document.getElementById('service-modal-tag').textContent = data.tag;
-      document.getElementById('service-modal-title').textContent = data.title;
-      document.getElementById('service-modal-desc').textContent = data.description;
+      document.getElementById('service-modal-tag').textContent = t(data.tag);
+      document.getElementById('service-modal-title').textContent = t(data.title);
+      document.getElementById('service-modal-desc').textContent = t(data.description);
 
       const highlightsList = document.getElementById('service-modal-highlights');
       highlightsList.innerHTML = data.highlights.map(h => `
@@ -329,14 +332,14 @@ function initModals() {
           <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
           </svg>
-          <span>${h}</span>
+          <span>${t(h)}</span>
         </li>
       `).join('');
 
       const rolesList = document.getElementById('service-modal-roles');
       rolesList.innerHTML = data.roles.map(r => `
         <span class="inline-block bg-slate-100 text-slate-800 text-xs px-2.5 py-1 rounded-full font-medium border border-slate-200">
-          ${r}
+          ${t(r)}
         </span>
       `).join('');
 
@@ -445,7 +448,7 @@ function initContactForms() {
       <svg class="animate-spin -ml-1 mr-2 h-4 w-4 text-white inline-block" fill="none" viewBox="0 0 24 24">
         <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
         <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-      </svg> Mengirim Permintaan...
+      </svg> ${t('Mengirim Permintaan...')}
     `;
 
     // Simulate sending lead data (will connect to backend database later)
@@ -786,13 +789,16 @@ function initIndonesiaMap() {
     });
   });
 
-  // Glowing animated points on the SVG map (Sumatra: 3 random, Sulawesi: 2 random, Java: 45 points)
+  // Animated radar beacon points on the SVG map:
+  // Sumatra: 4 (Medan, Batam, Palembang, Lampung)
+  // Kalimantan: 3 (Pontianak, Singkawang, Balikpapan)
+  // Sulawesi: 2 (unchanged)
+  // Jawa: 20 (well-spaced, reduced from 45)
   const svg = container.querySelector('#indonesia-interactive-map');
   if (svg && provinces.length > 0 && !svg.querySelector('#map-glowing-points')) {
     const ns = 'http://www.w3.org/2000/svg';
     const pointsGroup = document.createElementNS(ns, 'g');
     pointsGroup.setAttribute('id', 'map-glowing-points');
-    pointsGroup.setAttribute('class', 'pointer-events-none');
     svg.appendChild(pointsGroup);
 
     const provinceMap = new Map();
@@ -814,7 +820,7 @@ function initIndonesiaMap() {
       const svgPt = svg.createSVGPoint();
 
       let attempts = 0;
-      const maxAttempts = count * 120;
+      const maxAttempts = count * 200;
       while (picked.length < count && attempts < maxAttempts) {
         attempts++;
         let r = Math.random() * totalArea;
@@ -832,7 +838,7 @@ function initIndonesiaMap() {
         svgPt.y = y;
         if (!chosen.path.isPointInFill(svgPt)) continue;
 
-        const effectiveMinDist = attempts > maxAttempts * 0.75 ? minDist * 0.55 : minDist;
+        const effectiveMinDist = attempts > maxAttempts * 0.8 ? minDist * 0.65 : minDist;
         const tooClose = picked.some(pt => {
           const dx = pt.x - x;
           const dy = pt.y - y;
@@ -845,52 +851,75 @@ function initIndonesiaMap() {
       return picked;
     };
 
-    const appendPoints = (pts, outerR, coreR) => {
+    const appendBeacons = (pts, pinR, interactive = false) => {
       pts.forEach((pt, idx) => {
-        const delay = ((idx * 0.37 + Math.random() * 0.6) % 2.8).toFixed(2);
-        const duration = (2.2 + Math.random() * 1.4).toFixed(2);
+        const delay = ((idx * 0.43 + Math.random() * 0.5) % 2.6).toFixed(2);
+        const duration = (2.2 + Math.random() * 1.1).toFixed(2);
 
-        const outer = document.createElementNS(ns, 'circle');
-        outer.setAttribute('cx', pt.x.toFixed(1));
-        outer.setAttribute('cy', pt.y.toFixed(1));
-        outer.setAttribute('r', String(outerR));
-        outer.setAttribute('class', 'map-blinking-dot');
-        outer.style.animationDelay = `${delay}s`;
-        outer.style.animationDuration = `${duration}s`;
+        const group = document.createElementNS(ns, 'g');
+        group.setAttribute('class', interactive ? 'map-beacon-group cursor-pointer' : 'map-beacon-group pointer-events-none');
 
-        const core = document.createElementNS(ns, 'circle');
-        core.setAttribute('cx', pt.x.toFixed(1));
-        core.setAttribute('cy', pt.y.toFixed(1));
-        core.setAttribute('r', String(coreR));
-        core.setAttribute('fill', '#ffffff');
-        core.setAttribute('class', 'map-blinking-core');
-        core.style.animationDelay = `${delay}s`;
-        core.style.animationDuration = `${duration}s`;
+        const ring = document.createElementNS(ns, 'circle');
+        ring.setAttribute('cx', pt.x.toFixed(1));
+        ring.setAttribute('cy', pt.y.toFixed(1));
+        ring.setAttribute('r', String((pinR * 1.1).toFixed(2)));
+        ring.setAttribute('class', 'map-beacon-ring');
+        ring.style.animationDelay = `${delay}s`;
+        ring.style.animationDuration = `${duration}s`;
 
-        pointsGroup.appendChild(outer);
-        pointsGroup.appendChild(core);
+        const pin = document.createElementNS(ns, 'circle');
+        pin.setAttribute('cx', pt.x.toFixed(1));
+        pin.setAttribute('cy', pt.y.toFixed(1));
+        pin.setAttribute('r', String(pinR));
+        pin.setAttribute('class', 'map-beacon-pin');
+
+        group.appendChild(ring);
+        group.appendChild(pin);
+
+        if (interactive && pt.city) {
+          group.setAttribute('data-city', pt.city);
+          group.setAttribute('data-province', pt.province || 'Wilayah Layanan');
+          group.setAttribute('data-type', pt.type || 'Layanan Operasional & Tenaga Kerja GMI');
+          group.addEventListener('mouseenter', () => updateTooltipPosition(group));
+          group.addEventListener('mouseleave', () => {
+            if (tooltip) tooltip.style.opacity = '0';
+          });
+          group.addEventListener('click', () => updateTooltipPosition(group));
+        }
+
+        pointsGroup.appendChild(group);
       });
     };
 
-    const sumatraPts = sampleRegionPoints(
-      ['Aceh', 'Sumatera Utara', 'Sumatera Barat', 'Riau', 'Jambi', 'Sumatera Selatan', 'Bengkulu', 'Lampung'],
-      3,
-      16
-    );
+    const sumatraPts = [
+      { x: 79.8, y: 60.8, city: 'Medan', province: 'Sumatera Utara', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 196.3, y: 125.3, city: 'Batam', province: 'Kepulauan Riau', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 212.5, y: 227.0, city: 'Palembang', province: 'Sumatera Selatan', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 223.2, y: 288.3, city: 'Lampung', province: 'Lampung', type: 'Layanan Operasional & Keamanan GMI' },
+    ];
+
+    const kalimantanPts = [
+      { x: 311.8, y: 152.4, city: 'Pontianak', province: 'Kalimantan Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 304.1, y: 128.8, city: 'Singkawang', province: 'Kalimantan Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 475.0, y: 179.0, city: 'Balikpapan', province: 'Kalimantan Timur', type: 'Layanan Operasional & Keamanan GMI' },
+    ];
+
     const sulawesiPts = sampleRegionPoints(
       ['Sulawesi Utara', 'Gorontalo', 'Sulawesi Tengah', 'Sulawesi Barat', 'Sulawesi Selatan', 'Sulawesi Tenggara'],
       2,
       14
     );
+
     const javaPts = sampleRegionPoints(
       ['Banten', 'Jakarta Raya', 'Jawa Barat', 'Jawa Tengah', 'Yogyakarta', 'Jawa Timur'],
-      45,
-      4.2
+      20,
+      8.5
     );
 
-    appendPoints(sumatraPts, 3.6, 1.45);
-    appendPoints(sulawesiPts, 3.6, 1.45);
-    appendPoints(javaPts, 2.5, 1.05);
+    appendBeacons(sumatraPts, 3.8, true);
+    appendBeacons(kalimantanPts, 3.8, true);
+    appendBeacons(sulawesiPts, 3.6, false);
+    appendBeacons(javaPts, 2.9, false);
   }
 
   const isDark = container.hasAttribute('data-theme-dark') || container.classList.contains('theme-dark') || container.classList.contains('bg-[#050c18]') || container.classList.contains('bg-[#060d1a]');

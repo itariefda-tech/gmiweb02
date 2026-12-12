@@ -107,36 +107,44 @@
   }
 }
 
-/* Static Blinking Map Dots (Menyala bergantian tiap titik di posisi statis) */
-@keyframes map-dot-glow {
-  0%, 100% {
-    opacity: 0.22;
-    fill: #b91c1c;
-    filter: drop-shadow(0 0 0px transparent);
+/* Radar Beacon Map Pins (Crisp white-rimmed red dots with expanding radar ripple) */
+@keyframes map-beacon-ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
   }
-  50% {
-    opacity: 1;
-    fill: #ef4444;
-    filter: drop-shadow(0 0 4.5px rgba(239, 68, 68, 0.95));
+  70% {
+    transform: scale(2.8);
+    opacity: 0;
   }
-}
-
-@keyframes map-core-glow {
-  0%, 100% {
-    opacity: 0.25;
-  }
-  50% {
-    opacity: 1;
+  100% {
+    transform: scale(2.8);
+    opacity: 0;
   }
 }
 
-.map-blinking-dot {
-  animation: map-dot-glow 2.8s ease-in-out infinite;
+.map-beacon-ring {
+  fill: none;
+  stroke: #ff3b47;
+  stroke-width: 1.25;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: map-beacon-ripple 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.map-beacon-pin {
+  fill: #e11d48;
+  stroke: #ffffff;
+  stroke-width: 1;
+  filter: drop-shadow(0 1px 2.5px rgba(2, 12, 34, 0.55));
+  transition: transform 0.2s ease, fill 0.2s ease;
+  transform-box: fill-box;
   transform-origin: center;
 }
 
-.map-blinking-core {
-  animation: map-core-glow 2.8s ease-in-out infinite;
+.map-beacon-group:hover .map-beacon-pin {
+  fill: #ff2e3d;
+  transform: scale(1.35);
 }
 
 /* Gradient Hero Overlay */
