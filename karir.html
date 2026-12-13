@@ -257,8 +257,7 @@
           <p class="text-sm text-slate-600 mt-2">Lamaran dibuka untuk penempatan area Jabodetabek, Jawa Barat, dan Jawa Timur.</p>
         </div>
 
-        <div class="relative">
-          <div id="vacancy-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pointer-events-none select-none">
+        <div id="vacancy-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <!-- Job Card 1: Security Guard -->
           <div class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-xs hover:shadow-lg transition-all flex flex-col group">
             <div class="aspect-16/9 sm:aspect-16/10 w-full overflow-hidden bg-slate-100">
@@ -458,22 +457,6 @@
           </div>
 
           </div><!-- End #vacancy-cards-grid -->
-
-          <!-- Overlay: Belum Ada Lowongan Tersedia -->
-          <div id="vacancy-blocking-overlay" class="absolute inset-0 z-20 bg-white/50 backdrop-blur-[2px] rounded-3xl flex items-center justify-center p-6 select-none cursor-pointer pointer-events-auto">
-            <div class="bg-white/95 border border-slate-200 shadow-xl rounded-2xl px-8 py-6 max-w-md text-center">
-              <div class="w-12 h-12 rounded-full bg-slate-100 text-[#061e43] flex items-center justify-center mx-auto mb-3">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <h3 class="text-lg font-extrabold text-[#061e43] mb-1.5">Belum Ada Lowongan Tersedia</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Saat ini belum ada posisi lowongan yang tersedia. Silakan periksa kembali secara berkala untuk informasi rekrutmen terbaru.
-              </p>
-            </div>
-          </div>
-        </div>
       </section>
 
       <section id="apply-form-section" class="hidden scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-20 transition-all duration-300">
@@ -2134,43 +2117,60 @@
           <p class="text-xs sm:text-sm text-slate-500">Review kandidat personel operasional, seleksi berkas, dan handoff ke Employee Draft.</p>
         </div>
 
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <span class="text-xs text-slate-600 font-medium bg-white px-3 py-1.5 rounded-lg border border-slate-200">
-            Login: <strong class="text-slate-900">kahfi@gmi.com</strong> (HR Manager)
+            Login: <strong id="admin-user-email" class="text-slate-900">kahfi@gmi.com</strong> (HR Manager)
           </span>
+          <button id="open-change-password-btn" type="button" title="Ubah Password" aria-label="Ubah Password" class="p-2 rounded-lg text-[#061e43] bg-white border border-slate-200 hover:bg-slate-100 transition-all cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+            </svg>
+          </button>
           <button id="mode-public-btn" type="button" class="text-xs font-bold px-3 py-1.5 rounded-lg text-slate-700 bg-slate-100 border border-slate-200 hover:bg-slate-200 transition-all flex items-center gap-1 cursor-pointer" title="Kembali ke Halaman Karir">
             <span>&larr; Halaman Karir</span>
           </button>
           <button id="admin-logout-btn" type="button" class="text-xs font-bold px-3 py-1.5 rounded-lg text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 transition-all cursor-pointer">
-            Kunci Sesi
+            Log out
           </button>
         </div>
       </div>
 
+      <!-- Admin Navigation Tabs -->
+      <div class="flex flex-wrap items-center gap-2 mb-6 border-b border-slate-200 pb-3">
+        <button id="admin-nav-dashboard" type="button" data-admin-page="dashboard" class="px-4 py-2 rounded-xl text-xs font-bold bg-[#061e43] text-white shadow-xs transition-all cursor-pointer">
+          Database Pelamar &amp; Tamu
+        </button>
+        <button id="admin-nav-builder" type="button" data-admin-page="builder" class="px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all cursor-pointer flex items-center gap-2">
+          <span>Builder Posisi Lamaran</span>
+          <span id="admin-nav-builder-count" class="px-2 py-0.5 rounded-full text-[11px] bg-slate-100 text-[#061e43]">6/18</span>
+        </button>
+      </div>
+
+      <div id="admin-page-dashboard">
       <!-- 4 Executive KPI Cards -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
         
         <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
           <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Total Pelamar</span>
-          <div class="text-3xl font-extrabold text-[#061e43] mt-2 mb-1">128</div>
+          <div id="admin-kpi-total" class="text-3xl font-extrabold text-[#061e43] mt-2 mb-1">-</div>
           <span class="text-[11px] text-slate-400">Kandidat terdaftar aktif</span>
         </div>
 
         <div class="bg-white rounded-2xl p-5 border border-amber-200 shadow-xs bg-amber-50/20">
           <span class="text-xs font-bold text-amber-700 uppercase tracking-wider">Lamaran Baru</span>
-          <div class="text-3xl font-extrabold text-amber-600 mt-2 mb-1">24</div>
+          <div id="admin-kpi-new" class="text-3xl font-extrabold text-amber-600 mt-2 mb-1">-</div>
           <span class="text-[11px] text-amber-700/80">Menunggu review awal</span>
         </div>
 
         <div class="bg-white rounded-2xl p-5 border border-purple-200 shadow-xs bg-purple-50/20">
           <span class="text-xs font-bold text-purple-700 uppercase tracking-wider">Dalam Proses</span>
-          <div class="text-3xl font-extrabold text-purple-700 mt-2 mb-1">42</div>
+          <div id="admin-kpi-process" class="text-3xl font-extrabold text-purple-700 mt-2 mb-1">-</div>
           <span class="text-[11px] text-purple-700/80">Wawancara &amp; Shortlist</span>
         </div>
 
         <div class="bg-white rounded-2xl p-5 border border-emerald-200 shadow-xs bg-emerald-50/20">
           <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider">Diterima / Hired</span>
-          <div class="text-3xl font-extrabold text-emerald-600 mt-2 mb-1">62</div>
+          <div id="admin-kpi-hired" class="text-3xl font-extrabold text-emerald-600 mt-2 mb-1">-</div>
           <span class="text-[11px] text-emerald-700/80">Masuk draft penempatan</span>
         </div>
 
@@ -2186,35 +2186,33 @@
             <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
           </div>
 
-          <div class="flex items-center gap-2 w-full sm:w-auto">
+          <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
             <select id="admin-status-filter" class="w-full sm:w-auto px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white font-medium">
               <option value="">Semua Status Pelamar</option>
               <option value="SUBMITTED">Baru (Submitted)</option>
               <option value="IN_REVIEW">Dalam Review</option>
               <option value="SHORTLISTED">Shortlisted</option>
               <option value="HIRED">Diterima (Hired)</option>
+              <option value="REJECTED">Ditolak</option>
             </select>
-            <button type="button" onclick="alert('Export data pelamar ke file terenkripsi berhasil disiapkan!');" class="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 flex items-center gap-1.5 whitespace-nowrap">
+            <div class="relative">
+              <button id="admin-app-columns-btn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 flex items-center gap-1.5 whitespace-nowrap cursor-pointer">
+                <svg class="w-4 h-4 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg>
+                Kolom
+              </button>
+              <div id="admin-app-columns-menu" class="hidden absolute right-0 mt-2 w-64 max-h-72 overflow-y-auto bg-white rounded-2xl shadow-xl border border-slate-200 p-3 z-30 space-y-1.5 text-xs"></div>
+            </div>
+            <button id="admin-export-btn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 flex items-center gap-1.5 whitespace-nowrap cursor-pointer">
               <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-              Export
+              Export Excel (.xlsx)
             </button>
           </div>
         </div>
 
         <!-- Table -->
         <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse">
-            <thead>
-              <tr class="bg-slate-100/70 border-b border-slate-200 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
-                <th class="py-3.5 px-4">Kandidat</th>
-                <th class="py-3.5 px-4">Posisi</th>
-                <th class="py-3.5 px-4">Lokasi</th>
-                <th class="py-3.5 px-4">Sertifikasi &amp; Exp</th>
-                <th class="py-3.5 px-4">Tanggal Masuk</th>
-                <th class="py-3.5 px-4">Status</th>
-                <th class="py-3.5 px-4 text-right">Aksi</th>
-              </tr>
-            </thead>
+          <table class="min-w-full w-max text-left border-collapse">
+            <thead id="admin-candidates-thead"></thead>
             <tbody id="admin-candidates-tbody">
               <!-- Dynamically rendered by recruitment.js -->
             </tbody>
@@ -2223,9 +2221,180 @@
 
       </div>
 
+      <!-- Official business contact database -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-md overflow-hidden mt-8">
+        <div class="p-5 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-50/60">
+          <div>
+            <h2 class="text-base font-extrabold text-[#061e43]">Database Tamu &amp; Permintaan Resmi</h2>
+            <p class="text-xs text-slate-500 mt-1">Data formulir Hubungi Kami &amp; status unduhan Company Profile.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="admin-contact-search" type="search" placeholder="Cari PIC, perusahaan, email..." class="px-3 py-1.5 rounded-xl border border-slate-300 text-xs bg-white focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+            <select id="admin-contact-status-filter" class="px-3 py-1.5 rounded-xl border border-slate-300 text-xs bg-white font-medium">
+              <option value="">Semua Status</option>
+              <option value="NEW">Baru</option>
+              <option value="CONTACTED">Sudah Dihubungi</option>
+              <option value="ARCHIVED">Arsip</option>
+            </select>
+            <div class="relative">
+              <button id="admin-contact-columns-btn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 flex items-center gap-1.5 whitespace-nowrap cursor-pointer">
+                <svg class="w-3.5 h-3.5 text-[#061e43]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg>
+                Kolom
+              </button>
+              <div id="admin-contact-columns-menu" class="hidden absolute right-0 mt-2 w-56 max-h-72 overflow-y-auto bg-white rounded-2xl shadow-xl border border-slate-200 p-3 z-30 space-y-1.5 text-xs"></div>
+            </div>
+            <span id="admin-kpi-contacts" class="px-3 py-1.5 rounded-lg bg-blue-50 text-blue-800 border border-blue-200 text-xs font-bold">-</span>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="min-w-full w-max text-left border-collapse">
+            <thead id="admin-contact-requests-thead"></thead>
+            <tbody id="admin-contact-requests-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      </div><!-- End #admin-page-dashboard -->
+
+      <!-- ============================================================== -->
+      <!-- ADMIN PAGE 2: VACANCY CARD BUILDER (Max 18 Cards)              -->
+      <!-- ============================================================== -->
+      <div id="admin-page-builder" class="hidden space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Form Tambah / Edit Kartu -->
+          <div class="lg:col-span-5 bg-white rounded-3xl border border-slate-200 shadow-md p-6">
+            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+              <div>
+                <h2 id="vb-form-title" class="text-base font-extrabold text-[#061e43]">Tambah Kartu Posisi</h2>
+                <p class="text-xs text-slate-500">Maksimal 18 kartu posisi pada halaman Karir.</p>
+              </div>
+              <span id="vacancy-builder-count" class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-800 border border-blue-200">0 / 18</span>
+            </div>
+
+            <div id="vb-alert" class="hidden p-3 rounded-xl text-xs mb-4"></div>
+
+            <form id="vacancy-builder-form" class="space-y-4">
+              <input id="vb-id" type="hidden" value="">
+              <div>
+                <label for="vb-title" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Label / Nama Posisi *</label>
+                <input id="vb-title" type="text" required maxlength="120" placeholder="Contoh: Security Guard" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+              </div>
+
+              <div>
+                <label for="vb-image" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Gambar Kartu</label>
+                <input id="vb-image-url" type="hidden" value="/assets/images/services/solusi-security-guard.jpg">
+                <div class="mb-2.5 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 aspect-16/10 relative">
+                  <img id="vb-image-preview" src="/assets/images/services/solusi-security-guard.jpg" alt="Preview Gambar Kartu" class="w-full h-full object-cover object-center">
+                  <span id="vb-image-badge" class="absolute bottom-2 left-2 px-2.5 py-1 rounded-lg bg-slate-900/75 text-white text-[10px] font-semibold backdrop-blur-xs">Preview 16:10</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2">
+                  <select id="vb-image" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+                    <option value="/assets/images/services/solusi-security-guard.jpg">Preset: Security Guard</option>
+                    <option value="/assets/images/services/solusi-production-operator.jpg">Preset: Production Operator</option>
+                    <option value="/assets/images/services/solusi-logistic.jpg">Preset: Logistic</option>
+                    <option value="/assets/images/services/solusi-front-office.jpg">Preset: Front Office</option>
+                    <option value="/assets/images/services/solusi-maintenance-technician.jpg">Preset: Maintenance Technician</option>
+                    <option value="/assets/images/services/solusi-cleaning-services.jpg">Preset: Cleaning Service</option>
+                  </select>
+                  <label for="vb-image-file" class="px-3.5 py-2.5 rounded-xl text-xs font-bold text-[#061e43] bg-slate-100 hover:bg-slate-200 border border-slate-300 cursor-pointer flex items-center justify-center gap-1.5 whitespace-nowrap">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+                    <span>Upload &amp; Crop</span>
+                    <input id="vb-image-file" type="file" accept="image/png,image/jpeg,image/webp" class="sr-only">
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <label for="vb-description" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Deskripsi Singkat *</label>
+                <textarea id="vb-description" rows="3" required maxlength="600" placeholder="Tugas utama dan tanggung jawab posisi..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none"></textarea>
+              </div>
+
+              <div>
+                <label for="vb-requirements" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Persyaratan (1 baris per poin)</label>
+                <textarea id="vb-requirements" rows="3" placeholder="Pendidikan minimal SMA/SMK&#10;Siap kerja shift&#10;Disiplin dan komunikatif" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none"></textarea>
+              </div>
+
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-700 cursor-pointer">
+                <input id="vb-blocked" type="checkbox" checked class="rounded text-[#c52227] focus:ring-[#c52227]">
+                <span>Aktifkan Blocking (&ldquo;Belum Tersedia&rdquo;) pada kartu ini</span>
+              </label>
+
+              <div class="flex items-center gap-2 pt-1">
+                <button id="vb-submit-btn" type="submit" class="flex-1 py-2.5 px-4 rounded-xl text-xs font-bold text-white bg-[#061e43] hover:bg-[#0a2554] transition-all cursor-pointer">
+                  Tambah Kartu
+                </button>
+                <button id="vb-cancel-btn" type="button" class="hidden py-2.5 px-4 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all cursor-pointer">
+                  Batal
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Daftar Kartu Saat Ini -->
+          <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-md overflow-hidden">
+            <div class="p-5 border-b border-slate-100 flex items-center justify-between bg-slate-50/60">
+              <div>
+                <h2 class="text-base font-extrabold text-[#061e43]">Daftar Kartu Posisi Tersimpan</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Edit label, atur blocking on/off, atau hapus kartu posisi.</p>
+              </div>
+            </div>
+            <div id="vacancy-builder-list" class="divide-y divide-slate-100">
+              <div class="p-8 text-center text-xs text-slate-400">Memuat daftar kartu posisi...</div>
+            </div>
+          </div>
+        </div>
+      </div><!-- End #admin-page-builder -->
+
     </div>
 
   </main>
+
+  <!-- ============================================================== -->
+  <!-- MODAL: CROP FOTO KARTU POSISI (FRAME 16:10)                    -->
+  <!-- ============================================================== -->
+  <dialog id="vacancy-crop-modal" class="fixed inset-0 m-auto p-0 max-w-xl w-[calc(100%-2rem)] rounded-3xl bg-white shadow-2xl border border-slate-200 backdrop:bg-slate-950/75 backdrop:backdrop-blur-sm z-50 overflow-hidden">
+    <div class="flex flex-col">
+      <div class="p-5 bg-gradient-to-r from-[#061e43] to-[#0a2858] text-white flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-extrabold text-white">Crop Foto Kartu Posisi</h3>
+          <p class="text-[11px] text-slate-300">Geser foto &amp; atur zoom agar pas di dalam frame 16:10</p>
+        </div>
+        <button type="button" data-close-modal class="p-1.5 rounded-full text-slate-300 hover:text-white cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-4">
+        <div id="vb-crop-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-800"></div>
+        <div class="bg-slate-950 rounded-2xl p-3 sm:p-4 flex items-center justify-center">
+          <div id="vb-crop-frame" class="relative w-full aspect-16/10 overflow-hidden rounded-xl border-2 border-white shadow-lg bg-slate-900 select-none touch-none cursor-grab active:cursor-grabbing">
+            <img id="vb-crop-img" src="" alt="Crop Preview" draggable="false" class="absolute top-0 left-0 max-w-none pointer-events-none select-none origin-top-left">
+            <!-- Rule-of-thirds frame grid -->
+            <div class="absolute inset-0 pointer-events-none grid grid-cols-3 grid-rows-3">
+              <div class="border-r border-b border-white/25"></div>
+              <div class="border-r border-b border-white/25"></div>
+              <div class="border-b border-white/25"></div>
+              <div class="border-r border-b border-white/25"></div>
+              <div class="border-r border-b border-white/25"></div>
+              <div class="border-b border-white/25"></div>
+              <div class="border-r border-white/25"></div>
+              <div class="border-r border-white/25"></div>
+              <div></div>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="text-xs font-bold text-slate-600 shrink-0">Zoom</span>
+          <input id="vb-crop-zoom" type="range" min="1" max="3" step="0.05" value="1" class="flex-1 accent-[#061e43] cursor-pointer">
+          <span id="vb-crop-zoom-val" class="text-xs font-mono text-slate-600 w-10 text-right">1.0x</span>
+          <button id="vb-crop-reset-btn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 cursor-pointer">Reset</button>
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2 border-t border-slate-100">
+          <button type="button" data-close-modal class="px-4 py-2.5 rounded-xl text-xs font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 cursor-pointer">Batal</button>
+          <button id="vb-crop-apply-btn" type="button" class="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-[#c52227] hover:bg-[#a7181d] shadow-xs cursor-pointer">Apply &amp; Gunakan Foto</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <!-- ============================================================== -->
   <!-- 2. SECURITY AUTHENTICATION GATE MODAL (Admin HR)               -->
@@ -2307,42 +2476,32 @@
   <!-- ============================================================== -->
   <!-- 3. CANDIDATE DETAIL MODAL                                      -->
   <!-- ============================================================== -->
-  <dialog id="candidate-detail-modal" class="fixed inset-0 m-auto p-0 max-w-lg w-[calc(100%-2rem)] rounded-3xl bg-white shadow-2xl border border-slate-200 backdrop:bg-slate-950/70 backdrop:backdrop-blur-sm z-50 overflow-hidden">
-    <div class="flex flex-col max-h-[85vh]">
+  <dialog id="candidate-detail-modal" class="fixed inset-0 m-auto p-0 max-w-2xl w-[calc(100%-2rem)] rounded-3xl bg-white shadow-2xl border border-slate-200 backdrop:bg-slate-950/70 backdrop:backdrop-blur-sm z-50 overflow-hidden">
+    <div class="flex flex-col max-h-[88vh]">
       
       <div class="p-5 bg-gradient-to-r from-[#061e43] to-[#0c2f6d] text-white flex items-center justify-between">
         <div>
-          <span class="text-[11px] font-bold uppercase tracking-wider text-red-400">Profil Pelamar</span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-red-400">Database Pelamar Standar HRIS</span>
           <h3 id="cand-name" class="text-xl font-bold"></h3>
           <p id="cand-app-no" class="text-xs text-slate-300 font-mono"></p>
         </div>
-        <button type="button" data-close-modal class="p-1.5 rounded-full text-slate-400 hover:text-white">
+        <button type="button" data-close-modal class="p-1.5 rounded-full text-slate-400 hover:text-white cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
         </button>
       </div>
 
-      <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm">
-        <div class="grid grid-cols-2 gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-          <div>
-            <span class="text-slate-400 block text-[11px]">Posisi:</span>
-            <strong id="cand-position" class="text-slate-900 font-bold"></strong>
-          </div>
-          <div>
-            <span class="text-slate-400 block text-[11px]">Lokasi Penempatan:</span>
-            <strong id="cand-location" class="text-slate-900 font-bold"></strong>
-          </div>
-          <div>
-            <span class="text-slate-400 block text-[11px]">Pendidikan:</span>
-            <span id="cand-education" class="text-slate-800"></span>
-          </div>
-          <div>
-            <span class="text-slate-400 block text-[11px]">Sertifikasi:</span>
-            <span id="cand-cert" class="text-slate-800 font-semibold"></span>
-          </div>
-          <div class="col-span-2">
-            <span class="text-slate-400 block text-[11px]">Pengalaman:</span>
-            <span id="cand-exp" class="text-slate-800"></span>
-          </div>
+      <div class="p-6 overflow-y-auto space-y-5 text-xs sm:text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <div><span class="text-slate-400 block text-[11px]">Posisi Dilamar:</span><strong id="cand-position" class="text-slate-900 font-bold"></strong></div>
+          <div><span class="text-slate-400 block text-[11px]">Lokasi Penempatan:</span><strong id="cand-location" class="text-slate-900 font-bold"></strong></div>
+          <div><span class="text-slate-400 block text-[11px]">NIK / No. KK:</span><span id="cand-nik" class="text-slate-800 font-mono"></span></div>
+          <div><span class="text-slate-400 block text-[11px]">TTL / Gender / Status:</span><span id="cand-identity" class="text-slate-800"></span></div>
+          <div><span class="text-slate-400 block text-[11px]">Pendidikan:</span><span id="cand-education" class="text-slate-800"></span></div>
+          <div><span class="text-slate-400 block text-[11px]">Sertifikasi &amp; Pengalaman:</span><span id="cand-cert" class="text-slate-800 font-semibold"></span> <span id="cand-exp" class="text-slate-600"></span></div>
+          <div><span class="text-slate-400 block text-[11px]">Postur &amp; Seragam:</span><span id="cand-physical" class="text-slate-800"></span></div>
+          <div><span class="text-slate-400 block text-[11px]">Kesiapan &amp; Ekspektasi Gaji:</span><span id="cand-readiness" class="text-slate-800"></span></div>
+          <div class="sm:col-span-2"><span class="text-slate-400 block text-[11px]">Alamat KTP &amp; Domisili:</span><span id="cand-address" class="text-slate-800"></span></div>
+          <div class="sm:col-span-2"><span class="text-slate-400 block text-[11px]">Kontak Darurat:</span><span id="cand-emergency" class="text-slate-800"></span></div>
         </div>
 
         <div>
@@ -2358,16 +2517,24 @@
           </div>
         </div>
 
-        <div class="pt-2">
+        <div>
+          <h4 class="font-bold text-slate-800 mb-2">Dokumen Terlampir</h4>
+          <div id="cand-documents" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+        </div>
+
+        <div class="pt-1">
           <h4 class="font-bold text-slate-800 mb-2">Aksi Status Seleksi:</h4>
-          <div class="grid grid-cols-3 gap-2">
-            <button type="button" onclick="alert('Status diubah: SHORTLISTED'); document.getElementById('candidate-detail-modal').close();" class="py-2 rounded-xl text-xs font-bold bg-purple-50 text-purple-900 border border-purple-200 hover:bg-purple-100">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <button type="button" data-candidate-status="IN_REVIEW" class="py-2 rounded-xl text-xs font-bold bg-blue-50 text-blue-900 border border-blue-200 hover:bg-blue-100 cursor-pointer">
+              Review
+            </button>
+            <button type="button" data-candidate-status="SHORTLISTED" class="py-2 rounded-xl text-xs font-bold bg-purple-50 text-purple-900 border border-purple-200 hover:bg-purple-100 cursor-pointer">
               Shortlist
             </button>
-            <button type="button" onclick="alert('Status diubah: DITERIMA sebagai Employee Draft di Database HRIS GMI!'); document.getElementById('candidate-detail-modal').close();" class="py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 shadow-xs">
+            <button type="button" data-candidate-status="HIRED" class="py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 shadow-xs cursor-pointer">
               Terima (Hired)
             </button>
-            <button type="button" onclick="alert('Status diubah: DITOLAK'); document.getElementById('candidate-detail-modal').close();" class="py-2 rounded-xl text-xs font-bold bg-rose-50 text-rose-800 border border-rose-200 hover:bg-rose-100">
+            <button type="button" data-candidate-status="REJECTED" class="py-2 rounded-xl text-xs font-bold bg-rose-50 text-rose-800 border border-rose-200 hover:bg-rose-100 cursor-pointer">
               Tolak
             </button>
           </div>
@@ -2375,11 +2542,95 @@
       </div>
 
       <div class="p-4 bg-slate-50 border-t border-slate-100 flex justify-end">
-        <button type="button" data-close-modal class="px-4 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900">
+        <button type="button" data-close-modal class="px-4 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900 cursor-pointer">
           Tutup
         </button>
       </div>
 
+    </div>
+  </dialog>
+
+  <!-- ============================================================== -->
+  <!-- 4. GUEST CONTACT REQUEST DETAIL MODAL                          -->
+  <!-- ============================================================== -->
+  <dialog id="contact-detail-modal" class="fixed inset-0 m-auto p-0 max-w-lg w-[calc(100%-2rem)] rounded-3xl bg-white shadow-2xl border border-slate-200 backdrop:bg-slate-950/70 backdrop:backdrop-blur-sm z-50 overflow-hidden">
+    <div class="flex flex-col max-h-[85vh]">
+      <div class="p-5 bg-gradient-to-r from-[#061e43] to-[#0c2f6d] text-white flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-blue-300">Detail Tamu Resmi</span>
+          <h3 id="contact-det-name" class="text-lg font-bold"></h3>
+          <p id="contact-det-id" class="text-xs text-slate-300 font-mono"></p>
+        </div>
+        <button type="button" data-close-modal class="p-1.5 rounded-full text-slate-400 hover:text-white cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm">
+        <div class="grid grid-cols-2 gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+          <div><span class="text-slate-400 block text-[11px]">Perusahaan:</span><strong id="contact-det-company" class="text-slate-900"></strong></div>
+          <div><span class="text-slate-400 block text-[11px]">Layanan:</span><strong id="contact-det-service" class="text-slate-900"></strong></div>
+          <div><span class="text-slate-400 block text-[11px]">Email:</span><span id="contact-det-email" class="text-slate-800"></span></div>
+          <div><span class="text-slate-400 block text-[11px]">Telepon / WA:</span><span id="contact-det-phone" class="text-slate-800"></span></div>
+          <div class="col-span-2"><span class="text-slate-400 block text-[11px]">Company Profile PDF:</span><span id="contact-det-compro" class="text-slate-800 font-semibold"></span></div>
+        </div>
+        <div>
+          <span class="text-slate-400 block text-[11px] mb-1">Subjek &amp; Rincian Kebutuhan:</span>
+          <div class="p-3.5 rounded-xl bg-white border border-slate-200 space-y-1.5">
+            <div id="contact-det-subject" class="font-bold text-slate-900"></div>
+            <p id="contact-det-message" class="text-xs text-slate-600 whitespace-pre-line leading-relaxed"></p>
+          </div>
+        </div>
+        <div>
+          <span class="text-slate-400 block text-[11px] mb-2">Update Status Tindak Lanjut:</span>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" data-contact-status="NEW" class="py-2 rounded-xl text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 cursor-pointer">Baru</button>
+            <button type="button" data-contact-status="CONTACTED" class="py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Sudah Dihubungi</button>
+            <button type="button" data-contact-status="ARCHIVED" class="py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 cursor-pointer">Arsip</button>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 bg-slate-50 border-t border-slate-100 flex justify-end">
+        <button type="button" data-close-modal class="px-4 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900 cursor-pointer">Tutup</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============================================================== -->
+  <!-- 5. CHANGE ADMIN PASSWORD MODAL                                 -->
+  <!-- ============================================================== -->
+  <dialog id="admin-change-password-modal" class="fixed inset-0 m-auto p-0 max-w-md w-[calc(100%-2rem)] rounded-3xl bg-white shadow-2xl border border-slate-200 backdrop:bg-slate-950/70 backdrop:backdrop-blur-sm z-50 overflow-hidden">
+    <div class="flex flex-col">
+      <div class="p-5 bg-gradient-to-r from-[#061e43] to-[#0a2858] text-white flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-extrabold text-white">Ubah Password Admin HR</h3>
+          <p class="text-[11px] text-slate-300">Perbarui kata sandi akses workspace secara aman</p>
+        </div>
+        <button type="button" data-close-modal class="p-1.5 rounded-full text-slate-300 hover:text-white cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-6">
+        <div id="cp-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-800 mb-4"></div>
+        <div id="cp-success" class="hidden p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-800 mb-4"></div>
+        <form id="admin-change-password-form" class="space-y-4">
+          <div>
+            <label for="cp-current" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Password Saat Ini</label>
+            <input id="cp-current" type="password" required autocomplete="current-password" placeholder="********" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+          </div>
+          <div>
+            <label for="cp-new" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Password Baru (Min. 8 karakter)</label>
+            <input id="cp-new" type="password" required minlength="8" autocomplete="new-password" placeholder="********" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+          </div>
+          <div>
+            <label for="cp-confirm" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Konfirmasi Password Baru</label>
+            <input id="cp-confirm" type="password" required minlength="8" autocomplete="new-password" placeholder="********" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#061e43] focus:outline-none">
+          </div>
+          <div class="pt-1 flex gap-2 justify-end">
+            <button type="button" data-close-modal class="px-4 py-2.5 rounded-xl text-xs font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 cursor-pointer">Batal</button>
+            <button id="cp-submit-btn" type="submit" class="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-[#061e43] hover:bg-[#0a2554] cursor-pointer">Simpan Password</button>
+          </div>
+        </form>
+      </div>
     </div>
   </dialog>
 

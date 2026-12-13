@@ -1,5 +1,38 @@
 // GMI Landing Page - Interactive Logic & Modern Web Standards
 import { initI18n, t } from './i18n.js';
+import { apiJson } from './api.js';
+
+function contactRequestPayload(form) {
+  const raw = Object.fromEntries(new FormData(form).entries());
+  const value = (name, fallback = '') => raw[name] || form.querySelector(`[name="${name}"]`)?.value || fallback;
+  const byId = (id, fallback = '') => form.querySelector(`#${id}`)?.value || fallback;
+  const service = value('service', value('layanan', byId('consult-service', 'consultation')));
+  return {
+    name: value('name', value('nama', byId('consult-name'))),
+    company: value('company', value('perusahaan', byId('consult-company'))),
+    email: value('email', byId('consult-email')),
+    phone: value('phone', value('telepon', byId('consult-phone'))),
+    service,
+    subject: value('subject', `Konsultasi ${service}`),
+    message: value('message', value('keterangan', byId('consult-message', 'Permintaan konsultasi melalui website GMI.'))),
+    download_compro: form.querySelector('[name="download_compro"]')?.checked === true || service === 'company-profile',
+    consent: form.querySelector('#cu-consent')?.checked === true,
+  };
+}
+
+async function submitContactRequest(form) {
+  return apiJson('/api/contact-requests', 'POST', contactRequestPayload(form));
+}
+
+function startDownload(downloadUrl) {
+  if (!downloadUrl) return;
+  const link = document.createElement('a');
+  link.href = downloadUrl;
+  link.download = 'company-profile.pdf';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+}
 
 document.addEventListener('DOMContentLoaded', () => {
   initHeroSlider();
@@ -438,7 +471,7 @@ function initContactForms() {
 
   if (!form) return;
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const submitBtn = form.querySelector('button[type="submit"]');
@@ -451,20 +484,18 @@ function initContactForms() {
       </svg> ${t('Mengirim Permintaan...')}
     `;
 
-    // Simulate sending lead data (will connect to backend database later)
-    const formData = new FormData(form);
-    const dataObj = Object.fromEntries(formData.entries());
-    console.log('[Lead Consultation Captured]', dataObj);
-
-    setTimeout(() => {
+    try {
+      await submitContactRequest(form);
       submitBtn.disabled = false;
       submitBtn.innerHTML = originalText;
       formState?.classList.add('hidden');
       successState?.classList.remove('hidden');
-
-      // Reset form for next use
       form.reset();
-    }, 700);
+    } catch (error) {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalText;
+      window.alert(error.message || 'Permintaan tidak dapat disimpan.');
+    }
   });
 
   const resetSuccessBtn = document.getElementById('consultation-success-close');
@@ -624,17 +655,11 @@ function initAuthGateway() {
   const hrError = document.getElementById('gateway-hr-error');
   const hrSuccess = document.getElementById('gateway-hr-success');
 
-  hrForm?.addEventListener('submit', (e) => {
+  hrForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const userInput = document.getElementById('gateway-hr-username')?.value.trim();
     const passInput = document.getElementById('gateway-hr-password')?.value.trim();
     const submitBtn = hrForm.querySelector('button[type="submit"]');
-
-    const expectedUser = (import.meta.env?.VITE_AUTH_HR_USERNAME || 'kahfi@gmi.com').toLowerCase();
-    const expectedPass = import.meta.env?.VITE_AUTH_HR_PASSWORD || 'trial1234';
-
-    const normalizedUser = (userInput || '').toLowerCase();
-    const isMatch = normalizedUser === expectedUser && passInput === expectedPass;
 
     if (submitBtn) {
       submitBtn.disabled = true;
@@ -647,24 +672,22 @@ function initAuthGateway() {
       `;
     }
 
-    setTimeout(() => {
-      if (isMatch) {
+    try {
+      await apiJson('/api/auth/login', 'POST', { username: userInput, password: passInput });
         hrError?.classList.add('hidden');
         hrSuccess?.classList.remove('hidden');
-        localStorage.setItem('gmi_hr_auth', 'true');
-        localStorage.setItem('gmi_hr_user', userInput);
         setTimeout(() => {
           window.location.href = '/karir.html?mode=admin';
         }, 600);
-      } else {
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = submitBtn.dataset.originalHtml;
-        }
-        hrSuccess?.classList.add('hidden');
-        hrError?.classList.remove('hidden');
+    } catch (error) {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = submitBtn.dataset.originalHtml;
       }
-    }, 600);
+      hrSuccess?.classList.add('hidden');
+      hrError?.classList.remove('hidden');
+      if (hrError) hrError.textContent = error.message || 'Email atau password tidak sesuai.';
+    }
   });
 
   // Mock Action Buttons (Register & Forgot Password)
@@ -697,7 +720,7 @@ function initAuthGateway() {
   const dedicatedForm = document.getElementById('contact-us-page-form');
   const dedicatedSuccess = document.getElementById('contact-us-success-box');
   if (dedicatedForm) {
-    dedicatedForm.addEventListener('submit', (e) => {
+    dedicatedForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const submitBtn = dedicatedForm.querySelector('button[type="submit"]');
       const originalText = submitBtn.innerHTML;
@@ -709,15 +732,30 @@ function initAuthGateway() {
         </svg> Mengirim Pesan...
       `;
 
-      setTimeout(() => {
+      try {
+        const result = await submitContactRequest(dedicatedForm);
         submitBtn.disabled = false;
         submitBtn.innerHTML = originalText;
         dedicatedForm.reset();
+        const downloadLink = document.getElementById('contact-us-download-link');
+        if (result.downloadUrl) {
+          if (downloadLink) {
+            downloadLink.href = result.downloadUrl;
+            downloadLink.classList.remove('hidden');
+          }
+          startDownload(result.downloadUrl);
+        } else {
+          downloadLink?.classList.add('hidden');
+        }
         if (dedicatedSuccess) {
           dedicatedSuccess.classList.remove('hidden');
           dedicatedSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
-      }, 700);
+      } catch (error) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalText;
+        window.alert(error.message || 'Permintaan tidak dapat disimpan.');
+      }
     });
   }
 }

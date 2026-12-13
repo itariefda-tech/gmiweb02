@@ -27,6 +27,9 @@ pnpm-debug.log*
 *.sln
 *.sw?
 
+# Runtime HR database and applicant uploads
+data/
+
 # Raw Large Design Assets (>100MB exceeds GitHub limit) & Scratch
 konsepweb.pdf
 extracted_assets/

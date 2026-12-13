@@ -10,6 +10,9 @@ export default defineConfig({
     port: 3000,
     host: true,
     strictPort: false,
+    proxy: {
+      '/api': 'http://localhost:8787',
+    },
   },
   build: {
     rollupOptions: {

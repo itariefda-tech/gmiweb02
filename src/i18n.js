@@ -871,7 +871,7 @@ const EN_DICT = {
   'Dashboard Manajemen Pelamar': 'Applicant Management Dashboard',
   'Review kandidat personel operasional, seleksi berkas, dan handoff ke Employee Draft.': 'Review operational candidates, screen documents, and hand off to Employee Draft.',
   '← Halaman Karir': '← Careers Page',
-  'Kunci Sesi': 'Lock Session',
+  'Log out': 'Log out',
   'Total Pelamar': 'Total Applicants',
   'Kandidat terdaftar aktif': 'Active registered candidates',
   'Lamaran Baru': 'New Applications',
