@@ -827,10 +827,10 @@ function initIndonesiaMap() {
   });
 
   // Animated radar beacon points on the SVG map:
-  // Sumatra: 4 (Medan, Batam, Palembang, Lampung)
-  // Kalimantan: 3 (Pontianak, Singkawang, Balikpapan)
-  // Sulawesi: 2 (unchanged)
-  // Jawa: 20 (well-spaced, reduced from 45)
+  // Sumatra (2): Medan, Jambi
+  // Kalimantan (4): Pontianak, Singkawang, Balikpapan, Samarinda
+  // Sulawesi (1): Makassar
+  // Jawa (12): Jakarta, Tangerang, Bekasi, Cikarang, Karawang, Subang, Bandung Barat, Cirebon, Semarang, Bogor, Surabaya, Pandaan Perak
   const svg = container.querySelector('#indonesia-interactive-map');
   if (svg && provinces.length > 0 && !svg.querySelector('#map-glowing-points')) {
     const ns = 'http://www.w3.org/2000/svg';
@@ -838,57 +838,7 @@ function initIndonesiaMap() {
     pointsGroup.setAttribute('id', 'map-glowing-points');
     svg.appendChild(pointsGroup);
 
-    const provinceMap = new Map();
-    provinces.forEach(poly => {
-      const name = poly.getAttribute('data-province');
-      if (name) provinceMap.set(name, poly);
-    });
-
-    const sampleRegionPoints = (regionNames, count, minDist) => {
-      const paths = regionNames.map(n => provinceMap.get(n)).filter(Boolean);
-      if (!paths.length || typeof svg.createSVGPoint !== 'function') return [];
-
-      const boxes = paths.map(p => {
-        const b = p.getBBox();
-        return { path: p, box: b, area: Math.max(1, b.width * b.height) };
-      });
-      const totalArea = boxes.reduce((sum, item) => sum + item.area, 0);
-      const picked = [];
-      const svgPt = svg.createSVGPoint();
-
-      let attempts = 0;
-      const maxAttempts = count * 200;
-      while (picked.length < count && attempts < maxAttempts) {
-        attempts++;
-        let r = Math.random() * totalArea;
-        let chosen = boxes[boxes.length - 1];
-        for (const item of boxes) {
-          r -= item.area;
-          if (r <= 0) {
-            chosen = item;
-            break;
-          }
-        }
-        const x = chosen.box.x + Math.random() * chosen.box.width;
-        const y = chosen.box.y + Math.random() * chosen.box.height;
-        svgPt.x = x;
-        svgPt.y = y;
-        if (!chosen.path.isPointInFill(svgPt)) continue;
-
-        const effectiveMinDist = attempts > maxAttempts * 0.8 ? minDist * 0.65 : minDist;
-        const tooClose = picked.some(pt => {
-          const dx = pt.x - x;
-          const dy = pt.y - y;
-          return dx * dx + dy * dy < effectiveMinDist * effectiveMinDist;
-        });
-        if (!tooClose) {
-          picked.push({ x, y });
-        }
-      }
-      return picked;
-    };
-
-    const appendBeacons = (pts, pinR, interactive = false) => {
+    const appendBeacons = (pts, pinR, interactive = true) => {
       pts.forEach((pt, idx) => {
         const delay = ((idx * 0.43 + Math.random() * 0.5) % 2.6).toFixed(2);
         const duration = (2.2 + Math.random() * 1.1).toFixed(2);
@@ -929,34 +879,40 @@ function initIndonesiaMap() {
     };
 
     const sumatraPts = [
-      { x: 79.8, y: 60.8, city: 'Medan', province: 'Sumatera Utara', type: 'Layanan Operasional & Keamanan GMI' },
-      { x: 196.3, y: 125.3, city: 'Batam', province: 'Kepulauan Riau', type: 'Layanan Operasional & Keamanan GMI' },
-      { x: 212.5, y: 227.0, city: 'Palembang', province: 'Sumatera Selatan', type: 'Layanan Operasional & Keamanan GMI' },
-      { x: 223.2, y: 288.3, city: 'Lampung', province: 'Lampung', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 79.5, y: 62.6, city: 'Medan', province: 'Sumatera Utara', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 189.0, y: 191.0, city: 'Jambi', province: 'Jambi', type: 'Layanan Operasional & Keamanan GMI' },
     ];
 
     const kalimantanPts = [
-      { x: 311.8, y: 152.4, city: 'Pontianak', province: 'Kalimantan Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 310.4, y: 152.7, city: 'Pontianak', province: 'Kalimantan Barat', type: 'Layanan Operasional & Keamanan GMI' },
       { x: 304.1, y: 128.8, city: 'Singkawang', province: 'Kalimantan Barat', type: 'Layanan Operasional & Keamanan GMI' },
-      { x: 475.0, y: 179.0, city: 'Balikpapan', province: 'Kalimantan Timur', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 473.9, y: 182.9, city: 'Balikpapan', province: 'Kalimantan Timur', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 479.5, y: 164.6, city: 'Samarinda', province: 'Kalimantan Timur', type: 'Layanan Operasional & Keamanan GMI' },
     ];
 
-    const sulawesiPts = sampleRegionPoints(
-      ['Sulawesi Utara', 'Gorontalo', 'Sulawesi Tengah', 'Sulawesi Barat', 'Sulawesi Selatan', 'Sulawesi Tenggara'],
-      2,
-      14
-    );
+    const sulawesiPts = [
+      { x: 528.8, y: 280.3, city: 'Makassar', province: 'Sulawesi Selatan', type: 'Layanan Operasional & Keamanan GMI' },
+    ];
 
-    const javaPts = sampleRegionPoints(
-      ['Banten', 'Jakarta Raya', 'Jawa Barat', 'Jawa Tengah', 'Yogyakarta', 'Jawa Timur'],
-      20,
-      8.5
-    );
+    const javaPts = [
+      { x: 256.4, y: 306.9, city: 'Jakarta', province: 'DKI Jakarta', type: 'Head Office & Operasional GMI' },
+      { x: 251.7, y: 306.1, city: 'Tangerang', province: 'Banten', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 259.5, y: 307.6, city: 'Bekasi', province: 'Jawa Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 263.0, y: 309.8, city: 'Cikarang', province: 'Jawa Barat', type: 'Industrial Hub & Operasional GMI' },
+      { x: 266.1, y: 309.2, city: 'Karawang', province: 'Jawa Barat', type: 'Industrial Hub & Operasional GMI' },
+      { x: 276.0, y: 313.5, city: 'Subang', province: 'Jawa Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 269.5, y: 322.0, city: 'Bandung Barat', province: 'Jawa Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 293.4, y: 320.0, city: 'Cirebon', province: 'Jawa Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 333.8, y: 326.5, city: 'Semarang', province: 'Jawa Tengah', type: 'Regional Hub Jawa Tengah' },
+      { x: 255.5, y: 316.6, city: 'Bogor', province: 'Jawa Barat', type: 'Layanan Operasional & Keamanan GMI' },
+      { x: 384.2, y: 333.1, city: 'Surabaya', province: 'Jawa Timur', type: 'Regional Hub Jawa Timur' },
+      { x: 383.5, y: 340.5, city: 'Pandaan Perak', province: 'Jawa Timur', type: 'Layanan Operasional & Keamanan GMI' },
+    ];
 
     appendBeacons(sumatraPts, 3.8, true);
     appendBeacons(kalimantanPts, 3.8, true);
-    appendBeacons(sulawesiPts, 3.6, false);
-    appendBeacons(javaPts, 2.9, false);
+    appendBeacons(sulawesiPts, 3.8, true);
+    appendBeacons(javaPts, 2.4, true);
   }
 
   const isDark = container.hasAttribute('data-theme-dark') || container.classList.contains('theme-dark') || container.classList.contains('bg-[#050c18]') || container.classList.contains('bg-[#060d1a]');
