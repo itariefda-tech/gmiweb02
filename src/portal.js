@@ -1,6 +1,6 @@
 /**
  * GMI Portal Klien Mitra - Interactive Controller
- * PT Grup Mitra Indonesia
+ * PT Group Mitra Indonesia
  */
 
 document.addEventListener('DOMContentLoaded', () => {

@@ -790,7 +790,7 @@ app.get('/api/admin/applications/export.xlsx', requireAdmin, async (req, res) =>
       ORDER BY a.submitted_at DESC`).all(q, q, q, q, status, status);
 
     const workbook = new ExcelJS.Workbook();
-    workbook.creator = 'PT Grup Mitra Indonesia - HRIS';
+    workbook.creator = 'PT Group Mitra Indonesia - HRIS';
     workbook.created = new Date();
     const sheet = workbook.addWorksheet('Database Pelamar GMI', { views: [{ state: 'frozen', ySplit: 1 }] });
 

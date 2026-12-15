@@ -40,8 +40,8 @@ const EN_DICT = {
   'Karir & Rekrutmen': 'Careers & Recruitment',
   'Solusi & Layanan': 'Solutions & Services',
   'Media Sosial Resmi': 'Official Social Media',
-  '© 2026 PT Grup Mitra Indonesia. Seluruh hak cipta dilindungi.': '© 2026 PT Grup Mitra Indonesia. All rights reserved.',
-  '© PT Grup Mitra Indonesia • Hak Cipta Dilindungi': '© PT Grup Mitra Indonesia • All Rights Reserved',
+  '© 2026 PT Group Mitra Indonesia. Seluruh hak cipta dilindungi.': '© 2026 PT Group Mitra Indonesia. All rights reserved.',
+  '© PT Group Mitra Indonesia • Hak Cipta Dilindungi': '© PT Group Mitra Indonesia • All Rights Reserved',
   'Akses Portal (Backend)': 'Portal Access (Backend)',
   'Dashboard Admin': 'Admin Dashboard',
   'Admin →': 'Admin →',
@@ -110,7 +110,7 @@ const EN_DICT = {
   'Pusat kendali internal untuk manajemen database 1.000+ personel, penetapan shift & penempatan di 100+ lokasi.': 'Internal control center for managing 1,000+ personnel records, shift scheduling & placement across 100+ locations.',
   'Buka Dashboard Admin HR': 'Open HR Admin Dashboard',
   'Otorisasi Manajemen HR:': 'HR Management Authorization:',
-  'Akses dibatasi untuk staf Human Capital dan Administrator resmi PT Grup Mitra Indonesia.': 'Access is restricted to authorized Human Capital staff and Administrators of PT Grup Mitra Indonesia.',
+  'Akses dibatasi untuk staf Human Capital dan Administrator resmi PT Group Mitra Indonesia.': 'Access is restricted to authorized Human Capital staff and Administrators of PT Group Mitra Indonesia.',
   'Masuk ke Workspace Admin': 'Sign In to Admin Workspace',
   'Manajemen operasional & verifikasi': 'Operational management & verification',
   'Kredensial Keamanan': 'Security Credentials',
@@ -145,7 +145,7 @@ const EN_DICT = {
   'Kirim Permintaan Konsultasi': 'Send Consultation Request',
   'Kirimkan Permintaan Konsultasi →': 'Submit Consultation Request →',
   'Permintaan Berhasil Terkirim!': 'Request Sent Successfully!',
-  'Terima kasih telah mempercayakan kebutuhan Anda kepada Grup Mitra Indonesia. Tim konsultan operasional kami akan segera menghubungi Anda.': 'Thank you for trusting Grup Mitra Indonesia with your needs. Our operational consulting team will contact you shortly.',
+  'Terima kasih telah mempercayakan kebutuhan Anda kepada Group Mitra Indonesia. Tim konsultan operasional kami akan segera menghubungi Anda.': 'Thank you for trusting Group Mitra Indonesia with your needs. Our operational consulting team will contact you shortly.',
   'Nama Anda': 'Your Name',
   'PT / Instansi Anda': 'Your Company / Institution',
   'PT / Instansi / Kantor Anda': 'Your Company / Institution / Office',
@@ -161,7 +161,7 @@ const EN_DICT = {
   'Mengirim Permintaan...': 'Sending Request...',
 
   // === INDEX.HTML ===
-  'Grup Mitra Indonesia (GMI) - Your Professional Services Partner': 'Grup Mitra Indonesia (GMI) - Your Professional Services Partner',
+  'Group Mitra Indonesia (GMI) - Your Professional Services Partner': 'Group Mitra Indonesia (GMI) - Your Professional Services Partner',
   'Solusi profesional dan terintegrasi untuk mendukung kebutuhan operasional, keamanan, konsultasi, dan investigasi setiap mitra.': 'Professional and integrated solutions to support every partner’s operational, security, consulting, and investigation needs.',
   'Kenal Kami Lebih Jauh': 'Get to Know Us Better',
   'Kelola Bisnis Anda Lebih': 'Manage Your Business',
@@ -196,7 +196,7 @@ const EN_DICT = {
   'Ajukan Penawaran & Konsultasi →': 'Request Proposal & Consultation →',
 
   // === TENTANG-KAMI.HTML ===
-  'Tentang Kami - PT Grup Mitra Indonesia (GMI)': 'About Us - PT Grup Mitra Indonesia (GMI)',
+  'Tentang Kami - PT Group Mitra Indonesia (GMI)': 'About Us - PT Group Mitra Indonesia (GMI)',
   'Lebih Dekat': 'Getting Closer',
   'Dengan Kami': 'With Us',
   'Bagi GMI, setiap layanan merupakan awal dari sebuah kemitraan. Kami bekerja dengan memahami kebutuhan, menjaga standar profesional, dan memberikan dukungan yang konsisten untuk membangun kepercayaan dalam setiap kolaborasi.': 'For GMI, every service marks the beginning of a partnership. We work by understanding needs, upholding professional standards, and providing consistent support to build trust in every collaboration.',
@@ -228,7 +228,7 @@ const EN_DICT = {
   'Pelatihan pemadam kebakaran di PT. Papertech Indonesia': 'Firefighting drill at PT Papertech Indonesia',
 
   // === LAYANAN-KAMI.HTML (MANPOWER) ===
-  'Layanan Manpower Outsourcing | PT Grup Mitra Indonesia (GMI)': 'Manpower Outsourcing Services | PT Grup Mitra Indonesia (GMI)',
+  'Layanan Manpower Outsourcing | PT Group Mitra Indonesia (GMI)': 'Manpower Outsourcing Services | PT Group Mitra Indonesia (GMI)',
   'Dukungan Untuk': 'Support For',
   'Operasional Anda': 'Your Operations',
   'Kami hadir untuk memudahkan aktivitas operasional perusahaan Anda. Dengan tenaga kerja yang kompeten dan layanan yang sesuai dengan kebutuhan bisnis Anda, kami membantu menjaga keamanan, kenyamanan, serta kelancaran setiap aktivitas di lingkungan kerja.': 'We are here to simplify your company’s operational activities. With competent personnel and services tailored to your business needs, we help maintain safety, comfort, and smooth day-to-day workplace operations.',
@@ -276,7 +276,7 @@ const EN_DICT = {
   'Sampaikan estimasi lokasi, jumlah personel, posisi yang dibutuhkan, atau durasi layanan...': 'Share estimated location, headcount, required roles, or service duration...',
 
   // === LAYANAN-KEAMANAN.HTML ===
-  'Security Services - Solusi Keamanan Terintegrasi | PT Grup Mitra Indonesia': 'Security Services - Integrated Security Solutions | PT Grup Mitra Indonesia',
+  'Security Services - Solusi Keamanan Terintegrasi | PT Group Mitra Indonesia': 'Security Services - Integrated Security Solutions | PT Group Mitra Indonesia',
   'Solusi Keamanan': 'Security Solutions',
   'Setiap lingkungan memiliki risiko yang berbeda. GMI membantu Anda memahami tantangan keamanan yang dihadapi dan merancang dukungan yang tepat untuk melindungi individu, aset, serta kelancaran operasional.': 'Every environment carries different risks. GMI helps you understand your security challenges and design the right support to protect people, assets, and operational continuity.',
   'Perlindungan': 'Comprehensive',
@@ -324,7 +324,7 @@ const EN_DICT = {
   'Jelaskan kebutuhan pengamanan, jumlah personel, atau lokasi fasilitas...': 'Describe security requirements, headcount, or facility locations...',
 
   // === INVESTIGASI.HTML ===
-  'Corporate Investigation: Fakta Akurat untuk Keputusan yang Lebih Tepat | PT Grup Mitra Indonesia': 'Corporate Investigation: Accurate Facts for Better Decisions | PT Grup Mitra Indonesia',
+  'Corporate Investigation: Fakta Akurat untuk Keputusan yang Lebih Tepat | PT Group Mitra Indonesia': 'Corporate Investigation: Accurate Facts for Better Decisions | PT Group Mitra Indonesia',
   'Menelusuri Fakta melalui Investigasi Korporat': 'Uncovering Facts Through Corporate Investigation',
   'Ketika indikasi tertentu memerlukan perhatian, proses investigasi yang terarah dapat membantu menjelaskan situasi. Kami mendukung penelusuran fakta secara cermat dan menjaga kerahasiaan proses.': 'When specific concerns require attention, a focused investigation helps clarify the situation. We support thorough fact-finding while maintaining strict confidentiality.',
   'Investigasi Profesional,': 'Professional, Objective,',
@@ -383,7 +383,7 @@ const EN_DICT = {
   'Jelaskan kebutuhan investigasi atau ruang lingkup yang ingin didiskusikan secara konfidensial...': 'Describe your investigation needs or scope to discuss confidentially...',
 
   // === AUDIT-PEMULIHAN-PIUTANG.HTML (LITIGATION SUPPORT) ===
-  'Audit Investigasi & Solusi Pemulihan Piutang Bisnis | PT Grup Mitra Indonesia': 'Investigative Audit & Business Receivables Recovery | PT Grup Mitra Indonesia',
+  'Audit Investigasi & Solusi Pemulihan Piutang Bisnis | PT Group Mitra Indonesia': 'Investigative Audit & Business Receivables Recovery | PT Group Mitra Indonesia',
   'Dukungan yang Tepat di Setiap Tahap Perkara': 'The Right Support at Every Stage of a Case',
   'Membantu Proses': 'Keeping the Process',
   'Tetap Tertata': 'Well-Organized',
@@ -410,12 +410,12 @@ const EN_DICT = {
   'Jelaskan secara singkat jenis piutang, estimasi lama tunggakan, atau dugaan fraud yang perlu diinvestigasi...': 'Briefly describe the type of receivables, estimated overdue period, or suspected fraud to investigate...',
 
   // === GALERI.HTML ===
-  'Galeri Dokumentasi & Kegiatan Operasional - PT Grup Mitra Indonesia (GMI)': 'Documentation Gallery & Operational Activities - PT Grup Mitra Indonesia (GMI)',
+  'Galeri Dokumentasi & Kegiatan Operasional - PT Group Mitra Indonesia (GMI)': 'Documentation Gallery & Operational Activities - PT Group Mitra Indonesia (GMI)',
   'Galeri': 'Gallery',
   'Dokumentasi Resmi & Rekam Jejak Lapangan GMI': 'GMI Official Documentation & Field Track Record',
   'Galeri Dokumentasi &': 'Documentation Gallery &',
   'Dedikasi Operasional': 'Operational Dedication',
-  'Rekam jejak visual dedikasi 1.000+ personel profesional PT Grup Mitra Indonesia dalam pelatihan intensif K3, pengamanan perimeter, simulasi penyelamatan darurat, pemeliharaan fasilitas, dan kebersamaan korporasi.': 'A visual record of 1,000+ PT Grup Mitra Indonesia professionals in intensive K3 training, perimeter security, emergency drills, facility maintenance, and corporate camaraderie.',
+  'Rekam jejak visual dedikasi 1.000+ personel profesional PT Group Mitra Indonesia dalam pelatihan intensif K3, pengamanan perimeter, simulasi penyelamatan darurat, pemeliharaan fasilitas, dan kebersamaan korporasi.': 'A visual record of 1,000+ PT Group Mitra Indonesia professionals in intensive K3 training, perimeter security, emergency drills, facility maintenance, and corporate camaraderie.',
   'Jelajahi Dokumentasi': 'Explore Documentation',
   'Diskusikan Kebutuhan': 'Discuss Your Needs',
   'PORTOFOLIO KEGIATAN': 'ACTIVITY PORTFOLIO',
@@ -460,12 +460,12 @@ const EN_DICT = {
   'Apresiasi Integritas': 'Integrity Appreciation',
 
   // === KLIEN.HTML ===
-  'Klien Kami & Portofolio Mitra - PT Grup Mitra Indonesia (GMI)': 'Our Clients & Partner Portfolio - PT Grup Mitra Indonesia (GMI)',
+  'Klien Kami & Portofolio Mitra - PT Group Mitra Indonesia (GMI)': 'Our Clients & Partner Portfolio - PT Group Mitra Indonesia (GMI)',
   'Kemitraan Korporasi Terpercaya Sejak 2009': 'Trusted Corporate Partnerships Since 2009',
   'Dipercaya Oleh Berbagai': 'Trusted By Leading',
   'Perusahaan Terkemuka': 'Companies',
   'Nasional & Global': 'National & Global',
-  'Sejak tahun 2009, PT Grup Mitra Indonesia telah menjadi mitra strategis bagi BUMN, konglomerasi industri, transportasi publik, sektor manufaktur, perbankan, dan properti komersial di seluruh wilayah Indonesia.': 'Since 2009, PT Grup Mitra Indonesia has been a strategic partner for state-owned enterprises, industrial conglomerates, public transit, manufacturing, banking, and commercial properties across Indonesia.',
+  'Sejak tahun 2009, PT Group Mitra Indonesia telah menjadi mitra strategis bagi BUMN, konglomerasi industri, transportasi publik, sektor manufaktur, perbankan, dan properti komersial di seluruh wilayah Indonesia.': 'Since 2009, PT Group Mitra Indonesia has been a strategic partner for state-owned enterprises, industrial conglomerates, public transit, manufacturing, banking, and commercial properties across Indonesia.',
   'Klien Korporasi': 'Corporate Clients',
   'Tahun Pengalaman': 'Years of Experience',
   'Tingkat Retensi Kontrak': 'Contract Retention Rate',
@@ -499,7 +499,7 @@ const EN_DICT = {
   'Mitra Industri': 'Industrial Partner',
 
   // === CONTACT-US.HTML ===
-  'Hubungi Kami (Contact Us) - PT Grup Mitra Indonesia (GMI)': 'Contact Us - PT Grup Mitra Indonesia (GMI)',
+  'Hubungi Kami (Contact Us) - PT Group Mitra Indonesia (GMI)': 'Contact Us - PT Group Mitra Indonesia (GMI)',
   'Portal Login (Client / HR)': 'Login Portal (Client / HR)',
   'Chat WhatsApp Resmi': 'Official WhatsApp Chat',
   'Mari Diskusikan': 'Let’s Discuss',
@@ -513,7 +513,7 @@ const EN_DICT = {
   'Telepon Hunting': 'Main Phone Line',
   'Hubungi bagian penerimaan tamu dan saluran operasional kantor resmi kami:': 'Contact our reception and official office operational lines:',
   'Panggil Nomor Telepon': 'Call Phone Number',
-  'Konsultasi instan bersama konsultan perwakilan bisnis PT Grup Mitra Indonesia:': 'Instant consultation with PT Grup Mitra Indonesia business representatives:',
+  'Konsultasi instan bersama konsultan perwakilan bisnis PT Group Mitra Indonesia:': 'Instant consultation with PT Group Mitra Indonesia business representatives:',
   'Respon cepat hari kerja 08.30 - 17.30': 'Fast response on weekdays 08:30 - 17:30',
   'Buka Chat WhatsApp': 'Open WhatsApp Chat',
   'Email Bisnis Resmi': 'Official Business Email',
@@ -523,7 +523,7 @@ const EN_DICT = {
   'Kirim Pesan Email': 'Send Email',
   'Formulir Resmi': 'Official Form',
   'Ajukan Permintaan Proposal, company profile & Konsultasi': 'Request a Proposal, Company Profile & Consultation',
-  'Terima kasih telah menghubungi PT Grup Mitra Indonesia. Data dan permohonan proposal / download company profile Anda telah kami catat dalam sistem. Salinan profil dan penawaran resmi akan dikirimkan ke email tertera, dan konsultan kami akan segera menghubungi Anda.': 'Thank you for contacting PT Grup Mitra Indonesia. Your proposal / company profile request has been recorded. A digital copy and official quotation will be sent to your email, and our consultant will follow up shortly.',
+  'Terima kasih telah menghubungi PT Group Mitra Indonesia. Data dan permohonan proposal / download company profile Anda telah kami catat dalam sistem. Salinan profil dan penawaran resmi akan dikirimkan ke email tertera, dan konsultan kami akan segera menghubungi Anda.': 'Thank you for contacting PT Group Mitra Indonesia. Your proposal / company profile request has been recorded. A digital copy and official quotation will be sent to your email, and our consultant will follow up shortly.',
   'Nama Lengkap PIC *': 'PIC Full Name *',
   'Email Bisnis / Kantor *': 'Business / Office Email *',
   'Nomor WhatsApp / Telepon *': 'WhatsApp / Phone Number *',
@@ -535,11 +535,11 @@ const EN_DICT = {
   'Audit & Pemulihan Piutang (Mediasi, Restrukturisasi, Litigasi)': 'Audit & Receivables Recovery (Mediation, Restructuring, Litigation)',
   'Konsultasi Manajemen & Permintaan Proposal Khusus': 'Management Consulting & Custom Proposal Request',
   'Kirimkan juga salinan digital': 'Also send a digital copy of the',
-  'Company Profile Resmi PT Grup Mitra Indonesia (PDF)': 'Official PT Grup Mitra Indonesia Company Profile (PDF)',
+  'Company Profile Resmi PT Group Mitra Indonesia (PDF)': 'Official PT Group Mitra Indonesia Company Profile (PDF)',
   'ke email PIC di atas.': 'to the PIC email above.',
   'Subjek Permintaan *': 'Request Subject *',
   'Rincian Kebutuhan & Spesifikasi Proyek *': 'Requirement Details & Project Specifications *',
-  'Saya menyetujui bahwa data ini akan digunakan oleh PT Grup Mitra Indonesia untuk keperluan korespondensi bisnis resmi.': 'I agree that this data will be used by PT Grup Mitra Indonesia for official business correspondence.',
+  'Saya menyetujui bahwa data ini akan digunakan oleh PT Group Mitra Indonesia untuk keperluan korespondensi bisnis resmi.': 'I agree that this data will be used by PT Group Mitra Indonesia for official business correspondence.',
   'Kirimkan Permintaan & Download Company Profile': 'Submit Request & Download Company Profile',
   'Peta & Aksesibilitas': 'Map & Accessibility',
   'Lokasi Kantor Pusat GMI': 'GMI Head Office Location',
@@ -560,7 +560,7 @@ const EN_DICT = {
   'Apakah GMI melayani penempatan dan pengamanan di luar Pulau Jawa?': 'Does GMI provide staffing and security outside Java?',
   'Ya, kami memiliki jangkauan operasional di lebih dari 100 lokasi di seluruh Indonesia, termasuk Sumatera, Kalimantan, Sulawesi, dan Indonesia Timur untuk sektor telekomunikasi, ritel modern, perkebunan, dan fasilitas industri nasional.': 'Yes, we operate in over 100 locations across Indonesia, including Sumatra, Kalimantan, Sulawesi, and Eastern Indonesia for telecom, modern retail, plantations, and industrial facilities.',
   'Gerbang Akses Portal Terpadu': 'Integrated Portal Access Gateway',
-  'Pusat otorisasi terintegrasi untuk Manajemen Internal Human Capital PT Grup Mitra Indonesia.': 'Integrated authorization center for PT Grup Mitra Indonesia internal Human Capital Management.',
+  'Pusat otorisasi terintegrasi untuk Manajemen Internal Human Capital PT Group Mitra Indonesia.': 'Integrated authorization center for PT Group Mitra Indonesia internal Human Capital Management.',
   'Login HR': 'HR Login',
   'Email atau password tidak sesuai.': 'Invalid email or password.',
   'Login berhasil. Membuka Workspace Admin...': 'Login successful. Opening Admin Workspace...',
@@ -573,10 +573,10 @@ const EN_DICT = {
   'Saya Mengerti': 'I Understand',
   'Contoh: Permintaan Penawaran Jasa Pengamanan 20 Personel Wilayah Tangerang': 'e.g., Request for Quotation for 20 Security Personnel in Tangerang',
   'Sampaikan informasi estimasi lokasi penempatan, jumlah tenaga kerja yang dibutuhkan, durasi kontrak yang direncanakan, atau rincian masalah yang ingin diselesaikan...': 'Share estimated placement locations, required headcount, planned contract duration, or details of the issue to resolve...',
-  'Peta Lokasi PT Grup Mitra Indonesia': 'PT Grup Mitra Indonesia Location Map',
+  'Peta Lokasi PT Group Mitra Indonesia': 'PT Group Mitra Indonesia Location Map',
 
   // === KARIR.HTML ===
-  'Karir & Rekrutmen Operasional - PT Grup Mitra Indonesia (GMI)': 'Careers & Operational Recruitment - PT Grup Mitra Indonesia (GMI)',
+  'Karir & Rekrutmen Operasional - PT Group Mitra Indonesia (GMI)': 'Careers & Operational Recruitment - PT Group Mitra Indonesia (GMI)',
   'Mengapa Bergabung': 'Why Join',
   'dengan kami?': 'Us?',
   'GMI membuka kesempatan bagi Anda untuk mengembangkan kemampuan dan memperoleh pengalaman kerja di berbagai bidang. Dengan persiapan yang sesuai dan dukungan selama penempatan, kami mengajak Anda membangun perjalanan profesional bersama GMI.': 'GMI opens opportunities for you to develop skills and gain experience across various fields. With proper preparation and ongoing support during placement, we invite you to build your professional journey with GMI.',
@@ -614,7 +614,7 @@ const EN_DICT = {
   'Saat ini belum ada posisi lowongan yang tersedia. Silakan periksa kembali secara berkala untuk informasi rekrutmen terbaru.': 'There are currently no open positions available. Please check back periodically for the latest recruitment updates.',
   'FORMULIR KANDIDAT OPERASIONAL • e-RECRUITMENT RESMI': 'OPERATIONAL CANDIDATE FORM • OFFICIAL e-RECRUITMENT',
   'Pengajuan Berkas Lamaran Resmi & Verifikasi Personel': 'Official Job Application & Personnel Verification',
-  'Portal pendaftaran dan verifikasi berkas terintegrasi PT Grup Mitra Indonesia. Data Anda diproses secara transparan, akurat, dan terenkripsi aman oleh Tim HRD Rekrutmen tanpa dipungut biaya apapun.': 'Integrated registration and document verification portal of PT Grup Mitra Indonesia. Your data is processed transparently, accurately, and securely encrypted by our HR Recruitment Team free of charge.',
+  'Portal pendaftaran dan verifikasi berkas terintegrasi PT Group Mitra Indonesia. Data Anda diproses secara transparan, akurat, dan terenkripsi aman oleh Tim HRD Rekrutmen tanpa dipungut biaya apapun.': 'Integrated registration and document verification portal of PT Group Mitra Indonesia. Your data is processed transparently, accurately, and securely encrypted by our HR Recruitment Team free of charge.',
   '100% Bebas Biaya (Anti-Pungli)': '100% Free of Charge (No Fees)',
   'Kerahasiaan Data Terenkripsi': 'Encrypted Data Confidentiality',
   'Estimasi Waktu: 5 - 8 Menit': 'Estimated Time: 5 - 8 Minutes',
@@ -856,7 +856,7 @@ const EN_DICT = {
   'Pernyataan Kebenaran Data *': 'Accuracy Declaration *',
   'Saya menyatakan dengan sesungguhnya bahwa seluruh data, informasi, dan dokumen yang saya sampaikan dalam formulir ini adalah benar, lengkap, dan sah. Apabila di kemudian hari ditemukan ketidakbenaran atau pemalsuan data, saya bersedia menerima sanksi pembatalan proses seleksi maupun pemutusan hubungan kerja.': 'I truthfully declare that all data, information, and documents submitted in this form are accurate, complete, and valid. Should any inaccuracy or falsification be discovered later, I accept disqualification or termination of employment.',
   'Persetujuan Pemrosesan Data & Verifikasi *': 'Data Processing & Verification Consent *',
-  'Saya menyetujui pemrosesan data pribadi dan dokumen untuk keperluan proses rekrutmen, background check, verifikasi berkas, komunikasi seleksi melalui WhatsApp/Email, serta penyimpanan sesuai kebijakan retensi data PT Grup Mitra Indonesia.': 'I consent to the processing of my personal data and documents for recruitment, background checks, document verification, selection communications via WhatsApp/Email, and retention per PT Grup Mitra Indonesia’s data policy.',
+  'Saya menyetujui pemrosesan data pribadi dan dokumen untuk keperluan proses rekrutmen, background check, verifikasi berkas, komunikasi seleksi melalui WhatsApp/Email, serta penyimpanan sesuai kebijakan retensi data PT Group Mitra Indonesia.': 'I consent to the processing of my personal data and documents for recruitment, background checks, document verification, selection communications via WhatsApp/Email, and retention per PT Group Mitra Indonesia’s data policy.',
   'Kembali': 'Back',
   'Lanjut': 'Next',
   'Kirim Berkas Lamaran': 'Submit Application',
