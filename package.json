@@ -1,7 +1,7 @@
 {
   "name": "gmiweb",
   "version": "1.0.0",
-  "description": "Website Landing Page PT Grup Mitra Indonesia (GMI)",
+  "description": "Website Landing Page PT Group Mitra Indonesia (GMI)",
   "type": "module",
   "scripts": {
     "dev": "vite",
